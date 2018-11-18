@@ -19,3 +19,15 @@ Author: Amit Gil (2002-2004).
 Author: nosleep software (2002-2010).
 
 [Download FileZ](http://www.freewarelovers.com/palm/apps/filez) (184K).
+
+***
+
+**GentleMan - Palm program**
+
+"**GentleMan (The Gentle File Manager)** is a full featured file manager. With features like recursive copy/delete, detailed information on files and databases which can be modified and a flexible plugin system (to handle file extensions)."
+
+Author: [Collin R. Mulliner](http://www.mulliner.org/palm/) (2001-2005).
+
+2005-01-01: v0.99. Source code is available on GNU GPL 2.0 license since 0.9 Beta 4.2.
+
+[Download gentleman.zip](http://www.mulliner.org/palm/gentleman.zip) (38.6K).
