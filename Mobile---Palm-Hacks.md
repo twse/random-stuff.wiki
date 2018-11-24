@@ -26,7 +26,7 @@ Available in the PDA Software Library as batthack in prc (1.03K) or zip (4K).
 
 "Do you find the dotted underlining under all the text in MemoPad memos, DateBook notes, and other multi-line fields visually distracting? ClearHack takes those underlines away. When used in conjunction with ShiftHack, it makes the MemoPad a more comfortable place to edit Quartus source and other documents."
 
-Author: Neal Bridges ([Quartus Handheld Software](http://www.quartus.net/)) (1998).
+Author: Neal Bridges / [Quartus Handheld Software](http://www.quartus.net/) (1998).
 
 1998-12-19: v2.1.
 
@@ -38,9 +38,9 @@ Download clrhk21.prc (file size and link to be determined).
 
 "ClipHack replaces the Pilot's 1000 character (approx 160 word) clipboard with a dynamically-sized clipboard of 32000 characters. As a bonus, ClipHack provides an instant word and character count when cutting or copying 20 words or more. ClipHack enhances the pasting process by detecting when the clipboard contents would exceed the size of the current field and display a dialog offering the chance to skip the paste or truncate the clipboard text to fit the field. Unlike the standard clipboard, ClipHack's clipboard survives a reset."
 
-1997-10-22: v1.1.
-
 Author: Murray Dowling / Deskfree Computing (1997).
+
+1997-10-22: v1.1.
 
 Shareware for $7. Available in the Hand Held Organizer Toolkit as cliphack.zip (80.8K).
 
@@ -50,9 +50,9 @@ Shareware for $7. Available in the Hand Held Organizer Toolkit as cliphack.zip (
 
 "CorrectHack allows you to define a list of commonly misspelled words or abbreviations that will be automatically replaced with the correct spelling or expanded text when entered into any field."
 
-1996-10-31: v1.01.
-
 Author: Matt Peterson / Dovcom (1996).
+
+1996-10-31: v1.01.
 
 Shareware for $12. Available in the Hand Held Organizer Toolkit as correcthack.zip (6.26K).
 
@@ -62,9 +62,9 @@ Shareware for $12. Available in the Hand Held Organizer Toolkit as correcthack.z
 
 "It is a simple application that changes your Pilot's time according to rules you can specify on DSHack's control panel."
 
-1997-09-22: v2.1.3.
-
 Author: [Bozidar Benc](http://benc.hr/), Croatia (1997).
+
+1997-09-22: v2.1.3.
 
 Available in the Hand Held Organizer Toolkit as dshack.zip (7.92K).
 
@@ -74,9 +74,9 @@ Available in the Hand Held Organizer Toolkit as dshack.zip (7.92K).
 
 "This HackMaster extension enters the shortcut-dot-dot-2 to enter the debug mode from the Address Book button.  Holding the Datebook button down or pressing it 3 times will perform a soft reset."
 
-1997-12-11: v1.0.
-
 Author: Alan Pinstein / Synergy Solutions, Inc. (1997).
+
+1997-12-11: v1.0.
 
 Available in the Hand Held Organizer Toolkit as debughack.zip (1.71K).
 
@@ -86,9 +86,9 @@ Available in the Hand Held Organizer Toolkit as debughack.zip (1.71K).
 
 "GlowHack causes your backlight to turn on automatically whenever you turn your PalmPilot on between the times you specify."
 
-1997-10-02: v2.0.
-
 Author: Matt Peterson / Dovcom (1997).
+
+1997-10-02: v2.0.
 
 Available in the Hand Held Organizer Toolkit as glowhack.zip (1.50K).
 
@@ -134,9 +134,11 @@ Authors: Peter Shanahan, [Tyler Akins](http://rumkin.com) (2002-2004).
 
 **System Sound Hack - System sound preferences module**
 
-1997-08-06: v0.1.
+This hack allows you to change the system sounds.
 
 Author: Tatsuya Aoyagi, Japan (1997).
+
+1997-08-06: v0.1.
 
 Available in the Hand Held Organizer Toolkit as systemsoundhack.zip (4.16K).
 
