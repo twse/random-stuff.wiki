@@ -1,3 +1,17 @@
+**3T - Psion Series 3/3a program**
+
+"3T is the first application I wrote for my Series 3a back in September 1993. Then along came a host of fully featured applications like 3aUtils, etc., so I forgot about 3T. Recently the Flash SSD which holds my usual bits and bibs became rather full, so I needed to make more space, hence the resurrection of 3T.
+
+3T is a smallish application which handles most normal day-to-day file activities. It can view, copy, move, and delete files, make new directories and remove unwanted ones. It works on single files, or groups of tagged files. Up to 39 files are displayed at once, although all files in the ROM are accessible."
+
+Author: Roger Muggleton, UK (1993-1998).
+
+1998-08-23: v5.07.
+
+Available in the Psion Programs Collection as threet.sis (17.2K).
+
+***
+
 **FileProg - Palm program**
 
 "FileProg is a program that helps manage files on your Palm device. Using the program you can move, delete, beam or any other operation which is needed for file management."
