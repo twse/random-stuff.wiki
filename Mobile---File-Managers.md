@@ -57,3 +57,15 @@ Author: [Collin R. Mulliner](http://www.mulliner.org/palm/) (2001-2005).
 2005-01-01: v0.99. Source code is available under GNU GPL 2.0 license since 0.9 Beta 4.2.
 
 [Download gentleman.zip](http://www.mulliner.org/palm/gentleman.zip) (38.6K).
+
+***
+
+**Zarf's Catalog - Palm program**
+
+This is a good program to manage databases on your Palm device.
+
+Author: Andrew Plotkin (1996-1999).
+
+1999-05-09: v1.0.
+
+Available in the Hand Held Organizer Toolkit as zcatalog10.
