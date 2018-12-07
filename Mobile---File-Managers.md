@@ -12,6 +12,18 @@ Available in the Psion Programs Collection as threet.sis (17.2K).
 
 ***
 
+**File Manager - Palm program**
+
+"File manager shows information about the databases on your Pilot."
+
+Author: Andrew Howlett (1996).
+
+1996-05-16: v1.0. Source code is available under GNU GPL 2.0 license.
+
+Available in the Hand Held Organizer Toolkit as filemanager-1.0.
+
+***
+
 **FileProg - Palm program**
 
 "FileProg is a program that helps manage files on your Palm device. Using the program you can move, delete, beam or any other operation which is needed for file management."
@@ -42,6 +54,6 @@ Author: nosleep software (2002-2010).
 
 Author: [Collin R. Mulliner](http://www.mulliner.org/palm/) (2001-2005).
 
-2005-01-01: v0.99. Source code is available on GNU GPL 2.0 license since 0.9 Beta 4.2.
+2005-01-01: v0.99. Source code is available under GNU GPL 2.0 license since 0.9 Beta 4.2.
 
 [Download gentleman.zip](http://www.mulliner.org/palm/gentleman.zip) (38.6K).
