@@ -20,7 +20,7 @@ Author: Andrew Howlett (1996).
 
 1996-05-16: v1.0. Source code is available under GNU GPL 2.0 license.
 
-Available in the Hand Held Organizer Toolkit as filemanager-1.0.
+Available in the Hand Held Organizer Toolkit as filemanager-1.0.zip.
 
 ***
 
@@ -68,4 +68,4 @@ Author: Andrew Plotkin (1996-1999).
 
 1999-05-09: v1.0.
 
-Available in the Hand Held Organizer Toolkit as zcatalog10.
+Available in the Hand Held Organizer Toolkit as zcatalog10.zip.
