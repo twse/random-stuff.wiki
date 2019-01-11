@@ -1,6 +1,6 @@
 **DirectLink - Palm program**
 
-"DirectLink was motivated by an obvious omission from the Prefs panel for setting up a PPP conection directly through a serial cable without a modem, which for development of network apps will come in very handy since you don't need to be on the phone all day."
+"DirectLink was motivated by an obvious omission from the Prefs panel for setting up a PPP connection directly through a serial cable without a modem, which for development of network apps will come in very handy since you don't need to be on the phone all day."
 
 Author: Mark Komosa / VitalLink PDA Software (1997).
 
