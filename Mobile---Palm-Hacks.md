@@ -12,7 +12,7 @@ Available in the Hand Held Organizer Toolkit as BattControl.
 
 **BatteryHack - Battery hack**
 
-"BatteryHack is a hack that replaces the word 'Battery' on the Applications screen with a digital display of the current voltage."
+"BatteryHack is a hack that replaces the word ‘Battery’ on the Applications screen with a digital display of the current voltage."
 
 Author: Matt Peterson / Dovcom (1996).
 
@@ -31,30 +31,6 @@ Author: Neal Bridges / [Quartus Handheld Software](http://www.quartus.net/) (199
 1998-12-19: v2.1.
 
 Download clrhk21.prc (file size and link to be determined).
-
-***
-
-**ClipHack - Increase clipboard limit to 32M characters**
-
-"ClipHack replaces the Pilot's 1000 character (approx 160 word) clipboard with a dynamically-sized clipboard of 32000 characters. As a bonus, ClipHack provides an instant word and character count when cutting or copying 20 words or more. ClipHack enhances the pasting process by detecting when the clipboard contents would exceed the size of the current field and display a dialog offering the chance to skip the paste or truncate the clipboard text to fit the field. Unlike the standard clipboard, ClipHack's clipboard survives a reset."
-
-Author: Murray Dowling / Deskfree Computing (1997).
-
-1997-10-22: v1.1.
-
-Shareware for $7. Available in the Hand Held Organizer Toolkit as cliphack.zip (80.8K).
-
-***
-
-**CorrectHack - AutoCorrect utility**
-
-"CorrectHack allows you to define a list of commonly misspelled words or abbreviations that will be automatically replaced with the correct spelling or expanded text when entered into any field."
-
-Author: Matt Peterson / Dovcom (1996).
-
-1996-10-31: v1.01.
-
-Shareware for $12. Available in the Hand Held Organizer Toolkit as correcthack.zip (6.26K).
 
 ***
 
@@ -122,7 +98,7 @@ Available in the PDA Software Library as hideoff.prc (1.89K) or quiklock.prc (1.
 
 **SysBeepHack - Disable the sound when typing**
 
-"This hack eliminated the click sound from the system sound set. This makes it useful for people who type regularly on their palmheld devices."
+"This hack eliminated the click sound from the system sound set. This makes it useful for people who type regularly on their handheld devices."
 
 Authors: Peter Shanahan, [Tyler Akins](http://rumkin.com) (2002-2004).
 
