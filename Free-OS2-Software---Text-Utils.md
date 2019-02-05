@@ -296,7 +296,9 @@ Author: Harald Kipp, Germany (1997).
 
 Find brane10.zip (40.1 KB) in the Hobbes archive: util/convert.
 
-**flip - This utility converts UNIX to DOS newlines.
+**flip - Convert Unix to DOS newlines.**
+
+This utility converts UNIX to DOS newlines.
 
 1992-08-26: unnumbered version.
 
