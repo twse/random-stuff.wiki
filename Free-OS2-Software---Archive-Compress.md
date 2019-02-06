@@ -16,14 +16,6 @@ Find 4dizzy96.zip (54.7 KB) in the Hobbes archive: util/shell.
 
 **Archive Viewers and Editors**
 
-**The Archive Folder**
-
-1996-10-18: v0.32 beta.
-
-Author: Thomas Olsen, Denmark (1996).
-
-Find af0_32b.zip (265.3 KB) with English and Danish versions in the Hobbes archive: util/archiver.
-
 **Archive Viewer**
 
 "The Archive Viewer is a very simple GUI tool for viewing and extracting archive files of various types. It cannot create archives, nor is this ever planned as a feature. (This program is not intended to compete with commercial archive managers which do allow this.)"
@@ -60,6 +52,14 @@ Author: Virtual Publication, UK (1998).
 
 Find targzippm16.zip (430.8 KB) in the Hobbes archive: util/archiver.
 
+**The Archive Folder**
+
+1996-10-18: v0.32 beta.
+
+Author: Thomas Olsen, Denmark (1996).
+
+Find af0_32b.zip (265.3 KB) with English and Danish versions in the Hobbes archive: util/archiver.
+
 **The UnZip Shell - ZIP file archive front-end.**
 
 "The UnZip Shell is an OS/2 PM front end for ZIP file archives. The following instructions will guide you step-by-step to installing UnZip Shell and integrating it into the Workplace Shell. The UnZip Shell allows you to activate files in your ZIP archives without unzipping the whole archive. This is handy for viewing text files, etc... Using the OS/2 Object Association feature, you can activate any object that is associated with the files contained within your archive files."
@@ -82,7 +82,7 @@ Author: Salvador Parra Camacho, Spain (2003).
 
 Find wexp060z.zip (58.6 KB) in the Hobbes archive: util/archiver.
 
-**WPIView - WPI file viewer. Requires WarpIN to be installed.**
+**WPIView - WPI file viewer.**
 
 "This is, as the name indicates, a viewer for the content of WarpIN archives. Basically WPIView acts as a frontend for WIC.EXE, which comes with each version of WarpIN."
 
@@ -122,7 +122,7 @@ LX compresses the files in the same way as LINK386 does. The decompression algor
 
 2017-09-26: v1.3.9. Freeware under GPL 2.0 license. Available in the bitwise works GmbH GitHub repository.
 
-Authors: originally by Andrew Zabolotny, Russia (1996-1997), maintained by Max Alekseyev, Russia (2001-2015), Silvan Scherrer / bitwise works GmbH, Switzerland (2017).
+Authors: originally by Andrew Zabolotny, Russia (1996-1997); maintained by Max Alekseyev, Russia (2001-2015), Silvan Scherrer / bitwise works GmbH, Switzerland (2017).
 
 ***
 
