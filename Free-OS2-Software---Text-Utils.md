@@ -144,6 +144,22 @@ Find krn.zip (18.7 KB) in the Hobbes archive: util/file.
 
 ***
 
+**Other Text Utils**
+
+**CpPal - Change encoding in Presentation Manager programs.**
+
+"CpPal uses drag and drop to let you query and change the codepages used by PM-based programs that are already running. Its primary purpose is to let the occasional users of non-Latin-1 languages view text in those languages more easily.
+
+You can change the “process” codepage - used primarily for printing and file operations - to either value set in config.sys. More usefully, you can also set the PM “message queue” codepage to any of the 100+ values in country.sys. PM will use this codepage to translate keystrokes into characters and character values into the glyphs displayed in a window."
+
+2001-11-15: v0.30 beta. Freeware under GPL 2.0 license.
+
+Author: Richard L. Walsh (2001).
+
+Find cppal030.zip (53.7 KB) with source code in the Hobbes archive: util/wps.
+
+***
+
 **Search / Grep**
 
 **DataSeeker**
