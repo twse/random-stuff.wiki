@@ -28,6 +28,10 @@
 
 **Hard Disk File Systems & Drivers**
 
+**FAT32**
+
+Authors: Valery V. Sedletski, Russia (2017-2018); originally by Henk Kelder, Netherlands (2002).
+
 ***
 
 **Hard Disk Partition Management**
