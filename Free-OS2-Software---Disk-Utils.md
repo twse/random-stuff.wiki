@@ -44,7 +44,7 @@ Enhanced filesystem with links.
 
 1998-04-13: v2.11. Freeware under IBM EWS license.
 
-Author: Mark D. Leitch for IBM (1998).
+Authors: Tim Francis and Mark D. Leitch for IBM (1994-1998).
 
 Find tvfs211 as an executable file in the Hobbes archive or as a zipped archive in the IBM ftp server.
 
