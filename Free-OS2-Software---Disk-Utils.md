@@ -30,7 +30,11 @@
 
 **FAT32**
 
+2018-10-16: v0.10 rev 378.
+
 Authors: Valery V. Sedletski, Russia (2017-2018); originally by Henk Kelder, Netherlands (2002).
+
+Download this utility only in the OSFree ftp server.
 
 ***
 
