@@ -56,16 +56,6 @@ Author: Eberhard Mattes, Germany (1996).
 
 Find fst03f.zip (133.9 KB) with source code in the Hobbes archive: util/disk.
 
-**KNOWDISK**
-
-"Knowdisk allows a user to view their HD setup. It also graphs out using bar graphs the free and used space."
-
-1995-06-23: v1.3.
-
-Author: Pete Graszer (1995).
-
-Find knowdisk.zip (413.2 KB) in the Hobbes archive: util/disk.
-
 **KORT_IMG - Compress DOS images booted on a floppy disk.**
 
 "KORT_IMG converts a large disk image into a smaller one. The program shrinks the length of a bootable image to the total length of all files as mentioned in the directory of the diskette. So it is of vital importance to align the files on the diskette before the disk is converted into an image (VMDISK). No unoccupied clusters must be present between files. It will ruin your image.
@@ -102,6 +92,16 @@ Author: Per Bjälevik / TauZero Systems, Sweden (1996).
 
 Find dstat105.zip (22.9 KB) in the Hobbes archive: util/disk.
 
+**KNOWDISK**
+
+"Knowdisk allows a user to view their HD setup. It also graphs out using bar graphs the free and used space."
+
+1995-06-23: v1.3.
+
+Author: Pete Graszer (1995).
+
+Find knowdisk.zip (413.2 KB) in the Hobbes archive: util/disk.
+
 **SMARTMON - IDE HDD S.M.A.R.T. monitor.**
 
 2005-04-10: v1.55.
@@ -109,6 +109,16 @@ Find dstat105.zip (22.9 KB) in the Hobbes archive: util/disk.
 Author: Andrew A. Belov, Russia (2005).
 
 Find smartmon.zip (39.8 KB) with source code in the Hobbes archive: util/disk.
+
+**SMART Monitoring Tools - S.M.A.R.T. utility toolset.**
+
+"smartmontools contains utilities that control and monitor storage devices using the Self-Monitoring, Analysis and Reporting Technology (SMART) system build into ATA/SATA and SCSI/SAS hard drives and solid-state drives. This is used to check the reliability of the drive and to predict drive failures."
+
+2017-04-23: v6.6 r4424 - Last version for OS/2. Freeware under GPL 2.0 license.
+
+Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); original smartsuite package by Michael Cornwell and Andre M. Hedrick; OS/2 port by Alex Samorukov, Russia (2017).
+
+Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, mailing list for support and other questions, documentation and more.
 
 ***
 
