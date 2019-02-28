@@ -1,5 +1,15 @@
 **CD-ROM Utils**
 
+**binchunker - Convert .bin and .cue files to .iso and .cdr tracks.**
+
+"binchunker converts a CD image in a ".bin / .cue" format (sometimes ".raw / .cue" to a set of .iso and .cdr tracks. The bin/cue format is used by some popular non-Unix cd-writing software, but is not supported on most other CD burning programs. A lo of CD/VCD images distributed on the Internet are in BIN/CUE format, I've been told."
+
+1998-10-11: 1.0.0 - Last version for OS/2. Freeware under GPL 2.0 license.
+
+Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 port by Nick Lepehin, Russia (2000).
+
+Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
+
 ***
 
 **Defraggers**
@@ -20,9 +30,85 @@
 
 **Floppy Disk and Drive Utils**
 
+**FAT32 Blanker - Helps with formatting FAT32 partitions under OS/2.**
+
+"FAT32 Blanker is a tool that generates a file when giving some parameters. So it should be 100% safe by itself for everyone. Advanced disk tools like DFSee required to complete the job.
+
+FAT32 support is somewhat limited in OS/2 world: we have an IFS that allows us to read/write data from and to FAT32 partitions, but we cannot format them. FAT32 Blanker somewhat fills this gap, with the help of advanced disk utilities such as DFSee."
+
+2004-12-15: v0.1.5.
+
+Author: Alfredo Fernández Díaz, Spain (2004).
+
+Find f32blank.zip (16.8 KB) in the Hobbes archive: util/disk.
+
+**File System Tool - Check HPFS and FAT partitions.**
+
+"fst (File System Tool) is a tool for checking filesystems, like CHKDSK, and for displaying information about filesystems. Currently, fst supports HPFS and FAT (FAT support is quite untested).
+
+Unlike CHKDSK, fst does not fix the errors it finds.
+
+I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a single day. I wanted to know exactly what's going wrong."
+
+1996-08-13: v0.3f. Freeware under GPL 2.0 license.
+
+Author: Eberhard Mattes, Germany (1996).
+
+Find fst03f.zip (133.9 KB) with source code in the Hobbes archive: util/disk.
+
+**KNOWDISK**
+
+"Knowdisk allows a user to view their HD setup. It also graphs out using bar graphs the free and used space."
+
+1995-06-23: v1.3.
+
+Author: Pete Graszer (1995).
+
+Find knowdisk.zip (413.2 KB) in the Hobbes archive: util/disk.
+
+**KORT_IMG - Compress DOS images booted on a floppy disk.**
+
+"KORT_IMG converts a large disk image into a smaller one. The program shrinks the length of a bootable image to the total length of all files as mentioned in the directory of the diskette. So it is of vital importance to align the files on the diskette before the disk is converted into an image (VMDISK). No unoccupied clusters must be present between files. It will ruin your image.
+
+The original disk image is not changed. A new image is produced, named KORT.IMG. If you fill in KORT.IMG in the settings of a "DOS from Drive A:" icon, you will have a plain DOS session, occupying minimal memory."
+
+1994-11-12: unnumbered version.
+
+Author: Henk den Adel, Netherlands (1994).
+
+Find kort_img.zip (23.7 KB) with English and Dutch language files in the Hobbes archive: util/disk.
+
+**QFormat - Quick floppy formatter.**
+
+"This program will quick format 360KB, 720KB, 1.2MB and 1.44MB diskettes. This program will not format 2.88MB diskettes."
+
+1992-07-26: v1.0.
+
+Author: John K. Gotwals (1992).
+
+Find qformat.zip (17.9 KB) with source code in the Hobbes archive: util/disk.
+
 ***
 
 **Hard Disk Analysis, Repair, Recovery**
+
+**DSTAT - Reports information about your disk drives.**
+
+"DSTAT reports information about your disk drives. It's very useful if you need to examine free/used space of your drives. I wrote this program to help myself in my work with network administration. Now it's easy to examine all drives and see any drive is beginning to be full."
+
+1996-06-30: v1.05.
+
+Author: Per Bjälevik / TauZero Systems, Sweden (1996).
+
+Find dstat105.zip (22.9 KB) in the Hobbes archive: util/disk.
+
+**SMARTMON - IDE HDD S.M.A.R.T. monitor.**
+
+2005-04-10: v1.55.
+
+Author: Andrew A. Belov, Russia (2005).
+
+Find smartmon.zip (39.8 KB) with source code in the Hobbes archive: util/disk.
 
 ***
 
