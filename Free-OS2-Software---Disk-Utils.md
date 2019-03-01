@@ -22,6 +22,14 @@ Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
 
 **Disk Editors**
 
+**PMDISK - Binary file and disk editor.**
+
+2005-07-28: v1.12.
+
+Author: [Daniel Valot](http://dvalot.free.fr/), France (1991-2005).
+
+Download this utility from the author's site by using the OS/2 programs page.
+
 ***
 
 **Disk Wipers**
@@ -29,6 +37,16 @@ Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
 ***
 
 **Floppy Disk and Drive Utils**
+
+**EMT4PM - Diskette imager.**
+
+EMT4PM is a utility to build disk images and write images to diak.
+
+2011-02-01: v4.39.
+
+Author: [Daniel Valot](http://dvalot.free.fr/), France (1990-2011).
+
+Download this utility from the author's site by using the OS/2 programs page.
 
 **FAT32 Blanker - Helps with formatting FAT32 partitions under OS/2.**
 
