@@ -6,7 +6,7 @@
 
 1998-10-11: 1.0.0 - Last version for OS/2. Freeware under GPL 2.0 license.
 
-Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 port by Nick Lepehin, Russia (2000).
+Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1999); Nick Lepehin, Russia (2000).
 
 Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
 
@@ -120,6 +120,16 @@ Author: Pete Graszer (1995).
 
 Find knowdisk.zip (413.2 KB) in the Hobbes archive: util/disk.
 
+**SCSIMON - SCSI HDD monitoring tool.**
+
+"SCSIMON is a simple command line tool to show status for your SCSI HDD. It prints out revision, manufacture date, start/stop count, drive temperature and error counters and log. Along with printing human readable info to stdout, SCSIMON can periodically print formatted info to syslog and existing named pipe, which make it possible to use with WPS pipe-based monitors, such as SysBar/2 or other."
+
+2006-07-19: v0.0.2.
+
+Author: Nikolay Kolosov, Russia (2006).
+
+Find scsimon-0.0.2.zip (82.8 KB) in the Hobbes archive: util/disk.
+
 **SMARTMON - IDE HDD S.M.A.R.T. monitor.**
 
 2005-04-10: v1.55.
@@ -192,6 +202,18 @@ Author: Frank Ambacher, Germany (2005).
 
 Find hdman115.zip (219.9 KB) with source code in the Hobbes archive: util/disk.
 
+**RxLVM - REXX library for Logical Volume Manager.**
+
+"RxLVM is a library of REXX functions for accessing information from the OS/2 Logical Volume Manager (LVM). Using these functions, you can get information about drives, volumes, and partitions, query Boot Manager, and check for removeable media.
+
+At present, you are limited on read-only, LVM functions. That is, you cannot use RxLVM to make any actual changes to volumes or partitions."
+
+2007-03-17: v0.5.1. Freeware under BSD 3-Clause license.
+
+Author: [Alexander Taylor](http://www.altsan.org/) (2006-2007).
+
+Find rxlvm_051.zip (70.2 KB) with source code in the Hobbes archive: dev/rexx.
+
 ***
 
 **HD and CD Identity**
@@ -199,3 +221,13 @@ Find hdman115.zip (219.9 KB) with source code in the Hobbes archive: util/disk.
 ***
 
 **Other Disk Utils**
+
+**PXTOOL - Plextor re-writable optical drive tester.**
+
+"PXTOOL is a command line tool to control your Plextor CD/DVD writer. You can update firmware, set silent modes, dvd+r test mode, powerec, gigarec, varirec modes with this tool."
+
+2007-08-21: v0.0.2.
+
+Author: Nikolay Kolosov, Russia (2007).
+
+Find pxtool-0.0.2.zip (594.7 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
