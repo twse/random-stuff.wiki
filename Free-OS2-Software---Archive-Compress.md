@@ -6,9 +6,9 @@
 
 4dizzy will process user-defined archives, while any descriptions for any files are preserved. 4dizzy will put a marker description for new archive files it cannot find a file_id.diz file for - any previously processed files are ignored by default."
 
-1996-10-28: v9.6. 4dizzy is cardware.
-
 Author: Olli Männistö, Finland (1996).
+
+1996-10-28: v9.6. Cardware.
 
 Find 4dizzy96.zip (54.7 KB) in the Hobbes archive: util/shell.
 
@@ -20,15 +20,17 @@ Find 4dizzy96.zip (54.7 KB) in the Hobbes archive: util/shell.
 
 "The Archive Viewer is a very simple GUI tool for viewing and extracting archive files of various types. It cannot create archives, nor is this ever planned as a feature. (This program is not intended to compete with commercial archive managers which do allow this.)"
 
+Author: [Alexander Taylor](http://www.altsan.org/) (2006-2013).
+
 2013-08-01: v2.2. Freeware under GNU GPL 2.0 license.
 
-Author: [Alexander Taylor](http://www.altsan.org/) (2006-2013).
+Download this utility as a WarpIN installer from the author's site.
 
 **KAZip - Zipfile utility.**
 
-1998-09-20: v1.0.
-
 Author: Kevin Ash, UK (1998).
+
+1998-09-20: v1.0.
 
 Find kazip1.zip (342.2 KB) in the Hobbes archive: util/archiver.
 
@@ -38,25 +40,25 @@ Find kazip1.zip (342.2 KB) in the Hobbes archive: util/archiver.
 
 Simple Zipshell consists of only some lines of Rexx-code which will create 6 program objects and 2 folders, and of 6 tiny batchfiles packing and unpacking archives."
 
-1998-08-24: v2.1.
-
 Author: [Martin Vieregg](http://www.hypermake.de/), Germany (1993-1998).
+
+1998-08-24: v2.1.
 
 Find zipshell.zip (33.3 KB) in the Hobbes archive: util/archiver.
 
 **TarGZipPM - .tar.gz user interface.**
 
-1998-11-08: v1.6. TarGZipPM is emailware.
-
 Author: Virtual Publication, UK (1998).
+
+1998-11-08: v1.6. Emailware.
 
 Find targzippm16.zip (430.8 KB) in the Hobbes archive: util/archiver.
 
 **The Archive Folder**
 
-1996-10-18: v0.32 beta.
-
 Author: Thomas Olsen, Denmark (1996).
+
+1996-10-18: v0.32 beta.
 
 Find af0_32b.zip (265.3 KB) with English and Danish versions in the Hobbes archive: util/archiver.
 
@@ -64,9 +66,9 @@ Find af0_32b.zip (265.3 KB) with English and Danish versions in the Hobbes archi
 
 "The UnZip Shell is an OS/2 PM front end for ZIP file archives. The following instructions will guide you step-by-step to installing UnZip Shell and integrating it into the Workplace Shell. The UnZip Shell allows you to activate files in your ZIP archives without unzipping the whole archive. This is handy for viewing text files, etc... Using the OS/2 Object Association feature, you can activate any object that is associated with the files contained within your archive files."
 
-1996-02-15: v1.3r.
-
 Author: John Wagner (1994-1996).
+
+1996-02-15: v1.3r.
 
 **WarpExpander - Front-end for un-archivers.**
 
@@ -76,9 +78,9 @@ Author: John Wagner (1994-1996).
 
 In some aspects, Warp Expander is a clone for OS/2 of a Haiku program (Expander). Essentially the concept and features are same in both programs so the idea of Warp Expander isn't mine."
 
-2003-12-12: v0.6.0.
-
 Author: Salvador Parra Camacho, Spain (2003).
+
+2003-12-12: v0.6.0.
 
 Find wexp060z.zip (58.6 KB) in the Hobbes archive: util/archiver.
 
@@ -86,17 +88,17 @@ Find wexp060z.zip (58.6 KB) in the Hobbes archive: util/archiver.
 
 "This is, as the name indicates, a viewer for the content of WarpIN archives. Basically WPIView acts as a frontend for WIC.EXE, which comes with each version of WarpIN."
 
-2010-06-19: v1.1.l0. Available in the Netlabs FTP server.
-
 Author: Herwig Bauernfeind, Austria (2006-2010).
+
+2010-06-19: v1.1.l0. Available in the Netlabs FTP server.
 
 **ZiPMe - PM ZIP shell.**
 
 "This is ZiPMe, a multithreaded zip shell that helps you to manage zip archives of the INFO-Zip versions zip.exe 2.0 and unzip.exe 5.1. Newer ZIP versions can be used, if there is no change in the command line arguments."
 
-1996-06-14: v1.3. ZiPMe is cardware.
-
 Author: Peter Eggert, Germany (1995-1996).
+
+1996-06-14: v1.3. Cardware.
 
 Find zipme13.zip (159.8 KB) with English and German versions in the Hobbes archive: util/archiver.
 
@@ -104,9 +106,9 @@ Find zipme13.zip (159.8 KB) with English and German versions in the Hobbes archi
 
 "ZipZap for OS/2 is a fast integrated 32bit utility that makes working with ZIP files easier than ever. Zip, unzip, view, and more."
 
-1998-01-08: v1.27. Freeware under GPL 2.0 license.
-
 Author: Gary L. Robinson (1997-2012).
+
+1998-01-08: v1.27. Freeware under GPL 2.0 license.
 
 Find ZipZap_1-27.zip (761.6 KB) in the Hobbes archive: util/archiver.
 
@@ -120,9 +122,9 @@ This is a fantastic program to pack OS/2 executables in Linear Executable (LX) f
 
 LX compresses the files in the same way as LINK386 does. The decompression algorithm is part of the OS/2 WARP program loader. So files compressed with LX are "simple" OS/2 executables. There's no additional stub program necessary to uncompress the compressed files.
 
-2017-09-26: v1.3.9. Freeware under GPL 2.0 license. Available in the bitwise works GmbH GitHub repository.
-
 Authors: originally by Andrew Zabolotny, Russia (1996-1997); maintained by Max Alekseyev, Russia (2001-2015), Silvan Scherrer / bitwise works GmbH, Switzerland (2017).
+
+2017-09-26: v1.3.9. Freeware under GPL 2.0 license. Available in the bitwise works GmbH GitHub repository.
 
 ***
 
@@ -136,9 +138,9 @@ Author: OS/2 port by Andrew A. Belov et al.
 
 **CABextract - a program to extract Microsoft Cabinet files.**
 
-2006-06-21: v1.2 - Last version for OS/2. Freeware under GPL 2.0 license.
-
 Authors: Stuart Caie, UK (2000-2018); OS/2 ports by Alex Samorukov, Russia (2002), Mentore Siesto, Italy (2011).
+
+2006-06-21: v1.2 - Last version for OS/2. Freeware under GPL 2.0 license.
 
 Go to the [CABextract website](https://www.cabextract.org.uk/) for downloads for recent versions and more.
 
@@ -150,17 +152,17 @@ Go to the [CABextract website](https://www.cabextract.org.uk/) for downloads for
 * to extract this archive following given options
 * or to create a new Zip archive or modify (update) an existing one, following given options."
 
-2018-12-17: v1.05.
-
 Author: Lothar Söns, Germany (2017-2018).
+
+2018-12-17: v1.05.
 
 Find lszipwiz-1.05.zip (397.7 KB) with help files in English and German in the Hobbes archive: util/archiver.
 
 **PMUnZip - View and extract zip files.**
 
-2007-12-07: v1.0.
-
 Author: Gunner Prießnitz, Canada (2007).
+
+2007-12-07: v1.0.
 
 Find pmunzip.zip (70.6 KB) in the Hobbes archive: util/archiver.
 
@@ -170,8 +172,8 @@ Find pmunzip.zip (70.6 KB) in the Hobbes archive: util/archiver.
 
 **WarpIN - General purpose installer.**
 
-2016-01-25: v1.0.22. Freeware under GPL 2.0 license.
+Authors: Jens Bäckman, Ulrich Möller, Netlabs et al. (1997-2016).
 
-Author: Jens Bäckman, Ulrich Möller, Netlabs et al. (1997-2016).
+2016-01-25: v1.0.22. Freeware under GPL 2.0 license.
 
 Find warpin-1-0-22.zip (1.2 MB) in the Hobbes archive: util/archiver.
