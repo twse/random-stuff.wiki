@@ -4,9 +4,9 @@
 
 "binchunker converts a CD image in a ".bin / .cue" format (sometimes ".raw / .cue" to a set of .iso and .cdr tracks. The bin/cue format is used by some popular non-Unix cd-writing software, but is not supported on most other CD burning programs. A lo of CD/VCD images distributed on the Internet are in BIN/CUE format, I've been told."
 
-1998-10-11: 1.0.0 - Last version for OS/2. Freeware under GPL 2.0 license.
-
 Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1999); Nick Lepehin, Russia (2000).
+
+1998-10-11: 1.0.0 - Last version for OS/2. Freeware under GPL 2.0 license.
 
 Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
 
@@ -24,9 +24,9 @@ Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
 
 **PMDISK - Binary file and disk editor.**
 
-2005-07-28: v1.12.
-
 Author: [Daniel Valot](http://dvalot.free.fr/), France (1991-2005).
+
+2005-07-28: v1.12.
 
 Download this utility from the author's site by using the OS/2 programs page.
 
@@ -42,9 +42,9 @@ Download this utility from the author's site by using the OS/2 programs page.
 
 EMT4PM is a utility to build disk images and write images to diak.
 
-2011-02-01: v4.39.
-
 Author: [Daniel Valot](http://dvalot.free.fr/), France (1990-2011).
+
+2011-02-01: v4.39.
 
 Download this utility from the author's site by using the OS/2 programs page.
 
@@ -54,9 +54,9 @@ Download this utility from the author's site by using the OS/2 programs page.
 
 FAT32 support is somewhat limited in OS/2 world: we have an IFS that allows us to read/write data from and to FAT32 partitions, but we cannot format them. FAT32 Blanker somewhat fills this gap, with the help of advanced disk utilities such as DFSee."
 
-2004-12-15: v0.1.5.
-
 Author: Alfredo Fernández Díaz, Spain (2004).
+
+2004-12-15: v0.1.5.
 
 Find f32blank.zip (16.8 KB) in the Hobbes archive: util/disk.
 
@@ -68,9 +68,9 @@ Unlike CHKDSK, fst does not fix the errors it finds.
 
 I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a single day. I wanted to know exactly what's going wrong."
 
-1996-08-13: v0.3f. Freeware under GPL 2.0 license.
-
 Author: Eberhard Mattes, Germany (1996).
+
+1996-08-13: v0.3f. Freeware under GPL 2.0 license.
 
 Find fst03f.zip (133.9 KB) with source code in the Hobbes archive: util/disk.
 
@@ -80,19 +80,19 @@ Find fst03f.zip (133.9 KB) with source code in the Hobbes archive: util/disk.
 
 The original disk image is not changed. A new image is produced, named KORT.IMG. If you fill in KORT.IMG in the settings of a "DOS from Drive A:" icon, you will have a plain DOS session, occupying minimal memory."
 
-1994-11-12: unnumbered version.
-
 Author: Henk den Adel, Netherlands (1994).
 
-Find kort_img.zip (23.7 KB) with English and Dutch language files in the Hobbes archive: util/disk.
+1994-11-12: Unnumbered.
+
+Find kort_img.zip (23.7 KB) with English and Dutch versions in the Hobbes archive: util/disk.
 
 **QFormat - Quick floppy formatter.**
 
 "This program will quick format 360KB, 720KB, 1.2MB and 1.44MB diskettes. This program will not format 2.88MB diskettes."
 
-1992-07-26: v1.0.
-
 Author: John K. Gotwals (1992).
+
+1992-07-26: v1.0.
 
 Find qformat.zip (17.9 KB) with source code in the Hobbes archive: util/disk.
 
@@ -104,9 +104,9 @@ Find qformat.zip (17.9 KB) with source code in the Hobbes archive: util/disk.
 
 "DSTAT reports information about your disk drives. It's very useful if you need to examine free/used space of your drives. I wrote this program to help myself in my work with network administration. Now it's easy to examine all drives and see any drive is beginning to be full."
 
-1996-06-30: v1.05.
-
 Author: Per Bjälevik / TauZero Systems, Sweden (1996).
+
+1996-06-30: v1.05.
 
 Find dstat105.zip (22.9 KB) in the Hobbes archive: util/disk.
 
@@ -114,9 +114,9 @@ Find dstat105.zip (22.9 KB) in the Hobbes archive: util/disk.
 
 "Knowdisk allows a user to view their HD setup. It also graphs out using bar graphs the free and used space."
 
-1995-06-23: v1.3.
-
 Author: Pete Graszer (1995).
+
+1995-06-23: v1.3.
 
 Find knowdisk.zip (413.2 KB) in the Hobbes archive: util/disk.
 
@@ -124,17 +124,17 @@ Find knowdisk.zip (413.2 KB) in the Hobbes archive: util/disk.
 
 "SCSIMON is a simple command line tool to show status for your SCSI HDD. It prints out revision, manufacture date, start/stop count, drive temperature and error counters and log. Along with printing human readable info to stdout, SCSIMON can periodically print formatted info to syslog and existing named pipe, which make it possible to use with WPS pipe-based monitors, such as SysBar/2 or other."
 
-2006-07-19: v0.0.2.
-
 Author: Nikolay Kolosov, Russia (2006).
+
+2006-07-19: v0.0.2.
 
 Find scsimon-0.0.2.zip (82.8 KB) in the Hobbes archive: util/disk.
 
 **SMARTMON - IDE HDD S.M.A.R.T. monitor.**
 
-2005-04-10: v1.55.
-
 Author: Andrew A. Belov, Russia (2005).
+
+2005-04-10: v1.55.
 
 Find smartmon.zip (39.8 KB) with source code in the Hobbes archive: util/disk.
 
@@ -142,9 +142,9 @@ Find smartmon.zip (39.8 KB) with source code in the Hobbes archive: util/disk.
 
 "smartmontools contains utilities that control and monitor storage devices using the Self-Monitoring, Analysis and Reporting Technology (SMART) system build into ATA/SATA and SCSI/SAS hard drives and solid-state drives. This is used to check the reliability of the drive and to predict drive failures."
 
-2017-04-23: v6.6 r4424 - Last version for OS/2. Freeware under GPL 2.0 license.
-
 Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); original smartsuite package by Michael Cornwell and Andre M. Hedrick; OS/2 port by Alex Samorukov, Russia (2017).
+
+2017-04-23: v6.6 r4424 - Last version for OS/2. Freeware under GPL 2.0 license.
 
 Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, mailing list for support and other questions, documentation and more.
 
@@ -160,9 +160,9 @@ My initial purpose was to get limited read only access to ext2fs partitions from
 
 I've improved it to reuse as much original ext2fs code as possible in order to get an almost full featured ext2fs driver on OS/2. I wrote a kind of IFS to VFS translation layer, and ported some Linux kernel services in order to minimize the changes required into the ext2fs sources. Now that ext2-os2 is 32 bits, these changes are minimal."
 
-1997-08-10: v2.40. Freeware under GPL 2.0 license.
-
 Author: Matthieu Willm, Belgium (1995-1997).
+
+1997-08-10: v2.40. Freeware under GPL 2.0 license.
 
 Find ext2_240.zip (2.2 MB) in the Hobbes archive: system/drivers/filesys.
 
@@ -170,9 +170,9 @@ Find ext2_240.zip (2.2 MB) in the Hobbes archive: system/drivers/filesys.
 
 FAT32.IFS for OS/2 will allow you to access FAT32 partitions (max 32 Gb, non removable) from OS/2.
 
-2018-10-16: v0.10 rev 378. Freeware under LGPL 2.1 license.
-
 Authors: Valery V. Sedletski, Russia (2017-2018); originally by Henk Kelder, Netherlands (2002).
+
+2018-10-16: v0.10 rev 378. Freeware under LGPL 2.1 license.
 
 Download this utility in the OSFree ftp server.
 
@@ -182,9 +182,9 @@ Download this utility in the OSFree ftp server.
 
 The TVFS provides a virtual OS/2 file system that combines symbolic links, search paths, and permissions. Through the TVFS, local and remote file systems may be combined into a single, virtual file system."
 
-1998-04-13: v2.11. Freeware under IBM EWS license.
-
 Authors: Tim Francis and Mark D. Leitch for IBM (1994-1998).
+
+1998-04-13: v2.11. Freeware under IBM EWS license.
 
 Find tvfs211 as an executable file in the Hobbes archive or as a zipped archive in the IBM ftp server.
 
@@ -196,9 +196,9 @@ Find tvfs211 as an executable file in the Hobbes archive or as a zipped archive 
 
 "It's a replacement for the Logical Volume Manager Graphical Interface (lvmgui) on the OS/2 Warp Family. It supports FAT32, NTFS and Linux partitions."
 
-2005-12-17: v1.1.5.
-
 Author: Frank Ambacher, Germany (2005).
+
+2005-12-17: v1.1.5.
 
 Find hdman115.zip (219.9 KB) with source code in the Hobbes archive: util/disk.
 
@@ -208,9 +208,9 @@ Find hdman115.zip (219.9 KB) with source code in the Hobbes archive: util/disk.
 
 At present, you are limited on read-only, LVM functions. That is, you cannot use RxLVM to make any actual changes to volumes or partitions."
 
-2007-03-17: v0.5.1. Freeware under BSD 3-Clause license.
-
 Author: [Alexander Taylor](http://www.altsan.org/) (2006-2007).
+
+2007-03-17: v0.5.1. Freeware under BSD 3-Clause license.
 
 Find rxlvm_051.zip (70.2 KB) with source code in the Hobbes archive: dev/rexx.
 
@@ -226,8 +226,8 @@ Find rxlvm_051.zip (70.2 KB) with source code in the Hobbes archive: dev/rexx.
 
 "PXTOOL is a command line tool to control your Plextor CD/DVD writer. You can update firmware, set silent modes, dvd+r test mode, powerec, gigarec, varirec modes with this tool."
 
-2007-08-21: v0.0.2.
-
 Author: Nikolay Kolosov, Russia (2007).
+
+2007-08-21: v0.0.2.
 
 Find pxtool-0.0.2.zip (594.7 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
