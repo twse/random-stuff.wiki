@@ -122,7 +122,7 @@ Author: Peter R. Flass (2001-2002).
 
 2002-01-24: Unnumbered.
 
-Find writboot.zip (33.9 KB) with source code in the Hobbea archive: util/disk.
+Find writboot.zip (33.9 KB) with source code in the Hobbes archive: util/disk.
 
 ***
 
