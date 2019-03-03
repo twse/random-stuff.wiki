@@ -10,6 +10,24 @@ Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by
 
 Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
 
+**cdrdao - write CD-R/RW in Disc-At-Once mode.**
+
+"cdrdao creates audio and data CD-Rs in disk-at-once (DAO) mode driven by a description file called toc-file. In DAO mode it is possible to create non-standard track pre-gaps that have other lengths than 2 seconds and contain non-zero audio data. This is for example useful to divide live recordings into tracks where 2 second gaps would be kind of irritating."
+
+Authors: Andreas Müller, Germany (2002-2005); OS/2 ports by Nikolay Kolosov, Russia (2006), Chris Wohlgemuth, Germany (2000).
+
+Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, supported optical drives and more.
+
+**mkhybrid - make ISO9660FS/HFS shared hybrid CD volume.**
+
+"mkhybrid is effectively a pre-mastering program to generate an HFS/ISO9660/JOLIET hybrid filesystem. It is based on mkisofs(1) and will generate a pure ISO9660 filesystem unless the HFS hybrid command line options are given."
+
+Authors: James Peaeson, UK (1997-1998); OS/2 port by Bohumír Hoření, Czech Republic (1998).
+
+1998-08-24: v1.12a4.67. Freeware under GPL 2.0 license.
+
+Find mkhybrid.zip (576.4 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
+
 ***
 
 **Defraggers**
@@ -95,6 +113,16 @@ Author: John K. Gotwals (1992).
 1992-07-26: v1.0.
 
 Find qformat.zip (17.9 KB) with source code in the Hobbes archive: util/disk.
+
+**WRITBOOT - Write a bootblock on a floppy.**
+
+"WRITBOOT is a small program to write a floppy bootblock from a binary file. The file should be exactly 512 bytes long, and may be generated e.g. using the ```-f bin``` option of NASM. The contents of the file are checked only in length = 512 bytes and signature in bytes 510 and 511 is \\x55 \\xAA."
+
+Author: Peter R. Flass (2001-2002).
+
+2002-01-24: Unnumbered.
+
+Find writboot.zip (33.9 KB) with source code in the Hobbea archive: util/disk.
 
 ***
 
