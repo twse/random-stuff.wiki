@@ -22,7 +22,7 @@ Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for rec
 
 "mkhybrid is effectively a pre-mastering program to generate an HFS/ISO9660/JOLIET hybrid filesystem. It is based on mkisofs(1) and will generate a pure ISO9660 filesystem unless the HFS hybrid command line options are given."
 
-Authors: James Peaeson, UK (1997-1998); OS/2 port by Bohumír Hoření, Czech Republic (1998).
+Authors: James Pearson, UK (1997-1998); OS/2 port by Bohumír Hoření, Czech Republic (1998).
 
 1998-08-24: v1.12a4.67. Freeware under GPL 2.0 license.
 
@@ -249,6 +249,14 @@ Find rxlvm_051.zip (70.2 KB) with source code in the Hobbes archive: dev/rexx.
 ***
 
 **Other Disk Utils**
+
+**HDD_VHD - Convert Virtual PC hard disk images.**
+
+Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
+
+2005-06-13: Unnumbered.
+
+Find hdd_vhd.zip (63.5 KB) with compiled binaries for Linux, OS/2 and Windows in the Hobbes archive: util/file.
 
 **PXTOOL - Plextor re-writable optical drive tester.**
 
