@@ -166,6 +166,16 @@ Author: Gunner Prießnitz, Canada (2007).
 
 Find pmunzip.zip (70.6 KB) in the Hobbes archive: util/archiver.
 
+**XDSKF - Self-extract DSK files.**
+
+"The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with SAVEDSKF or EMT Suite). For the task of extracting the image to a diskette using this extension, the LOADDSKF program is being embedded in self-extracting diskette image executables."
+
+Author: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2004).
+
+2004-03-10: v1.00.
+
+Find xdskf100.zip (96.8 KB) in the Hobbes archive: util/system.
+
 ***
 
 **Installers**
