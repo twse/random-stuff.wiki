@@ -56,6 +56,16 @@ Download this utility from the author's site by using the OS/2 programs page.
 
 **Floppy Disk and Drive Utils**
 
+**BOOTOS2 - Tool to create OS/2 boot disks or OS/2 boot partitions.**
+
+BOOTOS2 is a program to create OS/2 boot diskettes or an OS/2 maintenance partition.
+
+Author: Kenneth A. Kahn / IBM Poughkeepsie N.Y. (1999).
+
+1999-10-31: v9.26. Freeware under IBM EWS license.
+
+Find bootos2.zip (330.6 KB) in the Hobbes archive: util/system.
+
 **EMT4PM - Diskette imager.**
 
 EMT4PM is a utility to build disk images and write images to diak.
@@ -78,20 +88,6 @@ Author: Alfredo Fernández Díaz, Spain (2004).
 
 Find f32blank.zip (16.8 KB) in the Hobbes archive: util/disk.
 
-**File System Tool - Check HPFS and FAT partitions.**
-
-"fst (File System Tool) is a tool for checking filesystems, like CHKDSK, and for displaying information about filesystems. Currently, fst supports HPFS and FAT (FAT support is quite untested).
-
-Unlike CHKDSK, fst does not fix the errors it finds.
-
-I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a single day. I wanted to know exactly what's going wrong."
-
-Author: Eberhard Mattes, Germany (1996).
-
-1996-08-13: v0.3f. Freeware under GPL 2.0 license.
-
-Find fst03f.zip (133.9 KB) with source code in the Hobbes archive: util/disk.
-
 **KORT_IMG - Compress DOS images booted on a floppy disk.**
 
 "KORT_IMG converts a large disk image into a smaller one. The program shrinks the length of a bootable image to the total length of all files as mentioned in the directory of the diskette. So it is of vital importance to align the files on the diskette before the disk is converted into an image (VMDISK). No unoccupied clusters must be present between files. It will ruin your image.
@@ -103,6 +99,16 @@ Author: Henk den Adel, Netherlands (1994).
 1994-11-12: Unnumbered.
 
 Find kort_img.zip (23.7 KB) with English and Dutch versions in the Hobbes archive: util/disk.
+
+**PmDup - Diskette copier.**
+
+"PmDup was designed to simple copy, compare, format, verify & erase (removeable) disks."
+
+Author: Roland Mayer, Germany (1994).
+
+1994-10-12: v1.03.
+
+Find pmdup13.zip (34.6 KB) in the Hohbes archive: util/disk.
 
 **QFormat - Quick floppy formatter.**
 
@@ -128,6 +134,16 @@ Find writboot.zip (33.9 KB) with source code in the Hobbes archive: util/disk.
 
 **Hard Disk Analysis, Repair, Recovery**
 
+**DriveCheck - Graphical REXX wasted drive space scanner.**
+
+"DriveCheck is a REXX program to scan a drive and determine wasted space for both the HPFS and FAT file systems."
+
+1996-11-27: v.034.
+
+Author: Mike Ruskai (1996).
+
+Find drchk034.zip (19.3 KB) in the Hobbes archive: util/disk.
+
 **DSTAT - Reports information about your disk drives.**
 
 "DSTAT reports information about your disk drives. It's very useful if you need to examine free/used space of your drives. I wrote this program to help myself in my work with network administration. Now it's easy to examine all drives and see any drive is beginning to be full."
@@ -137,6 +153,20 @@ Author: Per Bjälevik / TauZero Systems, Sweden (1996).
 1996-06-30: v1.05.
 
 Find dstat105.zip (22.9 KB) in the Hobbes archive: util/disk.
+
+**File System Tool - Check HPFS and FAT partitions.**
+
+"fst (File System Tool) is a tool for checking filesystems, like CHKDSK, and for displaying information about filesystems. Currently, fst supports HPFS and FAT (FAT support is quite untested).
+
+Unlike CHKDSK, fst does not fix the errors it finds.
+
+I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a single day. I wanted to know exactly what's going wrong."
+
+Author: Eberhard Mattes, Germany (1996).
+
+1996-08-13: v0.3f. Freeware under GPL 2.0 license.
+
+Find fst03f.zip (133.9 KB) with source code in the Hobbes archive: util/disk.
 
 **KNOWDISK**
 
@@ -175,6 +205,16 @@ Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); or
 2017-04-23: v6.6 r4424 - Last version for OS/2. Freeware under GPL 2.0 license.
 
 Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, mailing list for support and other questions, documentation and more.
+
+**Waste/2 - Calculate space lost to cluster size.**
+
+"Waste/2 is a utility program designed to calculate the amount of disk space lost to cluster size allocation. No matter the size of a file, full clusters must be allocated to hold them, regardless of if an integer number of clusters is required. For instance, a 1 byte file still uses a complete cluster."
+
+Author: Paul S. Gazo, Canada (1993-1994).
+
+1994-06-02: v1.00.
+
+Find waste2.zip (13.8 KB) in the Hobbes archive: util/disk.
 
 ***
 
