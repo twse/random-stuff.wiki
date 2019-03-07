@@ -10,7 +10,7 @@ Author: Rolf Lochbühler, Germany (1999).
 
 Find alfld_15.zip (4.8 KB) in the Hobbes archive: util/disk.
 
-**chdate - File date chane utility.**
+**chdate - File date change utility.**
 
 "This file date change utility was written in response to a need expressed by some people in the Fidonet Muffin echo."
 
@@ -409,3 +409,15 @@ Author: Mike Ruskai (1999).
 1999-11-27: v0.02.
 
 Find hpfsut02.zip (57.8 KB) with source code in the Hobbes archive: util/disk.
+
+***
+
+**Utility Collections**
+
+**DIRtools - REXX utilities to copy, delete or display files in directory trees.**
+
+Author: Daniel Hellerstein (2002-2003).
+
+2003-01-20: v1.16d.
+
+Find dirtools_v116d.zip (187.9 KB) in the Hobbes archive: util/disk.
