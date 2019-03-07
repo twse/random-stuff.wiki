@@ -1,10 +1,10 @@
-**CD-ROM Utils**
+**CD and DVD Utils**
 
 **binchunker - Convert .bin and .cue files to .iso and .cdr tracks.**
 
 "binchunker converts a CD image in a ".bin / .cue" format (sometimes ".raw / .cue" to a set of .iso and .cdr tracks. The bin/cue format is used by some popular non-Unix cd-writing software, but is not supported on most other CD burning programs. A lot of CD/VCD images distributed on the Internet are in BIN/CUE format, I've been told."
 
-Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1999); Nick Lepehin, Russia (2000).
+Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1999); Nikolay Kolosov, Russia (2000).
 
 1998-10-11: 1.0.0 - Last version for OS/2. Freeware under GPL 2.0 license.
 
@@ -14,7 +14,7 @@ Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
 
 "cdrdao creates audio and data CD-Rs in disk-at-once (DAO) mode driven by a description file called toc-file. In DAO mode it is possible to create non-standard track pre-gaps that have other lengths than 2 seconds and contain non-zero audio data. This is for example useful to divide live recordings into tracks where 2 second gaps would be kind of irritating."
 
-Authors: Andreas Müller, Germany (2002-2005); OS/2 ports by Nikolay Kolosov, Russia (2006), Chris Wohlgemuth, Germany (2000).
+Authors: Andreas Müller, Denis Leroy et al. (2002-2005); OS/2 ports by Nikolay Kolosov, Russia (2006), Chris Wohlgemuth, Germany (2000).
 
 Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, supported optical drives and more.
 
@@ -68,7 +68,7 @@ Find bootos2.zip (330.6 KB) in the Hobbes archive: util/system.
 
 **EMT4PM - Diskette imager.**
 
-EMT4PM is a utility to build disk images and write images to diak.
+EMT4PM is a utility to build disk images and write images to disk.
 
 Author: [Daniel Valot](http://dvalot.free.fr/), France (1990-2011).
 
@@ -99,6 +99,16 @@ Author: Henk den Adel, Netherlands (1994).
 1994-11-12: Unnumbered.
 
 Find kort_img.zip (23.7 KB) with English and Dutch versions in the Hobbes archive: util/disk.
+
+**PM Disk Map - Produces a map of all disk drives.**
+
+"PM Disk Map is a PM program intended to help you manage disk space. With it you'll be able to graphically see how much of your disk space is consumed by directories."
+
+Author: Joël Armengaud, France (1990).
+
+1990: v1.0.
+
+Find diskmap.zip (26.3 KB) in the Hobbes archive: util/disk.
 
 **PmDup - Diskette copier.**
 
