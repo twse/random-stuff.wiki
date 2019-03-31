@@ -8,7 +8,7 @@ Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by
 
 1998-10-11: 1.0.0 - Last version for OS/2. Freeware under GPL 2.0 license.
 
-Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
+Go to the [binchunker website](http://he.fi/bchunk/) for recent versions and more.
 
 **cdrdao - write CD-R/RW in Disc-At-Once mode.**
 
@@ -17,6 +17,40 @@ Go to the [binchunker website](http://he.fi/bchunk/) for recent versions.
 Authors: Andreas Müller, Denis Leroy et al. (2002-2005); OS/2 ports by Nikolay Kolosov, Russia (2006), Chris Wohlgemuth, Germany (2000).
 
 Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, supported optical drives and more.
+
+**lsdvd - Print information about the contents of structure of each DVD.**
+
+Authors: Chris Phillips, Petter Reinholdtsen, Steve Dibb et al. (2002-2014); OS/2 port by Nikolay Kolosov, Russia (2006).
+
+2005-12-12: v0.16 - Last version for OS/2. Freeware under GPL 2.0 license.
+
+Go to the SourceForge project page for releases and more.
+
+**dvdauthor - DVD authoring tools.**
+
+"DVDAuthor is a set of tools to help you author the file and directory structure of a DVD-Video disc, including programmatic commands for implementing interactive behaviour."
+
+Authors: originally by Scott Smith (2002-2010); maintained by Lawrence D'Oliveiro (2010-2017); OS/2 port by Nikolay Kolosov, Russia (2004-2007).
+
+2007-01-01: v0.6.12 alpha 2992 - Last version for OS/2. Freeware under GPL 2.0 license.
+
+Go to the [dvdauthor website](http://dvdauthor.sourceforge.net/) for downloads for recent versions, documentation and more.
+
+**DVDDAO - Burn disks to rewritable optical drives.**
+
+"DVDDAO is a simple command line tool to burn various CD/DVD/HDDVD/BluRay disks.
+
+DVDDAO supports writing to CD-R, CD-RW, DVD-R, DVD-RW, DVD+R, DVD+R DL, DVD+RW, DVD-RAM, BDR, BDRE.
+
+DVDDAO writes the image file to CD/DVD/HDDVD/BluRay containin the desired filesystem, not the ordinary files. To create such image one can use i.e. mkisofs utility.
+
+Also DVDDAO can copy image from CD/DVD/HDDVD/BluRay to hdd, verify your media, do the read quality check, copy from one CD/DVD/HDDVD/BluRay RW device to another CD/DVD/HDDVD/BluRay RW device on-the-fly and finally copy files across ordinal partitions with splitting and joining ;)"
+
+Author: Nikolay Kolosov, Russia (2010).
+
+2010-10-10: v2.0.6.
+
+Find dvddao-2.0.6.zip (214.3 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
 **mkhybrid - make ISO9660FS/HFS shared hybrid CD volume.**
 

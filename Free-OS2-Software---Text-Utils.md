@@ -106,7 +106,7 @@ GDIFF will work on any type of file, it is NOT limited to text files."
 
 Author: Daniel Hellerstein (1999).
 
-1999-11+23: Unnumbered version.
+1999-11-23: Unnumbered version.
 
 Find gdiff.zip (190.5 KB) with source code in the Hobbes archive: util/file.
 
@@ -212,7 +212,7 @@ Find kkc2e111.zip (83.5 KB) with Japanese documentation in the Hobbes archive: u
 
 **Rh**
 
-"Rh makes the job of finding files easier by allowing the user to enter real C expressions. This notation is much easier to master than the notation used by the find(1) command, because most Unix users already know C. In addition to being easier to use than find(1), rh expressions can be used to select the desired files."
+"Rh makes the job of finding files easier by allowing the user to enter real C expressions. This notation is much easier to master than the notation used by the ```find(1)``` command, because most Unix users already know C. In addition to being easier to use than ```find(1)```, rh expressions can be used to select the desired files."
 
 Authors: Ken Stauffer / University of Calgary, Canada; OS/2 port by Kai-Uwe Rommel, Germany (1990).
 
