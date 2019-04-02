@@ -831,11 +831,11 @@ GIMP can also be used as a paint program. It features a set of drawing and paint
 
 GIMP offers a variety of plug-ins that perform a variety of image manipulations. Examples include bumpmap, edge detect, gaussian blur, and many others. In addition, GIMP has several scripting extensions which allow for advanced non-interactive processing and creation of images."
 
-Authors: Original GIMP by Spencer Kimball and Peter Mattis (1995-1998); maintained by Michael Natterer (1999-2026); OS/2 ports by Hung-Chi Chu, Taiwan (1998), Frank Giessler, Germany (2005) et al.
+Authors: Original GIMP by Spencer Kimball and Peter Mattis (1995-1998); maintained by Sven Neumann, Michael Natterer et al. (1999-2026); OS/2 ports by Hung-Chi Chu, Taiwan (1998), Frank Giessler, Germany (2005) et al.
 
-2005-06-27: v2.2.8 - Last version for OS/2. Free under GPL 3.0 license.
+2005-06-27: v2.2.8 - Last version for OS/2. Freeware under GPL 3.0 license.
 
-Go to the [GIMP website](https://www.gimp.org/) for downloads for other OSes, tutorials, wiki, data sets, mailing lists, and more. Use the GitLab repository hosted by GNOME to report bugs or suggest new features.
+Go to the [GIMP website](https://www.gimp.org) for downloads for other OSes, tutorials, wiki, data sets, mailing lists, and more. Use the GitLab GNOME server to report bugs or suggest new features for recent versions.
 
 ## Knotter — Interactive designer for Celtic knots.
 Knotter is a free and open source customizable interlace designer. 

@@ -142,7 +142,7 @@ The original disk image is not changed. A new image is produced, named KORT.IMG.
 
 Author: Henk den Adel, Netherlands (1994).
 
-1994-11-12: Unnumbered.
+1994-11-12: Unnumbered release.
 
 Find kort_img.zip (23.7 KB) with English and Dutch versions in the Hobbes archive: util/disk.
 
@@ -182,7 +182,7 @@ Find qformat.zip (17.9 KB) with source code in the Hobbes archive: util/disk.
 
 Author: Peter R. Flass (2001-2002).
 
-2002-01-24: Unnumbered.
+2002-01-24: Unnumbered release.
 
 Find writboot.zip (33.9 KB) with source code in the Hobbes archive: util/disk.
 
@@ -350,7 +350,7 @@ Find rxlvm_051.zip (70.2 KB) with source code in the Hobbes archive: dev/rexx.
 
 Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
 
-2005-06-13: Unnumbered.
+2005-06-13: Unnumbered release.
 
 Find hdd_vhd.zip (63.5 KB) with compiled binaries for Linux, OS/2 and Windows in the Hobbes archive: util/file.
 

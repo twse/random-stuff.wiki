@@ -1,4 +1,4 @@
-**ASCII Charts**
+﻿**ASCII Charts**
 
 **ASCII Table**
 
@@ -62,7 +62,7 @@ Find beediff19-os2.zip (237.5 KB) in the Hobbes archive: util/file.
 
 Authors: The Regents of the University of California (1987-1993); OS/2 port by Yuri Baranov, Russia (2001).
 
-2001-03-13: Unnumbered. Freeware under BSD 4-Clause and GPL 2.0 licenses.
+2001-03-13: Unnumbered release. Freeware under BSD 4-Clause and GPL 2.0 licenses.
 
 Find cmp.zip (64.8 KB) in the Hobbes archive: util/file.
 
@@ -82,7 +82,7 @@ Find compbin.zip (21.5 KB) in the Hobbes archive: util/file.
 
 Authors: Dave Pullin, Barney Scott, UK (1991).
 
-1991-01-14: Unnumbered.
+1991-01-14: Unnumbered release.
 
 Find contrast.zip (56.4 KB) in the Hobbes archive: util/file.
 
@@ -106,7 +106,7 @@ GDIFF will work on any type of file, it is NOT limited to text files."
 
 Author: Daniel Hellerstein (1999).
 
-1999-11-23: Unnumbered version.
+1999-11-23: Unnumbered release.
 
 Find gdiff.zip (190.5 KB) with source code in the Hobbes archive: util/file.
 
@@ -140,7 +140,7 @@ Find linedif107.zip (110.5 KB) with source code (German) in the Hobbes archive: 
 
 Author: Myung-Hun Ko, South Korea (2005).
 
-2005-08-17: Unnumbered.
+2005-08-17: Unnumbered release.
 
 Find krn.zip (18.7 KB) in the Hobbes archive: util/file.
 
@@ -186,7 +186,7 @@ Find dbls.zip (8.0 KB) in the Hobbes archive: util/disk.
 
 Author: Manfred Agne, Germany (2001).
 
-2001-08-09: Unnumbered.
+2001-08-09: Unnumbered release.
 
 Find findnew.zip (1.8 KB) in the Hobbes archive: util/file.
 
@@ -290,7 +290,7 @@ It is also possible to use RxMulch as a function for other REXX-programs."
 
 Author: Rony G. Flatscher, Austria (1996).
 
-1996-11-25: Unnumbered.
+1996-11-25: Unnumbered release.
 
 Find rxmulch2.zip (41.7 KB) in the Hobbes archive: dev/rexx.
 
@@ -320,7 +320,7 @@ This utility converts UNIX to DOS newlines.
 
 Authors: Rahul Dhesi; OS/2 port by Darrel R. Hankerson (1992).
 
-1992-08-26: Unnumbered.
+1992-08-26: Unnumbered release.
 
 Find flip1os2.zip (33.4 KB) in the Hobbes archive: util/file.
 
@@ -366,7 +366,7 @@ Find textc092.zip (448.2 KB) with documentation source code in the Hobbes archiv
 
 Author: Stephen Loomis (1996-2004).
 
-1996-07-19: Unnumbered. Freeware under GPL 2.0 license.
+1996-07-19: Unnumbered release. Freeware under GPL 2.0 license.
 
 Find unhtml.zip (179.6 KB) with source code in the Hobbes archive: internet/www/util.
 

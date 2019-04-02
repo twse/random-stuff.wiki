@@ -1,4 +1,4 @@
-**Attribute, Date, Time**
+﻿**Attribute, Date, Time**
 
 **AllFolders - Set extended attributes on directories.**
 
@@ -26,7 +26,7 @@ Find chdate10.zip (16.4 KB) in the Hobbes archive: util/file.
 
 Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
 
-2005-07-03: Unnumbered. Only works with the US Roman (437) and Latin-1 (850) codepages.
+2005-07-03: Unnumbered release. Only works with the US Roman (437) and Latin-1 (850) codepages.
 
 Find dlurlea.zip (14.8 KB) in the Hobbes archive: util/network/tcpip.
 
@@ -44,7 +44,7 @@ Find eabr031.zip (65.3 KB) in the Hobbes archive: util/disk.
 
 Author: [Stéphane Charette](http://charette.no-ip.com:81/main_apps.html) (2001).
 
-2001-07-04: Unnumbered.
+2001-07-04: Unnumbered release.
 
 Find filesetdatetime.zip (23.8 KB) with source code in the Hobbes archive: util/disk.
 
@@ -84,7 +84,7 @@ Find vfatmon12.zip (146.6 KB) with source code in the Hobbes archive: util/disk.
 
 Author: [Norbert Heller](http://www.4-n.de/), Germany (1998).
 
-1998-05-23: Unnumbered. Freeware under GNU GPL 2.0 license.
+1998-05-23: Unnumbered release. Freeware under GNU GPL 2.0 license.
 
 Find clone_kill.zip (141.0 KB) with source code in the Hobbes archive: util/file.
 
@@ -120,7 +120,7 @@ Find pmwip101.zip (79.6 KB) in the Hobbes archive: util/disk.
 
 Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (1999).
 
-1999-06-21: Unnumbered.
+1999-06-21: Unnumbered release.
 
 Find r_eadata.zip (12.2 KB) in the Hobbes archive: util/disk.
 
@@ -148,7 +148,7 @@ Find xdel109.zip (75.4 KB) in the Hobbes archive: util/disk.
 
 Author: Wonkoo Kim (1995-1997).
 
-1997-04-14: Unnumbered.
+1997-04-14: Unnumbered release.
 
 Find zipdel.zip (4.3 KB) in the Hobbes archive: util/archiver.
 
@@ -160,7 +160,7 @@ Find zipdel.zip (4.3 KB) in the Hobbes archive: util/archiver.
 
 Author: Rupert Weber-Henschel, Germany (1998).
 
-1998-02-18: Unnumbered. Freeware under GPL 2.0 license.
+1998-02-18: Unnumbered release. Freeware under GPL 2.0 license.
 
 Find rwpc.zip (38.8 KB) with source code in the Hobbes archive: util/misc.
 
@@ -234,7 +234,7 @@ Find rcopy01.zip (13.1 KB) with source code in the Hobbes archive: util/file.
 
 Author: Fritz Schori, Switzerland (2010).
 
-2010-05-14: Unnumbered.
+2010-05-14: Unnumbered release.
 
 Find dhrename.zip (26.7 KB) with source code in the Hobbes archive: util/file.
 
@@ -252,7 +252,7 @@ This utility renames all files to non-blanked files and removes brackets in the 
 
 Author: Ingmar Hensler, Germany (2002).
 
-2002-03-29: Unnumbered.
+2002-03-29: Unnumbered release.
 
 Find ren_blank.zip (34.3 KB) with German docs and source code in the Hobbes archive: util/file.
 
@@ -344,7 +344,7 @@ Find psplit2.zip (17.6 KB) with compiled binaries for DOS and OS/2 in the Hobbes
 
 Author: Enrico Demarin, Italy (1994).
 
-1994: Unnumbered.
+1994: Unnumbered release.
 
 Find spacca.zip (25.3 KB) in the Hobbes archive: util/disk.
 
@@ -374,7 +374,7 @@ The program depends on the date and time of the files."
 
 Author: Stephan Gerle, Germany (1994).
 
-1994-04-08: Unnumbered.
+1994-04-08: Unnumbered release.
 
 Find eqtree.zip (23.8 KB) with source code in the Hobbes archive: util/disk.
 

@@ -54,7 +54,7 @@ Author: nosleep software (2002-2010).
 
 Author: [Collin R. Mulliner](http://www.mulliner.org/palm/) (2001-2005).
 
-2005-01-01: v0.99. Source code is available under GNU GPL 2.0 license since 0.9 Beta 4.2.
+2005-01-01: v0.99. Freeware under GPL 2.0 license.
 
 [Download gentleman.zip](http://www.mulliner.org/palm/gentleman.zip) (38.6K).
 
