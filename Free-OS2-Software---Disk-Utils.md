@@ -1,4 +1,16 @@
-**CD and DVD Utils**
+﻿**CD and DVD Utils**
+
+**Audio-CD-Creator / Data-CD-Creator**
+
+"Audio-CD-Creator helps you creating audio CDs with CDRecord/2 and cdrdao. It works also as a frontend for any grabber program. As a folder subclass it uses features of the WPS like Drag and Drop and context menus.
+
+Data-CD-Creator helps you creating data CDs with CDRecord/2. It shields you from the command line syntax of CDRecord/2 and mkisofs. As a folder subclass it uses features of the WPS like Drag and Drop and context menus."
+
+Author: Chris Wohlgemuth, Germany (2000-2005).
+
+2005-02-20: v0.56. Freeware under GPL 2.0 license.
+
+Find audiocdcreator_056.zip (1.7 MB) with source code in the Hobbes archive: apps/mmedia/cd/cd-r.
 
 **binchunker - Convert .bin and .cue files to .iso and .cdr tracks.**
 
@@ -276,7 +288,7 @@ Author: Matthieu Willm, Belgium (1995-1997).
 
 1997-08-10: v2.40. Freeware under GPL 2.0 license.
 
-Find ext2_240.zip (2.2 MB) in the Hobbes archive: system/drivers/filesys.
+Find ext2_240.zip (2.2 MB) with source code in the Hobbes archive: system/drivers/filesys.
 
 **FAT32**
 
