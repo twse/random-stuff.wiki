@@ -1,11 +1,87 @@
 **Audio MPEG (MP3) Players**
 
+**AudioCenter - Music player front-end.**
+
+"AudioCenter is an OS/2 audio program Front-End that can control many audio players. Its main purpose is to integrated all music file formats into a common user interface. This method allows the user to combine many music file formats into a single queue. AudioCenter takes care of all the players for you so that you don't have to think about what play can play what files. Since all the audio file types will be associated with AudioCenter, there is no need for you to worry about closing one player before starting another. Let AudioCenter take care of all of this for you. What could be easier!"
+
+Author: Kevin Langman, Canada (1998-2001).
+
+2001-08-14: v1.00.
+
+Find audc100.zip (116.7 KB) in the Hobbes archive: apps/media/jukebox.
+
+***
+
 **Interactive & Command Line Audio CD Players**
+
+***
 
 **MIDI Players**
 
+***
+
 **MOD Players**
+
+**Dual Module Player - Simple, fast module player.**
+
+"Dual Module Player is a program for playing music modules on different sound systems on IBM PC compatible machines. It uses DSMI sound programming interface (Digital Sound & Music Interface) to achieve high quality sound and wide sound card support."
+
+Author: Julien Pierre (1995-1996).
+
+1996-07-11: v1.09.
+
+Find dmp109.zip (242.3 KB) with source code in the Hobbes archive: apps/mmedia/music/mod/players.
+
+**PowerMOD - Small MOD music player.**
+
+PowerMOD is a small MOD music player with real time adjustable controls. It does not use any form of fixed point or floating point mathematics to achieve the resampling but uses a form of the Bresnham algorithm to eliminate rounding errors that may occur using the former techniques."
+
+Author: Antony T Curtis, UK (1996-1998).
+
+1998-08-28: v0.39.
+
+Find pmod039.zip (73.0 KB) in the Hobbes archive: apps/mmedia/music/mod/players.
+
+**UltiMOD - MOD player.**
+
+Author: Sander van Leeuwen, Netherlands (1995-1996).
+
+1996-10-01: v1.5.
+
+Find ultra120.zip (337.5 KB) in the Hobbes archive: apps/mmedia/music/mod/players.
+
+***
 
 **Sound File Players**
 
+***
+
 **Workplace Shell Audio CD Players**
+
+**CD in a Box**
+
+"This is a program to play audio CDs using MMPM/2."
+
+Author: Lyndsay A Roger, New Zealand (1994-1996).
+
+1996-04-10: v1.66.
+
+Find cdbox166.zip (106.8 KB) in the Hobbes archive: apps/mmedia/cd/player.
+
+**DB CD Player - Audio CD player with CD info database.**
+
+Author: Frank Carlsson, Sweden (1996).
+
+1996-04-13: v0.21.
+
+Find dbcdp021.zip (582.0 KB) in the Hobbes archive: apps/mmedia/cd/player.
+
+**WarpCD - CD player with WinAmp skin support.**
+
+"WarpCD is a CD player with WinAmp skin support. Three skins are included. This player uses the IOCtrl interface and therefore doesn't need MMOS2. Full source is included."
+
+Author: Chris Wohlgemuth, Germany (2000). Freeware under GPL 2.0 license.
+
+2000-10-27: v0.2.0.
+
+Find warpcd-v0_2_0.zip (141.5 KB) as a WarpIN installer with source code in the Hobbes archive: apps/mmedia/misc.
