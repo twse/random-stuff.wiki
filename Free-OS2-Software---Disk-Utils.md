@@ -30,14 +30,6 @@ Authors: Andreas Müller, Denis Leroy et al. (2002-2005); OS/2 ports by Nikolay 
 
 Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, supported optical drives and more.
 
-**lsdvd - Print information about the contents of structure of each DVD.**
-
-Authors: Chris Phillips, Petter Reinholdtsen, Steve Dibb et al. (2002-2014); OS/2 port by Nikolay Kolosov, Russia (2006).
-
-2005-12-12: v0.16 - Last version for OS/2. Freeware under GPL 2.0 license.
-
-Go to the SourceForge project page for releases and more.
-
 **dvdauthor - DVD authoring tools.**
 
 "DVDAuthor is a set of tools to help you author the file and directory structure of a DVD-Video disc, including programmatic commands for implementing interactive behaviour."
@@ -63,6 +55,14 @@ Author: Nikolay Kolosov, Russia (2010).
 2010-10-10: v2.0.6.
 
 Find dvddao-2.0.6.zip (214.3 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
+
+**lsdvd - Print information about the contents of structure of each DVD.**
+
+Authors: Chris Phillips, Petter Reinholdtsen, Steve Dibb et al. (2002-2014); OS/2 port by Nikolay Kolosov, Russia (2006).
+
+2005-12-12: v0.16 - Last version for OS/2. Freeware under GPL 2.0 license.
+
+Go to the SourceForge project page for compilations for other OSes, source code and more.
 
 **mkhybrid - make ISO9660FS/HFS shared hybrid CD volume.**
 
@@ -92,7 +92,7 @@ Author: [Daniel Valot](http://dvalot.free.fr/), France (1991-2005).
 
 2005-07-28: v1.12.
 
-Download this utility from the author's site by using the OS/2 programs page.
+Download this utility from the author's site with the OS/2 programs page.
 
 ***
 
@@ -194,9 +194,9 @@ Find writboot.zip (33.9 KB) with source code in the Hobbes archive: util/disk.
 
 "DriveCheck is a REXX program to scan a drive and determine wasted space for both the HPFS and FAT file systems."
 
-1996-11-27: v.034.
-
 Author: Mike Ruskai (1996).
+
+1996-11-27: v034.
 
 Find drchk034.zip (19.3 KB) in the Hobbes archive: util/disk.
 
@@ -260,7 +260,7 @@ Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); or
 
 2017-04-23: v6.6 r4424 - Last version for OS/2. Freeware under GPL 2.0 license.
 
-Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, mailing list for support and other questions, documentation and more.
+Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, source code, mailing list for support and other questions, documentation and more.
 
 **Waste/2 - Calculate space lost to cluster size.**
 
