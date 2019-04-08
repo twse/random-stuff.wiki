@@ -22,6 +22,24 @@ Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by
 
 Go to the [binchunker website](http://he.fi/bchunk/) for recent versions and more.
 
+**CD2MP3 - Dump portions of a CD to MP3.**
+
+"Initially, I made a simple REXX script that used Leech and L3Enc 1.0 for OS/2 to easily dump a part of a CD to MP3, but then it became more complex with ToMPG (which is nonetheless 7 times faster than L3Enc!!) converted with Win32-OS/2."
+
+Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001).
+
+1998-02-05: v1.10.
+
+Find cd2mp3110.zip (27.6 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
+
+**CD2MP3PM - An Interface for CD and WAV to MP3 Conversion.**
+
+Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001).
+
+2009-06-04: v1.14b.
+
+Find cd2mp3pm114b.zip (27.6 KB) with source code in the Hobbes archive: apps/mmedia/cd/grabber.
+
 **cdrdao - write CD-R/RW in Disc-At-Once mode.**
 
 "cdrdao creates audio and data CD-Rs in disk-at-once (DAO) mode driven by a description file called toc-file. In DAO mode it is possible to create non-standard track pre-gaps that have other lengths than 2 seconds and contain non-zero audio data. This is for example useful to divide live recordings into tracks where 2 second gaps would be kind of irritating."
@@ -56,6 +74,16 @@ Author: Nikolay Kolosov, Russia (2010).
 
 Find dvddao-2.0.6.zip (214.3 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
+**Leech - Reliable CD-ROM Digital Audio Grabber with advanced de-jittering capabilities.**
+
+"Leech is a reliable, high-quality Compact Disc Digital Audio (CD-DA) to Wave/Raw grabber for OS/2, featuring advanced de-jittering capabilities. Leech enables you to digitally transfer audio data from an audio CD directly to your hard drive, without any degrading of the audio signal due to sampling."
+
+Author: Mads Orbesen Troest / SIRIUS Cybernetics, Denmark (1998).
+
+1998-05-01: v1.20. Cardware.
+
+Find leech120.zip (74.1 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
+
 **lsdvd - Print information about the contents of structure of each DVD.**
 
 Authors: Chris Phillips, Petter Reinholdtsen, Steve Dibb et al. (2002-2014); OS/2 port by Nikolay Kolosov, Russia (2006).
@@ -73,6 +101,22 @@ Authors: James Pearson, UK (1997-1998); OS/2 port by Bohumír Hoření, Czech Re
 1998-08-24: v1.12a4.67. Freeware under GPL 2.0 license.
 
 Find mkhybrid.zip (576.4 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
+
+**PMConverter - MP3 Encoder Frontend with CDDB Support.**
+
+Author: Markus Hannig, Germany (1997-1998).
+
+1998-03-01: v0.06 public beta.
+
+Find pmconv006.zip (283.9 KB) with German docs in the Hobbes archive: apps/mmedia/cd/grabber.
+
+**Warp CD-Copy**
+
+Author: Przemysław Dobrowolski, Poland (1999-2000).
+
+2000-06-10: v2.0 Release Candidate 2.
+
+Find wcdcopy_cr201.zip (501.0 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 ***
 
