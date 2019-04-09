@@ -8,8 +8,6 @@ Author: Mark Komosa / VitalLink PDA Software (1997).
 
 Available in the PDA Software Library as prc (4.47 KB) or zip (4.61 KB).
 
-***
-
 **Palmscape - Palm program**
 
 Author: Kazuho Oku, Japan (1997).

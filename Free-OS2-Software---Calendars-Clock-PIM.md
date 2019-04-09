@@ -2,7 +2,7 @@
 
 ***
 
-**Command Line Date and Time Programs**
+**Date and Time Programs**
 
 ***
 
@@ -15,7 +15,3 @@
 ***
 
 **Simple Calendars**
-
-***
-
-**Workplace Shell Date and Time Programs**

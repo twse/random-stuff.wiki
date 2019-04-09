@@ -10,8 +10,6 @@ Author: Roger Muggleton, UK (1993-1998).
 
 Available in the Psion Programs Collection as threet.sis (17.2K).
 
-***
-
 **File Manager - Palm program**
 
 "File manager shows information about the databases on your Pilot."
@@ -21,8 +19,6 @@ Author: Andrew Howlett (1996).
 1996-05-16: v1.0. Source code is available under GNU GPL 2.0 license.
 
 Available in the Hand Held Organizer Toolkit as filemanager-1.0.zip.
-
-***
 
 **FileProg - Palm program**
 
@@ -34,8 +30,6 @@ Author: Amit Gil (2002-2004).
 
 [Download FileProg](http://www.mobyware.org/palm-os/system-utilities-tag/fileprog-download-716.html) (102K).
 
-***
-
 **FileZ - Palm program**
 
 "**FileZ** is an advanced file manager for the Palm OS. It can remove, beam, or modify any file on the handheld. It's useful for removing old programs/databases and for telling some files to back themselves up."
@@ -46,8 +40,6 @@ Author: nosleep software (2002-2010).
 
 [Download FileZ](http://www.freewarelovers.com/palm/apps/filez) (184K).
 
-***
-
 **GentleMan - Palm program**
 
 "**GentleMan (The Gentle File Manager)** is a full featured file manager. With features like recursive copy/delete, detailed information on files and databases which can be modified and a flexible plugin system (to handle file extensions)."
@@ -57,8 +49,6 @@ Author: [Collin R. Mulliner](http://www.mulliner.org/palm/) (2001-2005).
 2005-01-01: v0.99. Freeware under GPL 2.0 license.
 
 [Download gentleman.zip](http://www.mulliner.org/palm/gentleman.zip) (38.6K).
-
-***
 
 **Zarf's Catalog - Palm program**
 

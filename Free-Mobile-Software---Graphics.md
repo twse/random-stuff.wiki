@@ -8,8 +8,6 @@ Author: Peter Putzer, Germany (2004).
 
 [DiddleBug home page](http://diddlebug.sourceforge.net/).
 
-***
-
 **Scribble - Palm program**
 
 "Scribble turns the 160x160 pixel LCD panel into a simple notepad, upon which you can scribble names, telephone numbers, etc. Scribble, with one page of data, occupies less than 5k of RAM.
