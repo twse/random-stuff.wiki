@@ -18,6 +18,16 @@ Find audc100.zip (116.7 KB) in the Hobbes archive: apps/media/jukebox.
 
 **MIDI Players**
 
+**Calliope - AVI, WAV and MIDI player.**
+
+"Calliope is a 32-bit executable PM program which plays WAV, AVI and MIDI files. It also facilitates the creation of Play Lists which permit the mixing of AVI, WAV and MIDI files on different drives and in different directories."
+
+Author: Len Dorfman et al. (1995).
+
+1995-02-14: v0.4.
+
+Find calliope.zip (77.3 KB) in the Hobbes archive: apps/mmedia/video/players.
+
 ***
 
 **MOD Players**
