@@ -64,6 +64,16 @@ Find ultra120.zip (337.5 KB) in the Hobbes archive: apps/mmedia/music/mod/player
 
 **Sound File Players**
 
+**MooSick**
+
+Free mplayer-based Music Player with a built-in Song Database, Websearch, Streaming and Download Tools and several Audio Effects including Speed Control, Pitch Change, Dynamics Processing, "Live"-, Headphone- and Karaoke Filters and Distortion ...
+
+Authors: Philipp Ruppel, Germany (2010-2011); OS/2 port by Salvador Parra Camacho, Spain (2011).
+
+2011-02-08: v0.1.0.
+
+Go to the [SourceForge project page for MooSick](https://sourceforge.net/projects/moosick/) for more info.
+
 ***
 
 **Workplace Shell Audio CD Players**
