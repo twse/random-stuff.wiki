@@ -50,6 +50,26 @@ Author: Kenneth A. Kahn for IBM (1991-1993).
 
 Find bn2src.zip (23.3 KB) in the Hobbes archive: dev/util.
 
+**HyperText - IPF converter and help file interpreter.**
+
+"This package allows you to easily create powerful OS/2 INF files with only a handful of commands, instead of the complex set of IPF commands."
+
+Authors: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2007); maintained by Andreas Schnellbacher, Germany (2008-2015).
+
+2015-12-20: v2.01.
+
+Find htext201.zip (159.4 KB) in the Hobbes archive: dev/help.
+
+**rtf2html - Convert Rich Text Format documents to HTML pages.**
+
+"rtftohtml was designed to translate existing RTF documents into HTML - the format of the World Wide Web. rtftohtml can also be used to author new documents specifically for the WWW."
+
+Authors: Chris Hector (1994); OS/2 port by William Bach (1994).
+
+1994-11-05: v2.7.5.
+
+Find rtf2html.zip (307.1 KB) in the Hobbes archive: apps/internet/www/util.
+
 **XBIN - Convert files created by BinHex.**
 
 "Xbin converts a file created by BinHex (usually named with one of the extensions ".hex", ".hcx" or ".hqx" into three host-system files suitable for downloading to a Macintosh via macput."
