@@ -40,6 +40,16 @@ Find dbffg04b.zip (144.3 KB) with minimal English and Russian documentation in t
 
 **Data File Format Converters**
 
+**BIN2SRC - Convert binary data files to languages structures.**
+
+"The BIN2SRC utilities convert Binary Data Files to equivalent High Level Language Structures that can then be included directly into source code for C, MASM or the RC compiler."
+
+Author: Kenneth A. Kahn for IBM (1991-1993).
+
+1993-06-25: Unnumbered release. Freeware under IBM EWS license.
+
+Find bn2src.zip (23.3 KB) in the Hobbes archive: dev/util.
+
 **XBIN - Convert files created by BinHex.**
 
 "Xbin converts a file created by BinHex (usually named with one of the extensions ".hex", ".hcx" or ".hqx" into three host-system files suitable for downloading to a Macintosh via macput."
