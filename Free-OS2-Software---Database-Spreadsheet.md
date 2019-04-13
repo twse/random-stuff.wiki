@@ -26,6 +26,16 @@ Author: Goran Ivanković, Croatia (1998-2000).
 
 Find dbfin096.zip (319.2 KB) with source code for the English documentation in the Hobbes archive: apps/database.
 
+**DBF Forge - Database editor.**
+
+"This program allows to view and edit DBF files in VIO-window of any size."
+
+Author: Alexander Kryzhanovsky, Russia (1998).
+
+1998-11-27: v0.04b.
+
+Find dbffg04b.zip (144.3 KB) with minimal English and Russian documentation in the Hobbes archive: apps/database.
+
 ***
 
 **Data File Format Converters**
