@@ -16,6 +16,16 @@ Author: Lutz Wagner, Germany (2013).
 
 Find db2edit_20131011.zip (118.5 KB) with English and German documentation and source code in the Hobbes archive: apps/database.
 
+**dBase Info - Database viewer and editor.**
+
+"**dBase Info** is viewer for DBF (dBase III+/IV, FoxPlus, FoxBase) files with some basic functions (GOTO, FIND, SUM, MIN, MAX, AVG...). Existing file can be converted into System Data Format, ASCII text and HTM format. **dBase Info only reads values from DBF file (no changes are written to file)**."
+
+Author: Goran Ivanković, Croatia (1998-2000).
+
+2000-04-17: v0.96.
+
+Find dbfin096.zip (319.2 KB) with source code for the English documentation in the Hobbes archive: apps/database.
+
 ***
 
 **Data File Format Converters**
