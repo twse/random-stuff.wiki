@@ -40,6 +40,16 @@ Find dbffg04b.zip (144.3 KB) with minimal English and Russian documentation in t
 
 **Data File Format Converters**
 
+**XBIN - Convert files created by BinHex.**
+
+"Xbin converts a file created by BinHex (usually named with one of the extensions ".hex", ".hcx" or ".hqx" into three host-system files suitable for downloading to a Macintosh via macput."
+
+Author: Dave Johnson et al. (1984), OS/2 port by Michael O. Thompson (1994).
+
+1984-08-30: v2.3a.
+
+Find xbin21.zip (88.1 KB) with source code in the Hobbes archive: util/archiver.
+
 ***
 
 **Disk Catalogers**
