@@ -1,4 +1,6 @@
-**CharSet - Psion Series 3 program**
+﻿**ASCII Charts**
+
+**CharSet — Psion Series 3 program**
 
 CharSet is a great character map program for the Psion Series 3.
 

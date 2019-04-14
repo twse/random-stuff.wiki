@@ -21,16 +21,14 @@ Downloads available in the Hobbes archive in apps/graphics
 * Program - camera153.zip (230.9K)
 * Source code - camera153-src.zip (480.5K)
 
+Find camera153.zip (230.9 KB) or camera153-src.zip (480.5 KB) from the Hobbes archive: apps/graphics.
+
 ## PTPro — Retrieve & rename photos from your PTP camera.
 "PTPro is a command line utility for retrieving pictures & information from your PTP (Picture Transfer Protocol) based digital camera. PTPro uses only generic PTP features so it should work with most cameras produced in the last few years but it will be unable to exploit any special features they may have."
 
 Author: Richard L. Walsh (2006-2015).
 
 2015-01-23: v1.1.1. Free under GPL 2.0 license.
-
-Downloads available in the Hobbes archive in apps/graphics
-* Program - ptpro111.zip (78.1K)
-* Source code - ptpro111-src.zip (104.5K)
 
 ## WebSee — Add UVC web camera support.
 Provides two mutually exclusive sets of programs for UVC compliant webcams. Use either the 640×480 set or the 320×240 set.
@@ -193,6 +191,12 @@ Go to the [exiftags website](http://johnst.org/sw/exiftags/) for downloads, vers
 ## DiffImg — Compare two images.
 "DiffImg is a simple image comparison tool which take two images with the same size as input. Some statistics are computed and the positions where pixel differ are displayed as a color mask."
 
+2007-12-15: v1.01. Free under 'Simplified' BSD License with advertising clauses.
+
+Go to the [exiftags website](http://johnst.org/sw/exiftags/) for downloads, version history and more.
+
+**exiftool — EXIF tag viewer/editor.**
+
 Authors: "Xbee" (2007-2012); OS/2 port by Elbert Pol, Netherlands (2014).
 
 2012: v2.2.0. Free under GPL 2.0 license.
@@ -299,6 +303,8 @@ Downloads available in the Hobbes archive in dev/rexx
 * Program - prtgraph_2.2.zip (402.9K)
 * Source code - prtgraph_src.zip (1.6MB)
 
+Find prtgraph_2.2.zip (402.9 KB) — program or prtgraph_src.zip (1.6 MB) — source code in the Hobbes archive: dev/rexx.
+
 ## GRFXREXX — REXX utils to fetch information from graphics files.
 "Here are five REXX programs designed to fetch information from graphics files (BMP, GIF, PNG, JPEG, PCX). I initially wrote them as a part of a program that documents the FILES.BBS files of my BBS system (LoraBBS).
 
@@ -373,7 +379,7 @@ The most common applications of GD involve website development, although it can 
 
 Authors: Pierre-Alain Joye et al. (2000-2021); original GD by Thomas Boutell / Cold Spring Harbor Laboratory (1994-2004); OS/2 ports by Michael Reinsch, Germany (1999), Ilya Zakharevich (2005).
 
-2004-11-03: v2.0.33 - Last version for OS/2.
+2004-11-03: v2.0.33 — Last version for OS/2.
 
 Go to the [LibGD website](https://libgd.github.io/) for stable and development releases for other OSes, documentation, IRC channels, mailing lists and more.
 
@@ -443,8 +449,6 @@ Author: OS/2 port by Mentore Siesto, Italy (2012).
 Find plasma-gocr-0.1_os2.zip (350.8K) in the Hobbes archive: apps/graphics/scan.
 
 ## PMExif — View EXIF information in image files.
-Package contains source code.
-
 Author: Lutz Wagner, Germany (2013).
 
 2013-10-10: Unnumbered release.
@@ -463,23 +467,23 @@ Find pmsan052.zip (1.5MB) in the Hobbes archive: apps/graphics/scan.
 
 Authors: Greg Roelofs et al. (1995-2007); OS/2 port by Mentore Siesto, Italy (2016).
 
-2007-07-07: v2.3.0 - Last version for OS/2.
+2007-07-07: v2.3.0 — Last version for OS/2.
 
-Find pngcheck-2.3.0_os2.zip (185.5K) in the Hobbes archive: apps/graphics. The archive includes the Amiga port.
+Find pngcheck-2.3.0_os2.zip (185.5K) in the Hobbes archive: apps/graphics.
 
 ## pngmeta — A command line PNG meta-information viewer.
 "This small filter program extracts metadata from PNG images and displays them as either HTML, SOIF, RDF/XML or simple fields and values."
 
 Authors: David Beckett et al. (1998-2017); OS/2 port by Peter Weilbacher, Germany (2004).
 
-1998-03-10: v1.11 - Last version for OS/2.
+1998-03-10: v1.11 — Last version for OS/2.
 
 ## PPM2FLI — Create a FLI animation from a set of static images.
 "PPM2FLI can read directly PPM, PGM, PBM and FBM files. If necessary it performs a quantization. The filters of the NETPBM, PBMPLUS and FBM package can be used as read filters. Together with one of this packages a large number of image formats can be handled."
 
 Authors: Klaus Ehrenfried, Germany (1993-2002); OS/2 port by Oleg Deribas, Russia (2001).
 
-2001-11-04: v2.0d - Last version for OS/2.
+2001-11-04: v2.0d — Last version for OS/2.
 
 Find ppm2fli-2.0d-os2.zip (128.3K) in the Hobbes archive: apps/graphics/animate.
 
@@ -493,7 +497,7 @@ Author: Daniel Hellerstein (2000).
 Find r-w_tiff.zip (640.9K) in the Hobbes archive: dev/rexx.
 
 ## RXEXIF — read EXIF data stored inside JPEG images
-"`RXEXIF.DLL` is a REXX DLL for OS/2 or eComStation to read EXIF data stored inside JPG images. With `RXEXIF.DLL` you can view image details most digital cameras embed in the JPG files. Data like camera brand, camera model, recording time and date, etc can be viewed."
+"RXEXIF.DLL is a REXX DLL for OS/2 or eComStation to read EXIF data stored inside JPG images. With RXEXIF.DLL you can view image details most digital cameras embed in the JPG files. Data like camera brand, camera model, recording time and date, etc can be viewed."
 
 Author: Armin Schwarz / Lone Peak Automation, LLC (2003-2005).
 
@@ -524,7 +528,7 @@ Find rxttf.zip (59.8K) with source code in the Hobbes archive: dev/rexx.
 
 Authors: David Mosberger-Tang et al. (1998-2021); OS/2 ports by Yuri Dario, Italy (2002); [Paul John Floyd](http://paulf.free.fr/software_os2.html), Australia (2003-2005), [Paul Smedley](https://os2ports.smedley.info), Australia (2001-2012).
 
-2011-02-14: v1.0.22 - Last version for OS/2.
+2011-02-14: v1.0.22 — Last version for OS/2.
 
 Go to the [SANE website](http://www.sane-project.org/) for downloads for recent releases, mailing lists and more. Use the GitLab repositories to report issues with either the backend, frontend or website.
 
@@ -594,18 +598,18 @@ Package contains source code.
 
 Author: Maurizio Giunti, Italy (1994).
 
-1994-09-04: v1.00. Free under Old BSD License.
+1994-09-04: v1.00. Free under BSD License with advertising clause.
 
-Find bmp2tex.zip (31.4K) in the Hobbes archive: apps/wp/tex/util.
+Find bmp2tex.zip (31.4K) with source code in the Hobbes archive: apps/wp/tex/util.
 
 ## DCRaw — RAW photograph converter.
 DCRaw can convert from RAW photocameras image format to common image formats like TIFF and JPG.
 
 Authors: [David Coffin](http://www.dechifro.org/) (1997-2018); OS/2 ports by Bill Nau (2011), Mentore Siesto, Italy (2016).
 
-2015-04-10: v9.25.0 - Last version for OS/2. Free under GPL 2.0 license.
+2015-04-10: v9.25.0 — Last version for OS/2. Freeware under GPL 2.0 license.
 
-Go to the [DCRaw website](http://www.dechifro.org/dcraw/) for more info, questions and supported cameras.
+Go to the [DCRaw website](http://www.cybercom.net/~dcoffin/dcraw/) for more info, questions and supported cameras.
 
 ## HPGS — HPGl script, a hpgl/2 interpreter/renderer.
 Authors: Wolfgang Glas / ev-i Informationstechnologie GmbH, Austria (2004-2009); OS/2 port by Mentore Siesto, Italy (2011).
@@ -635,7 +639,7 @@ Find info2bmp.zip (18.4K) in the Hobbes archive: util/convert.
 ## JasPer — JPEG-2000 converter.
 Authors: Michael David Adams, Canada (2001-2022); OS/2 ports by Mentore Siesto, Italy (2012-2016), Dave Yeo (2008).
 
-2007-01-19: v1.900.1 - Last version for OS/2.
+2007-01-19: v1.900.1 — Last version for OS/2.
 
 Go to the [original JasPer website](https://www.ece.uvic.ca/~frodo/jasper/) or [current JasPer website](https://jasper-software.github.io/jasper/) for downloads of newer versions and more.
 
@@ -644,7 +648,7 @@ Go to the [original JasPer website](https://www.ece.uvic.ca/~frodo/jasper/) or [
 
 Authors: Christian Stigen Larsen / Boost.ai, Norway (2006-2016); Christoph Raitzig, Germany (2020); OS/2 port by Gianfilippo Cimmino, Italy (2015).
 
-2006-09-04: v1.0.6 - Last version for OS/2.
+2006-09-04: v1.0.6 — Last version for OS/2.
 
 Go to the [jp2a website](https://csl.name/jp2a/) for more info.
 
@@ -833,7 +837,7 @@ GIMP offers a variety of plug-ins that perform a variety of image manipulations.
 
 Authors: Original GIMP by Spencer Kimball and Peter Mattis (1995-1998); maintained by Sven Neumann, Michael Natterer et al. (1999-2026); OS/2 ports by Hung-Chi Chu, Taiwan (1998), Frank Giessler, Germany (2005) et al.
 
-2005-06-27: v2.2.8 - Last version for OS/2. Freeware under GPL 3.0 license.
+2005-06-27: v2.2.8 — Last version for OS/2. Freeware under GPL 3.0 license.
 
 Go to the [GIMP website](https://www.gimp.org) for downloads for other OSes, tutorials, wiki, data sets, mailing lists, and more. Use the GitLab GNOME server to report bugs or suggest new features for recent versions.
 

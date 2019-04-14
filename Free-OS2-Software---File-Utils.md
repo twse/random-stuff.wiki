@@ -1,6 +1,6 @@
 ﻿**Attribute, Date, Time**
 
-**AllFolders - Set extended attributes on directories.**
+**AllFolders — Set extended attributes on directories.**
 
 "AllFolders sets specified extended attributes (EAs) of all directories (i.e. all WPFolder objects) in a directory tree, starting with the specified root directory."
 
@@ -10,7 +10,7 @@ Author: Rolf Lochbühler, Germany (1999).
 
 Find alfld_15.zip (4.8 KB) in the Hobbes archive: util/disk.
 
-**chdate - File date change utility.**
+**chdate — File date change utility.**
 
 "This file date change utility was written in response to a need expressed by some people in the Fidonet Muffin echo."
 
@@ -20,7 +20,7 @@ Author: Marcel van de Vusse / Legacy Software (1995).
 
 Find chdate10.zip (16.4 KB) in the Hobbes archive: util/file.
 
-**DLURLEA - Add .URL/.SUBJECT extended attributes to Mozilla downloads.**
+**DLURLEA — Add .URL/.SUBJECT extended attributes to Mozilla downloads.**
 
 "It will search the %HOME%Mozilla subdirs for downloads.rdf and attach a .URL/.SUBJECT EA to all files that still exist in the download directory containing the URL it was downloaded from."
 
@@ -30,7 +30,7 @@ Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
 
 Find dlurlea.zip (14.8 KB) in the Hobbes archive: util/network/tcpip.
 
-**EA-Browser - Extended attributes editor.**
+**EA-Browser — Extended attributes editor.**
 
 Author: Henk Kelder, Netherlands (1998).
 
@@ -38,7 +38,7 @@ Author: Henk Kelder, Netherlands (1998).
 
 Find eabr031.zip (65.3 KB) in the Hobbes archive: util/disk.
 
-**FileSetDateTime - Change timestamp in files.**
+**FileSetDateTime — Change timestamp in files.**
 
 "Sets the date/time of a file. Very simple. Does not take wildcards. Supports long filenames. No beeps, pauses, etc. Includes source code."
 
@@ -48,7 +48,7 @@ Author: [Stéphane Charette](http://charette.no-ip.com:81/main_apps.html) (2001)
 
 Find filesetdatetime.zip (23.8 KB) with source code in the Hobbes archive: util/disk.
 
-**KTouch/2 - Programmer's super-touch utility.**
+**KTouch/2 — Programmer's super-touch utility.**
 
 "KTouch is programmer's super-touch utility for OS/2 Warp. This utility is used to set a files time or date to specific times or dates."
 
@@ -58,7 +58,7 @@ Author: Kevin G. McCoy (1998).
 
 Find ktouch.zip (50.5 KB) in the Hobbes archive: util/disk.
 
-**TYM-STAMP - Change date/time stamp on files.**
+**TYM-STAMP — Change date/time stamp on files.**
 
 "TYM-STAMP allows the user to alter the date and time of files selected. Drag 'n' Drop support is available at all times."
 
@@ -68,7 +68,7 @@ Author: Pete Graszer (1995).
 
 Find tymstamp.zip (414.3 KB) in the Hobbes archive: util/disk.
 
-**VFATMon - Convert VFAT long names to Extended Attributes.**
+**VFATMon — Convert VFAT long names to Extended Attributes.**
 
 Author: Jason Stefanovich (2004).
 
@@ -80,7 +80,7 @@ Find vfatmon12.zip (146.6 KB) with source code in the Hobbes archive: util/disk.
 
 **Delete Utils**
 
-**Clone Killer - Duplicate file finder.**
+**Clone Killer — Duplicate file finder.**
 
 Author: [Norbert Heller](http://www.4-n.de/), Germany (1998).
 
@@ -88,7 +88,7 @@ Author: [Norbert Heller](http://www.4-n.de/), Germany (1998).
 
 Find clone_kill.zip (141.0 KB) with source code in the Hobbes archive: util/file.
 
-**DelDat - Temporary directory cleaner.**
+**DelDat — Temporary directory cleaner.**
 
 Author: Carsten Nimz, Germany (1999).
 
@@ -96,7 +96,7 @@ Author: Carsten Nimz, Germany (1999).
 
 Find deldat10.zip (44.2 KB) with German documentation in the Hobbes archive: util/disk.
 
-**del_ea - Removes EAs recursively from all files of a directory tree.**
+**del_ea — Removes EAs recursively from all files of a directory tree.**
 
 "If you ever wanted to remove EAs (extended attributes) from a huge amount of files, you encountered the problem that EAUTIL does not work recursively through a directory tree. I just tried to remove all EAs from my Digicam images before copying them to a CD or DVD. So this REXX script was born. I hope you like it."
 
@@ -116,7 +116,7 @@ Author: Ralf Hauser / IBM T.J. Watson Research Center (1994).
 
 Find pmwip101.zip (79.6 KB) in the Hobbes archive: util/disk.
 
-**R_EADATA - Remove extended attributes on files.**
+**R_EADATA — Remove extended attributes on files.**
 
 Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (1999).
 
@@ -124,7 +124,7 @@ Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (1999).
 
 Find r_eadata.zip (12.2 KB) in the Hobbes archive: util/disk.
 
-**VSZAP - Subdirectory & file remover.**
+**VSZAP — Subdirectory & file remover.**
 
 Author: VS2 (1992).
 
@@ -132,7 +132,7 @@ Author: VS2 (1992).
 
 Find vszap10.zip (6.4 KB) in the Hobbes archive: util/disk.
 
-**XDEL - an enhanced DEL command for OS/2.**
+**XDEL — an enhanced DEL command for OS/2.**
 
 "XDEL is an extension of the OS/2 DEL command. It will delete the specified file(s) in a directory and all subdirectories contained within. This includes system, hidden and read only files. Files can be selected by timestamp, size or may contain a specified string. Extended attributes of files can be deleted without deleting the files themselves."
 
@@ -142,7 +142,7 @@ Author: Klaus Joosz, Germany (1995-2004).
 
 Find xdel109.zip (75.4 KB) in the Hobbes archive: util/disk.
 
-**ZIPDEL - Delete files that were unpacked from zip or tar files.**
+**ZIPDEL — Delete files that were unpacked from zip or tar files.**
 
 "Use this script when you don't want to update an archive (zip or tar) file but want to delete files on disk only if they have the same timestamp / size / subdir structure as the files in the archive, while keeping modified files (of different time or size) on disk."
 
@@ -156,7 +156,7 @@ Find zipdel.zip (4.3 KB) in the Hobbes archive: util/archiver.
 
 **Duplicate File Finders**
 
-**RWPC - Find duplicate executable files along the PATH.**
+**RWPC — Find duplicate executable files along the PATH.**
 
 Author: Rupert Weber-Henschel, Germany (1998).
 
@@ -168,7 +168,7 @@ Find rwpc.zip (38.8 KB) with source code in the Hobbes archive: util/misc.
 
 **File Finders**
 
-**FORALL - File finder.**
+**FORALL — File finder.**
 
 "FORALL is a file finder which supports extended wildcards and file attributes and timestamps as selection criterias as well as the existence of extended attributes."
 
@@ -178,7 +178,7 @@ Author: Kai-Uwe Rommel, Germany (1995).
 
 Find forall72.zip (30.5 KB) in the Hobbes archive: util/disk.
 
-**PM File Finder - OS/2 PM program (8.3 filenames only).**
+**PM File Finder — OS/2 PM program (8.3 filenames only).**
 
 Author: Jerry Weldon / Eikon Systems, Inc. (1988).
 
@@ -186,7 +186,7 @@ Author: Jerry Weldon / Eikon Systems, Inc. (1988).
 
 Find osfindr.zip (18.9 KB) with source code in the Hobbes archive: util/disk.
 
-**SOS Utilities - File finder and directory tree printer.**
+**SOS Utilities — File finder and directory tree printer.**
 
 Author: Tommi Nieminen, Finland (1993).
 
@@ -198,7 +198,7 @@ Find sosutl12.zip (102.2 KB) with source code in the Hobbes archive: util/disk.
 
 **Move, Copy, XCopy**
 
-**FatCopy - Copy files from HPFS to FAT.**
+**FatCopy — Copy files from HPFS to FAT.**
 
 "FatCopy copies a single file, all files in a single directory, or a whole directory tree from a HPFS partition to a FAT partition, or vice versa."
 
@@ -208,17 +208,19 @@ Author: Rolf Lochbühler, Germany (1999).
 
 Find fcopy413.zip (11.0 KB) in the Hobbes archive: util/disk.
 
-**KCopy/2 - File copy program between VFAT and other partitions that OS/2 supports.**
+**KCopy/2 — File copy program between VFAT and other partitions that OS/2 supports.**
 
 "KCopy/2 supports file copying between VFAT and other partition, conserving long filename."
+
+Package contains docs in English & Korean.
 
 Author: Myung-Hun Ko, South Korea (1999).
 
 1999-11-26: v0.3.0.
 
-Find kc030.zip (113.0 KB) with English and Korean documentation and source code in the Hobbes archive: util/file.
+Find kc030.zip (113.0 KB) with source code in the Hobbes archive: util/file.
 
-**RCopy - XCopy replacement.**
+**RCopy — XCopy replacement.**
 
 Author: Vitus Jensen, Germany (1997).
 
@@ -230,7 +232,7 @@ Find rcopy01.zip (13.1 KB) with source code in the Hobbes archive: util/file.
 
 **Rename**
 
-**dhrename - Dirty hack rename.**
+**dhrename — Dirty hack rename.**
 
 Author: Fritz Schori, Switzerland (2010).
 
@@ -246,7 +248,7 @@ Author: Miles Kuperus (2005).
 
 Find mfr2_101.zip (57.6 KB) in the Hobbes archive: util/file.
 
-**REN_BLANK - Rename blanked files to non-blanked.**
+**REN_BLANK — Rename blanked files to non-blanked.**
 
 This utility renames all files to non-blanked files and removes brackets in the names.
 
@@ -256,7 +258,7 @@ Author: Ingmar Hensler, Germany (2002).
 
 Find ren_blank.zip (34.3 KB) with German docs and source code in the Hobbes archive: util/file.
 
-**RENEX - Utility for batch-renaming files using regular expressions.**
+**RENEX — Utility for batch-renaming files using regular expressions.**
 
 "RENEX.CMD (REName by EXpression) is a command-line utility for batch-renaming files according to regular expression syntax."
 
@@ -266,7 +268,7 @@ Author: [Alexander Taylor](http://www.altsan.org/) (2005-2006).
 
 Find renex_094.zip (4.0 KB) in the Hobbes archive: util/file.
 
-**RenHTML - Rename HTML files to titles.**
+**RenHTML — Rename HTML files to titles.**
 
 "RenHTML is a little program for renaming HTML files to their titles."
 
@@ -276,7 +278,7 @@ Author: Rossen Assenov (1996-1998).
 
 Find renhtml1.zip (38.8 KB) with source code in the Hobbes archive: apps/internet/www/util.
 
-**Short Filename Namer - Links long filenames to short filenames with Toronto Virtual File System.**
+**Short Filename Namer — Links long filenames to short filenames with Toronto Virtual File System.**
 
 "This REXX script will recursively read all files from a given directory, mangle their names into non-conflicting 8.3 format and link them to a given directory on a TVFS (virtual) partition. It will also change such characters as space and comma that are FAT incompatible to appropriate "equivalents". A whole drive can be mapped this way without touching your original files!!
 
@@ -298,7 +300,7 @@ Author: Jan Waliszewski, Poland (2009-2010).
 
 Find SmartRen09os2.zip (44.2 KB) with test files in the Hobbes archive: util/file.
 
-**ToLower - Converts all filenames in current directory to lowercase.**
+**ToLower — Converts all filenames in current directory to lowercase.**
 
 "This is a small program I made to convert all files in the current directory to lowercase. This is useful when uploading to a web server."
 
@@ -318,7 +320,7 @@ Find tolower1.zip (5.5 KB) with source code in the Hobbes archive: util/disk.
 
 Author: Don K. Eitner (2004).
 
-2004-02-09: v0.65. Freeware under BSD 3-Clause license.
+2004-02-09: v0.65. Free under 'Modified' BSD License.
 
 Find desplit065.zip (92.3 KB) with source code in the Hobbes archive: util/file.
 
@@ -332,7 +334,7 @@ Author: Michael Eckert, Germany (2000).
 
 Find split072.zip (281.0 KB) in the Hobbes archive: util/file.
 
-**PSPLIT - Splits and unsplits large files to disk.**
+**PSPLIT — Splits and unsplits large files to disk.**
 
 Author: Claes Lindblom, Sweden (1997).
 
@@ -340,7 +342,7 @@ Author: Claes Lindblom, Sweden (1997).
 
 Find psplit2.zip (17.6 KB) with compiled binaries for DOS and OS/2 in the Hobbes archive: util/archiver.
 
-**Spacca/Unisci - File merger and splitter.**
+**Spacca/Unisci — File merger and splitter.**
 
 Author: Enrico Demarin, Italy (1994).
 
@@ -352,7 +354,7 @@ Find spacca.zip (25.3 KB) in the Hobbes archive: util/disk.
 
 **Synchronize Directories**
 
-**dSync/2 - File sync utility.**
+**dSync/2 — File sync utility.**
 
 "This program creates and maintains exact copies of files, directories or the whole disks in/on the other directory/disk. One can specify any number of directories and files for excluding from copy process, and any number of directories for copying to. It has a daemon working mode in which the data syncing will be done once a day at the specified time.
 
@@ -364,7 +366,7 @@ Author: Stepan Kazakov, Russia (2001-2002).
 
 Find dsync014.zip (29.2 KB) in the Hobbes archive: util/backup.
 
-**EQTREE - Directory tree synchronizer.**
+**EQTREE — Directory tree synchronizer.**
 
 "The program was written to synchronize two MS LAN Manager servers every night. Then we have a 24 hours backup.
 
@@ -390,7 +392,7 @@ Find syncdir15.zip (16.2 KB) in the Hobbes archive: util/file.
 
 **Testing**
 
-**Butcher - Small utility to make small volumes from large files.**
+**Butcher — Small utility to make small volumes from large files.**
 
 "Butcher is a small utility which will help you to make volumes in size, you prefer, from large files."
 
@@ -400,7 +402,7 @@ Author: Ali Onur Cinar, Turkey (1997).
 
 Find butcher2.zip (21.9 KB) in the Hobbes archive: util/disk.
 
-**HPFSUtil - HPFS drive tester.**
+**HPFSUtil — HPFS drive tester.**
 
 "This program is a consolidation of various test programs I put together while investigating the structure of HPFS, with the original purpose of discovering just how much space HPFS takes up for itself, and how that amount correlates with drive size."
 
@@ -414,7 +416,7 @@ Find hpfsut02.zip (57.8 KB) with source code in the Hobbes archive: util/disk.
 
 **Utility Collections**
 
-**DIRtools - REXX utilities to copy, delete or display files in directory trees.**
+**DIRtools — REXX utilities to copy, delete or display files in directory trees.**
 
 Author: Daniel Hellerstein (2002-2003).
 

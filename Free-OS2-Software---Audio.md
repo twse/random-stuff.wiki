@@ -1,6 +1,6 @@
-**Audio MPEG (MP3) Players**
+﻿**Audio MPEG (MP3) Players**
 
-**AudioCenter - Music player front-end.**
+**AudioCenter — Music player front-end.**
 
 "AudioCenter is an OS/2 audio program Front-End that can control many audio players. Its main purpose is to integrated all music file formats into a common user interface. This method allows the user to combine many music file formats into a single queue. AudioCenter takes care of all the players for you so that you don't have to think about what play can play what files. Since all the audio file types will be associated with AudioCenter, there is no need for you to worry about closing one player before starting another. Let AudioCenter take care of all of this for you. What could be easier!"
 
@@ -18,7 +18,7 @@ Find audc100.zip (116.7 KB) in the Hobbes archive: apps/media/jukebox.
 
 **MIDI Players**
 
-**Calliope - AVI, WAV and MIDI player.**
+**Calliope — AVI, WAV and MIDI player.**
 
 "Calliope is a 32-bit executable PM program which plays WAV, AVI and MIDI files. It also facilitates the creation of Play Lists which permit the mixing of AVI, WAV and MIDI files on different drives and in different directories."
 
@@ -32,7 +32,7 @@ Find calliope.zip (77.3 KB) in the Hobbes archive: apps/mmedia/video/players.
 
 **MOD Players**
 
-**Dual Module Player - Simple, fast module player.**
+**Dual Module Player — Simple, fast module player.**
 
 "Dual Module Player is a program for playing music modules on different sound systems on IBM PC compatible machines. It uses DSMI sound programming interface (Digital Sound & Music Interface) to achieve high quality sound and wide sound card support."
 
@@ -42,7 +42,7 @@ Author: Julien Pierre (1995-1996).
 
 Find dmp109.zip (242.3 KB) with source code in the Hobbes archive: apps/mmedia/music/mod/players.
 
-**PowerMOD - Small MOD music player.**
+**PowerMOD — Small MOD music player.**
 
 PowerMOD is a small MOD music player with real time adjustable controls. It does not use any form of fixed point or floating point mathematics to achieve the resampling but uses a form of the Bresnham algorithm to eliminate rounding errors that may occur using the former techniques."
 
@@ -52,7 +52,7 @@ Author: Antony T Curtis, UK (1996-1998).
 
 Find pmod039.zip (73.0 KB) in the Hobbes archive: apps/mmedia/music/mod/players.
 
-**UltiMOD - MOD player.**
+**UltiMOD — MOD player.**
 
 Author: Sander van Leeuwen, Netherlands (1995-1996).
 
@@ -72,7 +72,7 @@ Authors: Philipp Ruppel, Germany (2010-2011); OS/2 port by Salvador Parra Camach
 
 2011-02-08: v0.1.0.
 
-Go to the [SourceForge project page for MooSick](https://sourceforge.net/projects/moosick/) for more info.
+Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceForge for reviews and more.
 
 ***
 
@@ -88,7 +88,7 @@ Author: Lyndsay A Roger, New Zealand (1994-1996).
 
 Find cdbox166.zip (106.8 KB) in the Hobbes archive: apps/mmedia/cd/player.
 
-**DB CD Player - Audio CD player with CD info database.**
+**DB CD Player — Audio CD player with CD info database.**
 
 Author: Frank Carlsson, Sweden (1996).
 
@@ -96,7 +96,7 @@ Author: Frank Carlsson, Sweden (1996).
 
 Find dbcdp021.zip (582.0 KB) in the Hobbes archive: apps/mmedia/cd/player.
 
-**WarpCD - CD player with WinAmp skin support.**
+**WarpCD — CD player with WinAmp skin support.**
 
 "WarpCD is a CD player with WinAmp skin support. Three skins are included. This player uses the IOCtrl interface and therefore doesn't need MMOS2. Full source is included."
 

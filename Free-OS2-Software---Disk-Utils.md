@@ -12,17 +12,17 @@ Author: Chris Wohlgemuth, Germany (2000-2005).
 
 Find audiocdcreator_056.zip (1.7 MB) with source code in the Hobbes archive: apps/mmedia/cd/cd-r.
 
-**binchunker - Convert .bin and .cue files to .iso and .cdr tracks.**
+**binchunker — Convert .bin and .cue files to .iso and .cdr tracks.**
 
 "binchunker converts a CD image in a ".bin / .cue" format (sometimes ".raw / .cue" to a set of .iso and .cdr tracks. The bin/cue format is used by some popular non-Unix cd-writing software, but is not supported on most other CD burning programs. A lot of CD/VCD images distributed on the Internet are in BIN/CUE format, I've been told."
 
 Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1999); Nikolay Kolosov, Russia (2000).
 
-1998-10-11: 1.0.0 - Last version for OS/2. Freeware under GPL 2.0 license.
+1998-10-11: 1.0.0 — Last version for OS/2. Freeware under GPL 2.0 license.
 
 Go to the [binchunker website](http://he.fi/bchunk/) for recent versions and more.
 
-**CD2MP3 - Dump portions of a CD to MP3.**
+**CD2MP3 — Dump portions of a CD to MP3.**
 
 "Initially, I made a simple REXX script that used Leech and L3Enc 1.0 for OS/2 to easily dump a part of a CD to MP3, but then it became more complex with ToMPG (which is nonetheless 7 times faster than L3Enc!!) converted with Win32-OS/2."
 
@@ -32,7 +32,7 @@ Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001)
 
 Find cd2mp3110.zip (27.6 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
 
-**CD2MP3PM - An Interface for CD and WAV to MP3 Conversion.**
+**CD2MP3PM — An Interface for CD and WAV to MP3 Conversion.**
 
 Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001).
 
@@ -40,7 +40,7 @@ Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001)
 
 Find cd2mp3pm114b.zip (27.6 KB) with source code in the Hobbes archive: apps/mmedia/cd/grabber.
 
-**cdrdao - write CD-R/RW in Disc-At-Once mode.**
+**cdrdao — write CD-R/RW in Disc-At-Once mode.**
 
 "cdrdao creates audio and data CD-Rs in disk-at-once (DAO) mode driven by a description file called toc-file. In DAO mode it is possible to create non-standard track pre-gaps that have other lengths than 2 seconds and contain non-zero audio data. This is for example useful to divide live recordings into tracks where 2 second gaps would be kind of irritating."
 
@@ -48,17 +48,17 @@ Authors: Andreas Müller, Denis Leroy et al. (2002-2005); OS/2 ports by Nikolay 
 
 Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, supported optical drives and more.
 
-**dvdauthor - DVD authoring tools.**
+**dvdauthor — DVD authoring tools.**
 
 "DVDAuthor is a set of tools to help you author the file and directory structure of a DVD-Video disc, including programmatic commands for implementing interactive behaviour."
 
 Authors: originally by Scott Smith (2002-2010); maintained by Lawrence D'Oliveiro (2010-2017); OS/2 port by Nikolay Kolosov, Russia (2004-2007).
 
-2007-01-01: v0.6.12 alpha 2992 - Last version for OS/2. Freeware under GPL 2.0 license.
+2007-01-01: v0.6.12 alpha 2992 — Last version for OS/2. Freeware under GPL 2.0 license.
 
 Go to the [dvdauthor website](http://dvdauthor.sourceforge.net/) for downloads for recent versions, documentation and more.
 
-**DVDDAO - Burn disks to rewritable optical drives.**
+**DVDDAO — Burn disks to rewritable optical drives.**
 
 "DVDDAO is a simple command line tool to burn various CD/DVD/HDDVD/BluRay disks.
 
@@ -74,7 +74,7 @@ Author: Nikolay Kolosov, Russia (2010).
 
 Find dvddao-2.0.6.zip (214.3 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
-**Leech - Reliable CD-ROM Digital Audio Grabber with advanced de-jittering capabilities.**
+**Leech — Reliable CD-ROM Digital Audio Grabber with advanced de-jittering capabilities.**
 
 "Leech is a reliable, high-quality Compact Disc Digital Audio (CD-DA) to Wave/Raw grabber for OS/2, featuring advanced de-jittering capabilities. Leech enables you to digitally transfer audio data from an audio CD directly to your hard drive, without any degrading of the audio signal due to sampling."
 
@@ -84,15 +84,15 @@ Author: Mads Orbesen Troest / SIRIUS Cybernetics, Denmark (1998).
 
 Find leech120.zip (74.1 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
 
-**lsdvd - Print information about the contents of structure of each DVD.**
+**lsdvd — Print information about the contents of structure of each DVD.**
 
 Authors: Chris Phillips, Petter Reinholdtsen, Steve Dibb et al. (2002-2014); OS/2 port by Nikolay Kolosov, Russia (2006).
 
-2005-12-12: v0.16 - Last version for OS/2. Freeware under GPL 2.0 license.
+2005-12-12: v0.16 — Last version for OS/2. Freeware under GPL 2.0 license.
 
 Go to the SourceForge project page for compilations for other OSes, source code and more.
 
-**mkhybrid - make ISO9660FS/HFS shared hybrid CD volume.**
+**mkhybrid — make ISO9660FS/HFS shared hybrid CD volume.**
 
 "mkhybrid is effectively a pre-mastering program to generate an HFS/ISO9660/JOLIET hybrid filesystem. It is based on mkisofs(1) and will generate a pure ISO9660 filesystem unless the HFS hybrid command line options are given."
 
@@ -102,7 +102,7 @@ Authors: James Pearson, UK (1997-1998); OS/2 port by Bohumír Hoření, Czech Re
 
 Find mkhybrid.zip (576.4 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
-**PMConverter - MP3 Encoder Frontend with CDDB Support.**
+**PMConverter — MP3 Encoder Frontend with CDDB Support.**
 
 Author: Markus Hannig, Germany (1997-1998).
 
@@ -130,7 +130,7 @@ Find wcdcopy_cr201.zip (501.0 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 **Disk Editors**
 
-**PMDISK - Binary file and disk editor.**
+**PMDISK — Binary file and disk editor.**
 
 Author: [Daniel Valot](http://dvalot.free.fr/), France (1991-2005).
 
@@ -146,7 +146,7 @@ Download this utility from the author's site with the OS/2 programs page.
 
 **Floppy Disk and Drive Utils**
 
-**BOOTOS2 - Tool to create OS/2 boot disks or OS/2 boot partitions.**
+**BOOTOS2 — Tool to create OS/2 boot disks or OS/2 boot partitions.**
 
 BOOTOS2 is a program to create OS/2 boot diskettes or an OS/2 maintenance partition.
 
@@ -156,7 +156,7 @@ Author: Kenneth A. Kahn / IBM Poughkeepsie N.Y. (1999).
 
 Find bootos2.zip (330.6 KB) in the Hobbes archive: util/system.
 
-**EMT4PM - Diskette imager.**
+**EMT4PM — Diskette imager.**
 
 EMT4PM is a utility to build disk images and write images to disk.
 
@@ -166,7 +166,7 @@ Author: [Daniel Valot](http://dvalot.free.fr/), France (1990-2011).
 
 Download this utility from the author's site by using the OS/2 programs page.
 
-**FAT32 Blanker - Helps with formatting FAT32 partitions under OS/2.**
+**FAT32 Blanker — Helps with formatting FAT32 partitions under OS/2.**
 
 "FAT32 Blanker is a tool that generates a file when giving some parameters. So it should be 100% safe by itself for everyone. Advanced disk tools like DFSee required to complete the job.
 
@@ -178,7 +178,7 @@ Author: Alfredo Fernández Díaz, Spain (2004).
 
 Find f32blank.zip (16.8 KB) in the Hobbes archive: util/disk.
 
-**KORT_IMG - Compress DOS images booted on a floppy disk.**
+**KORT_IMG — Compress DOS images booted on a floppy disk.**
 
 "KORT_IMG converts a large disk image into a smaller one. The program shrinks the length of a bootable image to the total length of all files as mentioned in the directory of the diskette. So it is of vital importance to align the files on the diskette before the disk is converted into an image (VMDISK). No unoccupied clusters must be present between files. It will ruin your image.
 
@@ -190,7 +190,7 @@ Author: Henk den Adel, Netherlands (1994).
 
 Find kort_img.zip (23.7 KB) with English and Dutch versions in the Hobbes archive: util/disk.
 
-**PM Disk Map - Produces a map of all disk drives.**
+**PM Disk Map — Produces a map of all disk drives.**
 
 "PM Disk Map is a PM program intended to help you manage disk space. With it you'll be able to graphically see how much of your disk space is consumed by directories."
 
@@ -200,7 +200,7 @@ Author: Joël Armengaud, France (1990).
 
 Find diskmap.zip (26.3 KB) in the Hobbes archive: util/disk.
 
-**PmDup - Diskette copier.**
+**PmDup — Diskette copier.**
 
 "PmDup was designed to simple copy, compare, format, verify & erase (removeable) disks."
 
@@ -210,7 +210,7 @@ Author: Roland Mayer, Germany (1994).
 
 Find pmdup13.zip (34.6 KB) in the Hohbes archive: util/disk.
 
-**QFormat - Quick floppy formatter.**
+**QFormat — Quick floppy formatter.**
 
 "This program will quick format 360KB, 720KB, 1.2MB and 1.44MB diskettes. This program will not format 2.88MB diskettes."
 
@@ -220,7 +220,7 @@ Author: John K. Gotwals (1992).
 
 Find qformat.zip (17.9 KB) with source code in the Hobbes archive: util/disk.
 
-**WRITBOOT - Write a bootblock on a floppy.**
+**WRITBOOT — Write a bootblock on a floppy.**
 
 "WRITBOOT is a small program to write a floppy bootblock from a binary file. The file should be exactly 512 bytes long, and may be generated e.g. using the ```-f bin``` option of NASM. The contents of the file are checked only in length = 512 bytes and signature in bytes 510 and 511 is \\x55 \\xAA."
 
@@ -234,7 +234,7 @@ Find writboot.zip (33.9 KB) with source code in the Hobbes archive: util/disk.
 
 **Hard Disk Analysis, Repair, Recovery**
 
-**DriveCheck - Graphical REXX wasted drive space scanner.**
+**DriveCheck — Graphical REXX wasted drive space scanner.**
 
 "DriveCheck is a REXX program to scan a drive and determine wasted space for both the HPFS and FAT file systems."
 
@@ -244,7 +244,7 @@ Author: Mike Ruskai (1996).
 
 Find drchk034.zip (19.3 KB) in the Hobbes archive: util/disk.
 
-**DSTAT - Reports information about your disk drives.**
+**DSTAT — Reports information about your disk drives.**
 
 "DSTAT reports information about your disk drives. It's very useful if you need to examine free/used space of your drives. I wrote this program to help myself in my work with network administration. Now it's easy to examine all drives and see any drive is beginning to be full."
 
@@ -254,7 +254,7 @@ Author: Per Bjälevik / TauZero Systems, Sweden (1996).
 
 Find dstat105.zip (22.9 KB) in the Hobbes archive: util/disk.
 
-**File System Tool - Check HPFS and FAT partitions.**
+**File System Tool — Check HPFS and FAT partitions.**
 
 "fst (File System Tool) is a tool for checking filesystems, like CHKDSK, and for displaying information about filesystems. Currently, fst supports HPFS and FAT (FAT support is quite untested).
 
@@ -278,7 +278,7 @@ Author: Pete Graszer (1995).
 
 Find knowdisk.zip (413.2 KB) in the Hobbes archive: util/disk.
 
-**SCSIMON - SCSI HDD monitoring tool.**
+**SCSIMON — SCSI HDD monitoring tool.**
 
 "SCSIMON is a simple command line tool to show status for your SCSI HDD. It prints out revision, manufacture date, start/stop count, drive temperature and error counters and log. Along with printing human readable info to stdout, SCSIMON can periodically print formatted info to syslog and existing named pipe, which make it possible to use with WPS pipe-based monitors, such as SysBar/2 or other."
 
@@ -288,7 +288,7 @@ Author: Nikolay Kolosov, Russia (2006).
 
 Find scsimon-0.0.2.zip (82.8 KB) in the Hobbes archive: util/disk.
 
-**SMARTMON - IDE HDD S.M.A.R.T. monitor.**
+**SMARTMON — IDE HDD S.M.A.R.T. monitor.**
 
 Author: Andrew A. Belov, Russia (2005).
 
@@ -296,17 +296,17 @@ Author: Andrew A. Belov, Russia (2005).
 
 Find smartmon.zip (39.8 KB) with source code in the Hobbes archive: util/disk.
 
-**SMART Monitoring Tools - S.M.A.R.T. utility toolset.**
+**SMART Monitoring Tools — S.M.A.R.T. utility toolset.**
 
 "smartmontools contains utilities that control and monitor storage devices using the Self-Monitoring, Analysis and Reporting Technology (SMART) system build into ATA/SATA and SCSI/SAS hard drives and solid-state drives. This is used to check the reliability of the drive and to predict drive failures."
 
 Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); original smartsuite package by Michael Cornwell and Andre M. Hedrick; OS/2 port by Alex Samorukov, Russia (2017).
 
-2017-04-23: v6.6 r4424 - Last version for OS/2. Freeware under GPL 2.0 license.
+2017-04-23: v6.6 r4424 — Last version for OS/2. Freeware under GPL 2.0 license.
 
 Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, source code, mailing list for support and other questions, documentation and more.
 
-**Waste/2 - Calculate space lost to cluster size.**
+**Waste/2 — Calculate space lost to cluster size.**
 
 "Waste/2 is a utility program designed to calculate the amount of disk space lost to cluster size allocation. No matter the size of a file, full clusters must be allocated to hold them, regardless of if an integer number of clusters is required. For instance, a 1 byte file still uses a complete cluster."
 
@@ -320,7 +320,7 @@ Find waste2.zip (13.8 KB) in the Hobbes archive: util/disk.
 
 **Hard Disk File Systems & Drivers**
 
-**EXT2-OS2 - Linux file system driver.**
+**EXT2-OS2 — Linux file system driver.**
 
 "ext2-os2 is a file system driver that allows OS/2 to seamlessly access Linux native partitions (ext2fs partitions) in both read and write modes. Once installed, Linux partitions appear as standard OS/2 drive letters.
 
@@ -360,7 +360,7 @@ Find tvfs211 as an executable file in the Hobbes archive or as a zipped archive 
 
 **Hard Disk Partition Management**
 
-**Harddisk Manager - LVMGUI replacement.**
+**Harddisk Manager — LVMGUI replacement.**
 
 "It's a replacement for the Logical Volume Manager Graphical Interface (lvmgui) on the OS/2 Warp Family. It supports FAT32, NTFS and Linux partitions."
 
@@ -370,7 +370,7 @@ Author: Frank Ambacher, Germany (2005).
 
 Find hdman115.zip (219.9 KB) with source code in the Hobbes archive: util/disk.
 
-**RxLVM - REXX library for Logical Volume Manager.**
+**RxLVM — REXX library for Logical Volume Manager.**
 
 "RxLVM is a library of REXX functions for accessing information from the OS/2 Logical Volume Manager (LVM). Using these functions, you can get information about drives, volumes, and partitions, query Boot Manager, and check for removeable media.
 
@@ -378,7 +378,7 @@ At present, you are limited on read-only, LVM functions. That is, you cannot use
 
 Author: [Alexander Taylor](http://www.altsan.org/) (2006-2007).
 
-2007-03-17: v0.5.1. Freeware under BSD 3-Clause license.
+2007-03-17: v0.5.1. Free under 'Modified' BSD License.
 
 Find rxlvm_051.zip (70.2 KB) with source code in the Hobbes archive: dev/rexx.
 
@@ -390,7 +390,7 @@ Find rxlvm_051.zip (70.2 KB) with source code in the Hobbes archive: dev/rexx.
 
 **Other Disk Utils**
 
-**HDD_VHD - Convert Virtual PC hard disk images.**
+**HDD_VHD — Convert Virtual PC hard disk images.**
 
 Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
 
@@ -398,7 +398,7 @@ Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
 
 Find hdd_vhd.zip (63.5 KB) with compiled binaries for Linux, OS/2 and Windows in the Hobbes archive: util/file.
 
-**PXTOOL - Plextor re-writable optical drive tester.**
+**PXTOOL — Plextor re-writable optical drive tester.**
 
 "PXTOOL is a command line tool to control your Plextor CD/DVD writer. You can update firmware, set silent modes, dvd+r test mode, powerec, gigarec, varirec modes with this tool."
 

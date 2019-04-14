@@ -1,4 +1,4 @@
-**Sorter - Psion sorting utility**
+﻿**Sorter — Psion sorting utility**
 
 Author: Tal Dayan, Israel (1992).
 

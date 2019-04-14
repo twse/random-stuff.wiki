@@ -34,19 +34,19 @@ Author: [Alexander Taylor](http://www.altsan.org) (2005-2018).
 
 Find dbcsmap-1_6.zip (74.3 KB) in the Hobbes archive: util/clipbrd.
 
-**Table - ASCII character code chart and conversion tool.**
+**Table — ASCII character code chart and conversion tool.**
 
 Author: Goran Ivanković, Croatia (2000-2001).
 
 2001-08-08: v1.20.
 
-Find table120en.zip (106.8 KB) - English version or table120sw.zip (107.8 KB) - Swedish version with source code in the Hobbes archive: app/calc.
+Find table120en.zip (106.8 KB) — English version or table120sw.zip (107.8 KB) — Swedish version with source code in the Hobbes archive: app/calc.
 
 ***
 
 **File Compare / Difference**
 
-**Beesoft Differ - Compare and merge files.**
+**Beesoft Differ — Compare and merge files.**
 
 "BeeDiff is a program with graphical user interface (GUI) for comparing and merging files."
 
@@ -62,11 +62,11 @@ Find beediff19-os2.zip (237.5 KB) in the Hobbes archive: util/file.
 
 Authors: The Regents of the University of California (1987-1993); OS/2 port by Yuri Baranov, Russia (2001).
 
-2001-03-13: Unnumbered release. Freeware under BSD 4-Clause and GPL 2.0 licenses.
+2001-03-13: Unnumbered release. Free under BSD with advertising clause and GPL 2.0 licenses.
 
 Find cmp.zip (64.8 KB) in the Hobbes archive: util/file.
 
-**Compare Binary - Compare binary files and report differences.**
+**Compare Binary — Compare binary files and report differences.**
 
 "This program compares two binary files and reports differences between them. The size of the files must be equal."
 
@@ -86,7 +86,7 @@ Authors: Dave Pullin, Barney Scott, UK (1991).
 
 Find contrast.zip (56.4 KB) in the Hobbes archive: util/file.
 
-**dwdiff - Front-end for diff.**
+**dwdiff — Front-end for diff.**
 
 "dwdiff is a front-end for the diff program that operates at the word level instead of the line level. It is different from wdiff in that it allows the user to specify what should be considered whitespace, and in that it takes an optional list of characters that should be considered delimiters. Delimiters are single characters that are treated as if the are words, even when there is no whitespace separating them from preceding words or delimiters. dwdiff is mostly commandline compatible with wdiff. Only the --autopager, --terminal and --avoid-wraps options are not supported.
 
@@ -94,11 +94,11 @@ The default output from dwdiff is the new text, with the deleted and inserted pa
 
 Author: Gertjan Halkes, Netherlands (2006-2018); OS/2 port by Elbert Pol, Netherlands (2012).
 
-2012-06-12: v2.0.4 - Last version for OS/2. Freeware under GPL 3.0 license.
+2012-06-12: v2.0.4 — Last version for OS/2. Freeware under GPL 3.0 license.
 
 Go to the [dwdiff website](https://os.ghalkes.nl/dwdiff.html) for downloads for recent versions.
 
-**GDIFF - Compute differences between two files.**
+**GDIFF — Compute differences between two files.**
 
 "GDIFF is an OS/2 program that will compute differences between 2 files, and save the results to a "GDIFF formatted" difference file. GDIFF can also "undifference" a new file, given an "original" file and a GDIFF formatted difference file.
 
@@ -114,7 +114,7 @@ Find gdiff.zip (190.5 KB) with source code in the Hobbes archive: util/file.
 
 "GFC is a graphical file comparison program. It compares two files on disk and notes lines that are common on both. A bar chart is drawn, giving an overall view of which lines match, and the text of either file, or a composite file, is displayed. The default view is the composite file. Standard clipboard functions can be used for simple editing of the composite file, which may be saved.
 
-GFC recognises UNIX-style lines (i.e. files using just a newline character to mark the end of a line, rather than OS/2's carriage return - newline combination)."
+GFC recognises UNIX-style lines (i.e. files using just a newline character to mark the end of a line, rather than OS/2's carriage return — newline combination)."
 
 Author: Barney Scott / IBM Hursley, UK (1994).
 
@@ -122,7 +122,7 @@ Author: Barney Scott / IBM Hursley, UK (1994).
 
 Find os2gfc.zip (43.7 KB) in the Hobbes archive: util/disk.
 
-**Linedif - Finds new, same or deleted lines in two files.**
+**Linedif — Finds new, same or deleted lines in two files.**
 
 "Linedif is used to compare two text files, a reference file and a comparison file. The comparison is made line by line, and can be used to compare a variety of text files such as log files or emails. You can make lots of different kinds of comparisons at once, and you can create several target files at the same time, each of which could show deleted lines, new lines, matching lines, or any combination thereof."
 
@@ -136,7 +136,7 @@ Find linedif107.zip (110.5 KB) with source code (German) in the Hobbes archive: 
 
 **Line Kill / Replace**
 
-**K Replace Name - Replace strings.**
+**K Replace Name — Replace strings.**
 
 Author: Myung-Hun Ko, South Korea (2005).
 
@@ -148,11 +148,11 @@ Find krn.zip (18.7 KB) in the Hobbes archive: util/file.
 
 **Other Text Utils**
 
-**CpPal - Change encoding in Presentation Manager programs.**
+**CpPal — Change encoding in Presentation Manager programs.**
 
 "CpPal uses drag and drop to let you query and change the codepages used by PM-based programs that are already running. Its primary purpose is to let the occasional users of non-Latin-1 languages view text in those languages more easily.
 
-You can change the “process” codepage - used primarily for printing and file operations - to either value set in config.sys. More usefully, you can also set the PM “message queue” codepage to any of the 100+ values in country.sys. PM will use this codepage to translate keystrokes into characters and character values into the glyphs displayed in a window."
+You can change the “process” codepage — used primarily for printing and file operations — to either value set in config.sys. More usefully, you can also set the PM “message queue” codepage to any of the 100+ values in country.sys. PM will use this codepage to translate keystrokes into characters and character values into the glyphs displayed in a window."
 
 Author: Richard L. Walsh (2001).
 
@@ -168,7 +168,7 @@ Find cppal030.zip (53.7 KB) with source code in the Hobbes archive: util/wps.
 
 Authors: originally by Alessandro Cantatore, Italy (2003-2007); maintained by [Andreas Buchinger](http://web.utanet.at/abuchin1/index_e.html), Austria (2008-2017).
 
-2017-10-29: v1.15. Freeware under BSD 3-Clause and OpenWatcom licenses.
+2017-10-29: v1.15. Free under 'Modified' BSD and OpenWatcom licenses.
 
 Find dataseek115.zip (161.1 KB) in the Hobbes archive: util/file.
 
@@ -182,7 +182,7 @@ Author: Ceki Gülcü, Switzerland (1992).
 
 Find dbls.zip (8.0 KB) in the Hobbes archive: util/disk.
 
-**FindNew - REXX cmd.**
+**FindNew — REXX cmd.**
 
 Author: Manfred Agne, Germany (2001).
 
@@ -190,7 +190,7 @@ Author: Manfred Agne, Germany (2001).
 
 Find findnew.zip (1.8 KB) in the Hobbes archive: util/file.
 
-**HexFind - Pattern finder.**
+**HexFind — Pattern finder.**
 
 "I wrote HexFind mainly because I wanted a program that would search for any sequence of bytes in any type of file, in contrast to the grep family or the system's find command which is restricted to string patterns and files of printable lines. Therefore the search argument is given to HexFind as a sequence of bytes in hexadecimal notation, a pair for each byte, and the positions in the files matching the pattern are output as byte offsets from the beginning (hexadecimal and decimal)."
 
@@ -200,7 +200,7 @@ Author: Heinz Repp, Germany (1998-2000).
 
 Find hexfindo.zip (27.3 KB) with source code and precompiled binaries for Win32 and OS/2 in the Hobbes archive: util/file.
 
-**KKC - KWIC concordance program.**
+**KKC — KWIC concordance program.**
 
 "This program is a kind of GREP utility. You can enjoy the world of KWIC !"
 
@@ -220,7 +220,7 @@ Authors: Ken Stauffer / University of Calgary, Canada; OS/2 port by Kai-Uwe Romm
 
 Find rh2os2.zip (59.5 KB) with source code in the Hobbes archive: util/disk.
 
-**Searchraw - Searches raw disk for character strings. Maybe of use in data recovery situations!**
+**Searchraw — Searches raw disk for character strings. Maybe of use in data recovery situations!**
 
 Author: Trevor Hemsley, UK (1998-2000).
 
@@ -228,7 +228,7 @@ Author: Trevor Hemsley, UK (1998-2000).
 
 Find srchraw11.zip (44.5 KB) in the Hobbes archive: util/disk.
 
-**Strings - Print text strings found in binary/ASCII files.**
+**Strings — Print text strings found in binary/ASCII files.**
 
 "This program will search through specified files and print out the strings contained in those files.  Specifically, this program is useful for finding the printable strings in binary files, although there's nothing stopping you if you want to use it on any sort of text files (for whatever reasons you might have to do that)."
 
@@ -238,7 +238,7 @@ Author: Panagiotis Takis Skagos, Canada (1992-1993).
 
 Find strings.zip (13.2 KB) in the Hobbes archive: util/disk.
 
-**Text Search - Perform simple searches in any kind of file.**
+**Text Search — Perform simple searches in any kind of file.**
 
 "Text Search is a simple program to perform simple searches in any kind of file."
 
@@ -248,7 +248,7 @@ Author: Reto Pauli (1996).
 
 Find ts.zip (30.3 KB) in the Hobbes archive: util/browser.
 
-**UNIQ - Unique string program.**
+**UNIQ — Unique string program.**
 
 "This program gets all the unique strings in a textfile. Note that this program expects a sorted file. The output is all the lines which where not the same as the previous line."
 
@@ -258,7 +258,7 @@ Author: Edwin Groothuis / MavEtJu Software, Netherlands (1995).
 
 Find uniq1.zip (19.6 KB) in the Hobbes archive: util/misc.
 
-**Whereis - Command-line file finder utility.**
+**Whereis — Command-line file finder utility.**
 
 Author: Rick Fishman / [Code Blazers, Inc.](http://www.codeblazers.com/) (1989-1992).
 
@@ -280,7 +280,7 @@ Author: Robert Schroeder (1999).
 
 Find repltext.zip (43.3 KB) in the Hobbes archive: util/misc.
 
-**RxMulch - REXX utility.**
+**RxMulch — REXX utility.**
 
 "RxMulch is a simple REXX-program which allows for counting the occurences of a string in a file and for replacing strings in a file.
 
@@ -294,7 +294,7 @@ Author: Rony G. Flatscher, Austria (1996).
 
 Find rxmulch2.zip (41.7 KB) in the Hobbes archive: dev/rexx.
 
-**strrpl - Goes thru the specified files and replaces strings therein.**
+**strrpl — Goes thru the specified files and replaces strings therein.**
 
 Author: Ulrich Möller, Germany (1998).
 
@@ -306,7 +306,7 @@ Find strrpl004.zip (30.2 KB) with source code in the Hobbes archive: util/file.
 
 **Text Convert**
 
-**Brane - Generic file conversion utility.**
+**Brane — Generic file conversion utility.**
 
 Author: Harald Kipp, Germany (1997).
 
@@ -314,7 +314,7 @@ Author: Harald Kipp, Germany (1997).
 
 Find brane10.zip (40.1 KB) in the Hobbes archive: util/convert.
 
-**flip - Convert Unix to DOS newlines.**
+**flip — Convert Unix to DOS newlines.**
 
 This utility converts UNIX to DOS newlines.
 
@@ -324,7 +324,7 @@ Authors: Rahul Dhesi; OS/2 port by Darrel R. Hankerson (1992).
 
 Find flip1os2.zip (33.4 KB) in the Hobbes archive: util/file.
 
-**makeDOC Utilities - Convert ASCII to DOC files for reading in Palm devices.**
+**makeDOC Utilities — Convert ASCII to DOC files for reading in Palm devices.**
 
 Author: OS/2 port by Harold Bamford / Chillout.ORG HeadQuarters (1998).
 
@@ -332,7 +332,7 @@ Author: OS/2 port by Harold Bamford / Chillout.ORG HeadQuarters (1998).
 
 Find makedoc.zip (41.9 KB) in the Hobbes archive: util/convert.
 
-**nenscript - PostScript converter.**
+**nenscript — PostScript converter.**
 
 Authors: Craig Southeren, Australia; OS/2 port by Darrel R. Hankerson (1992).
 
@@ -362,7 +362,7 @@ Author: Goran Ivanković, Croatia (2001).
 
 Find textc092.zip (448.2 KB) with documentation source code in the Hobbes archive: util/convert.
 
-**UNHTML - HTM to text file converter.**
+**UNHTML — HTM to text file converter.**
 
 Author: Stephen Loomis (1996-2004).
 
@@ -370,7 +370,7 @@ Author: Stephen Loomis (1996-2004).
 
 Find unhtml.zip (179.6 KB) with source code in the Hobbes archive: internet/www/util.
 
-**XEOL - Line separator converter.**
+**XEOL — Line separator converter.**
 
 "XEOL performs end-of-line translation on text files. It can convert to/from any of the three popular end-of-line character streams:
 * macOS = 0x0D
@@ -389,7 +389,7 @@ Find xeol11.zip (17.0 KB) with precompiled binaries for DOS and OS/2 in the Hobb
 
 **Text Viewers**
 
-**A_TYPE/2 - Display ASCII / ANSI / ANSI MUSIC / AVATAR files from OS/2.**
+**A_TYPE/2 — Display ASCII / ANSI / ANSI MUSIC / AVATAR files from OS/2.**
 
 "Many BBS programs today allow for avatar codes to be sent to the user. Avatar, as a whole, is a better choice then ANSI as it takes fewer bytes to send across the line. However, there are only two editors at this point can save their graphics in an avatar format. When you exit the editor, you have no way of displaying the avatar file without showing it through the BBS software or booting up the editor again. With A_TYPE/2 you have a quick way of displaying avatar files from the command line."
 
@@ -399,7 +399,7 @@ Author: Bill Weschke / Sorcery Software (1994).
 
 Find a_type01.zip (44.2 KB) in the Hobbes archive: apps/graphics/viewer.
 
-**Fast List - Multi use PM applet.**
+**Fast List — Multi use PM applet.**
 
 Author: Russ Weathersby (1996).
 
@@ -407,7 +407,7 @@ Author: Russ Weathersby (1996).
 
 Find flist.zip (42.9 KB) with source code and brief documentation in the Hobbes archive: util/browser.
 
-**JList - Display text files with Japanese characters.**
+**JList — Display text files with Japanese characters.**
 
 "JList is a program which is able to display text files which have Japanese characters in them."
 
@@ -417,7 +417,7 @@ Author: Martin Thierer, Germany (1994).
 
 Find jlist01.zip (185.2 KB) in the Hobbes archive: util/convert.
 
-**ReRead - Simple text file viewer.**
+**ReRead — Simple text file viewer.**
 
 "Pretty simple, eh? Well, it's not much of a program to begin with. Right now all it does is read files and spit it on the screen, allowing you to browse back and forth."
 
@@ -427,7 +427,7 @@ Author: Mike Lastucka (1996).
 
 Find reread11.zip (60.6 KB) in the Hobbes archive: util/browser.
 
-**TextView - Remotely view BBS text files.**
+**TextView — Remotely view BBS text files.**
 
 "TextView loads a text file and allows the user to navigate through it, quite like 4OS2's LIST command. But it lets you do it through a modem connection, using ANSI or Avatar commands, making it useful in a BBS setup.
 

@@ -1,10 +1,10 @@
-**Archive Description List (files.bbs) Creators**
+﻿**Archive Description List (files.bbs) Creators**
 
-**4dizzy - Import BBS to 4DOS file descriptions.**
+**4dizzy — Import BBS to 4DOS file descriptions.**
 
 "4dizzy is a utility to import information from file_id.diz files found in most distributed archives into 4DOS/4OS2 file descriptions. 4DOS/4OS2 stores the description info into a hidden file descript.ion so you may remove any descriptions simply by deleting this file.
 
-4dizzy will process user-defined archives, while any descriptions for any files are preserved. 4dizzy will put a marker description for new archive files it cannot find a file_id.diz file for - any previously processed files are ignored by default."
+4dizzy will process user-defined archives, while any descriptions for any files are preserved. 4dizzy will put a marker description for new archive files it cannot find a file_id.diz file for — any previously processed files are ignored by default."
 
 Author: Olli Männistö, Finland (1996).
 
@@ -26,7 +26,7 @@ Author: [Alexander Taylor](http://www.altsan.org/) (2006-2013).
 
 Download this utility as a WarpIN installer from the author's site.
 
-**KAZip - Zipfile utility.**
+**KAZip — Zipfile utility.**
 
 Author: Kevin Ash, UK (1998).
 
@@ -34,11 +34,13 @@ Author: Kevin Ash, UK (1998).
 
 Find kazip1.zip (342.2 KB) in the Hobbes archive: util/archiver.
 
-**Simple ZipShell - OS/2 PM and REXX program.**
+**Simple ZipShell — OS/2 PM and REXX program.**
 
 "Simple Zipshell extends your WPS for handling ZIP and ARJ archives. It will create some program objects with useful associations for *.ZIP- and *.ARJ-files. When packing large data volumes, it will create multiple zip files, each with a size of 1,44 MB maximum. Selective unpacking of parts of the archive is not possible. When packing data, only zip archives will be created. Packing/unpacking folders and sub-folders also works.
 
 Simple Zipshell consists of only some lines of Rexx-code which will create 6 program objects and 2 folders, and of 6 tiny batchfiles packing and unpacking archives."
+
+Package contains docs in English & German.
 
 Author: [Martin Vieregg](http://www.hypermake.de/), Germany (1993-1998).
 
@@ -46,7 +48,7 @@ Author: [Martin Vieregg](http://www.hypermake.de/), Germany (1993-1998).
 
 Find zipshell.zip (33.3 KB) in the Hobbes archive: util/archiver.
 
-**TarGZipPM - .tar.gz user interface.**
+**TarGZipPM — .tar.gz user interface.**
 
 Author: Virtual Publication, UK (1998).
 
@@ -56,13 +58,15 @@ Find targzippm16.zip (430.8 KB) in the Hobbes archive: util/archiver.
 
 **The Archive Folder**
 
+Package contains English & Danish versions.
+
 Author: Thomas Olsen, Denmark (1996).
 
 1996-10-18: v0.32 beta.
 
-Find af0_32b.zip (265.3 KB) with English and Danish versions in the Hobbes archive: util/archiver.
+Find af0_32b.zip (265.3 KB) in the Hobbes archive: util/archiver.
 
-**The UnZip Shell - ZIP file archive front-end.**
+**The UnZip Shell — ZIP file archive front-end.**
 
 "The UnZip Shell is an OS/2 PM front end for ZIP file archives. The following instructions will guide you step-by-step to installing UnZip Shell and integrating it into the Workplace Shell. The UnZip Shell allows you to activate files in your ZIP archives without unzipping the whole archive. This is handy for viewing text files, etc... Using the OS/2 Object Association feature, you can activate any object that is associated with the files contained within your archive files."
 
@@ -70,7 +74,7 @@ Author: John Wagner (1994-1996).
 
 1996-02-15: v1.3r.
 
-**WarpExpander - Front-end for un-archivers.**
+**WarpExpander — Front-end for un-archivers.**
 
 "Warp Expander is a PM front-end for command line archivers (such as unzip, unrar or unpack) and lets you:
 * show the contents of an archive and expands its contents in a desired folder.
@@ -84,7 +88,7 @@ Author: Salvador Parra Camacho, Spain (2003).
 
 Find wexp060z.zip (58.6 KB) in the Hobbes archive: util/archiver.
 
-**WPIView - WPI file viewer.**
+**WPIView — WPI file viewer.**
 
 "This is, as the name indicates, a viewer for the content of WarpIN archives. Basically WPIView acts as a frontend for WIC.EXE, which comes with each version of WarpIN."
 
@@ -92,17 +96,19 @@ Author: Herwig Bauernfeind, Austria (2006-2010).
 
 2010-06-19: v1.1.l0. Available in the Netlabs FTP server.
 
-**ZiPMe - PM ZIP shell.**
+**ZiPMe — PM ZIP shell.**
 
 "This is ZiPMe, a multithreaded zip shell that helps you to manage zip archives of the INFO-Zip versions zip.exe 2.0 and unzip.exe 5.1. Newer ZIP versions can be used, if there is no change in the command line arguments."
+
+Package contains English & German versions.
 
 Author: Peter Eggert, Germany (1995-1996).
 
 1996-06-14: v1.3. Cardware.
 
-Find zipme13.zip (159.8 KB) with English and German versions in the Hobbes archive: util/archiver.
+Find zipme13.zip (159.8 KB) in the Hobbes archive: util/archiver.
 
-**ZipZap - Archive editor.**
+**ZipZap — Archive editor.**
 
 "ZipZap for OS/2 is a fast integrated 32bit utility that makes working with ZIP files easier than ever. Zip, unzip, view, and more."
 
@@ -116,7 +122,7 @@ Find ZipZap_1-27.zip (761.6 KB) in the Hobbes archive: util/archiver.
 
 **EXE Compressors, Packers, Unpackers**
 
-**LX lite - a compressor for OS/2 executables.**
+**LX lite — a compressor for OS/2 executables.**
 
 This is a fantastic program to pack OS/2 executables in Linear Executable (LX) format. OS/2 uses the LX format for .EXE, .DLL, .PDR, .QPR, .DRV, .FON and .SYS files. Virtual Device Drivers (VDDs) for DOS sessions are also in LX format. You can even compress the OS/2 kernel (os2krnl)!
 
@@ -136,15 +142,15 @@ See description in the [Free Software for DOS website](http://www.reimagery.com/
 
 Author: OS/2 port by Andrew A. Belov et al.
 
-**CABextract - a program to extract Microsoft Cabinet files.**
+**CABextract — a program to extract Microsoft Cabinet files.**
 
 Authors: Stuart Caie, UK (2000-2018); OS/2 ports by Alex Samorukov, Russia (2002), Mentore Siesto, Italy (2011).
 
-2006-06-21: v1.2 - Last version for OS/2. Freeware under GPL 2.0 license.
+2006-06-21: v1.2 — Last version for OS/2. Freeware under GPL 2.0 license.
 
 Go to the [CABextract website](https://www.cabextract.org.uk/) for downloads for recent versions and more.
 
-**LSZipWizard - Archive viewer, extracter and editor.**
+**LSZipWizard — Archive viewer, extracter and editor.**
 
 "This application is a graphical user interface
 * to list the contents of a compressed Zip archive
@@ -152,13 +158,15 @@ Go to the [CABextract website](https://www.cabextract.org.uk/) for downloads for
 * to extract this archive following given options
 * or to create a new Zip archive or modify (update) an existing one, following given options."
 
+Package contains docs in English & German.
+
 Author: Lothar Söns, Germany (2017-2018).
 
 2018-12-17: v1.05.
 
-Find lszipwiz-1.05.zip (397.7 KB) with help files in English and German in the Hobbes archive: util/archiver.
+Find lszipwiz-1.05.zip (397.7 KB) in the Hobbes archive: util/archiver.
 
-**PMUnZip - View and extract zip files.**
+**PMUnZip — View and extract zip files.**
 
 Author: Gunner Prießnitz, Canada (2007).
 
@@ -166,7 +174,7 @@ Author: Gunner Prießnitz, Canada (2007).
 
 Find pmunzip.zip (70.6 KB) in the Hobbes archive: util/archiver.
 
-**XDSKF - Self-extract DSK files.**
+**XDSKF — Self-extract DSK files.**
 
 "The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with SAVEDSKF or EMT Suite). For the task of extracting the image to a diskette using this extension, the LOADDSKF program is being embedded in self-extracting diskette image executables."
 
@@ -180,7 +188,7 @@ Find xdskf100.zip (96.8 KB) in the Hobbes archive: util/system.
 
 **Installers**
 
-**WarpIN - General purpose installer.**
+**WarpIN — General purpose installer.**
 
 Authors: Jens Bäckman, Ulrich Möller, Netlabs et al. (1997-2016).
 
