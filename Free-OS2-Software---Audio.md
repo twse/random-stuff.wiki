@@ -10,6 +10,28 @@ Author: Kevin Langman, Canada (1998-2001).
 
 Find audc100.zip (116.7 KB) in the Hobbes archive: apps/media/jukebox.
 
+**mpg123 - Fast console MPEG Audio Player and decoder library**
+
+**Mpg123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and It is considered one of the fastest and best mp3 players!
+
+Mpg123 can play MPEG1.0/2.0/2.5 layer I, II, III (1, 2, 3) files and VBR and can also produce output on a number of different ways.
+
+Authors: Michael Hipp et al. (1997-2018); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
+
+2016-01-31: v1.23.0 - Last version for OS/2. Free under LGPL 2.1 license.
+
+Go to the [mpg123 website](http://www.mpg123.org/) for downloads for recent releases, version changes and more.
+
+**PM123**
+
+PM123 is a high-quality digital audio player for OS/2.
+
+Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2017); [Marcel Müller](http://maazl.de/), Germany (2005-2017); originally by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada; Taneli Leppä, Finland (1997-2003).
+
+2017-10-11: v1.41. Free under 'Modified' BSD License.
+
+See [here](http://maazl.de/project/pm123/index.html) or [here](http://www.5nets.ru/pm123.html) for download links.
+
 ***
 
 **Interactive & Command Line Audio CD Players**
