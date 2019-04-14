@@ -10,7 +10,7 @@ Author: Kevin Langman, Canada (1998-2001).
 
 Find audc100.zip (116.7 KB) in the Hobbes archive: apps/media/jukebox.
 
-**mpg123 - Fast console MPEG Audio Player and decoder library**
+**mpg123 — Fast console MPEG Audio Player and decoder library**
 
 **Mpg123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and It is considered one of the fastest and best mp3 players!
 
@@ -22,7 +22,7 @@ Authors: Michael Hipp et al. (1997-2018); OS/2 ports by Andrew Alexeyenko, Russi
 
 Go to the [mpg123 website](http://www.mpg123.org/) for downloads for recent releases, version changes and more.
 
-**PM123**
+**PM123 — Audio player.**
 
 PM123 is a high-quality digital audio player for OS/2.
 
@@ -44,7 +44,7 @@ See [here](http://maazl.de/project/pm123/index.html) or [here](http://www.5nets.
 
 "Calliope is a 32-bit executable PM program which plays WAV, AVI and MIDI files. It also facilitates the creation of Play Lists which permit the mixing of AVI, WAV and MIDI files on different drives and in different directories."
 
-Author: Len Dorfman et al. (1995).
+Author: Len Dorfman / MultiGrain Software et al. (1995).
 
 1995-02-14: v0.4.
 
@@ -122,8 +122,8 @@ Find dbcdp021.zip (582.0 KB) in the Hobbes archive: apps/mmedia/cd/player.
 
 "WarpCD is a CD player with WinAmp skin support. Three skins are included. This player uses the IOCtrl interface and therefore doesn't need MMOS2. Full source is included."
 
-Author: Chris Wohlgemuth, Germany (2000). Freeware under GPL 2.0 license.
+Author: Chris Wohlgemuth, Germany (2000).
 
-2000-10-27: v0.2.0.
+2000-10-27: v0.2.0. Freeware under GPL 2.0 license.
 
 Find warpcd-v0_2_0.zip (141.5 KB) as a WarpIN installer with source code in the Hobbes archive: apps/mmedia/misc.
