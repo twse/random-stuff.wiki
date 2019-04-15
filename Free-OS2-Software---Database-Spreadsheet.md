@@ -52,7 +52,7 @@ Find dbffg04b.zip (144.3 KB) in the Hobbes archive: apps/database.
 
 Author: Kenneth A. Kahn for IBM (1991-1993).
 
-1993-06-25: Unnumbered release. Freeware under IBM EWS license.
+1993-06-25: Unnumbered release. Free under IBM EWS license.
 
 Find bn2src.zip (23.3 KB) in the Hobbes archive: dev/util.
 

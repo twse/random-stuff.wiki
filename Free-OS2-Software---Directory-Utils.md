@@ -106,11 +106,13 @@ Find Usage-1_0.zip (11.7 KB) with source code in the Hobbes archive: util/disk.
 
 "cd-short is a replacement for the cd command. It is sufficient to specify a substring for each path element you want to change into; the path separator is a space instead of a backslash because it is easier to type. A directory search through several drives is also possible."
 
+Package contains docs in English & German.
+
 Author: [Martin Vieregg](http://www.hypermake.com/), Germany (1995-2000).
 
 2000-03-21: v2.03.
 
-Find cd_short.zip (28.5 KB) with English and German documentation in the Hobbes archive: util/shell.
+Find cd_short.zip (28.5 KB) in the Hobbes archive: util/shell.
 
 **GO2 — Directory/disk changing utility.**
 

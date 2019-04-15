@@ -24,9 +24,11 @@ Find chdate10.zip (16.4 KB) in the Hobbes archive: util/file.
 
 "It will search the %HOME%Mozilla subdirs for downloads.rdf and attach a .URL/.SUBJECT EA to all files that still exist in the download directory containing the URL it was downloaded from."
 
+Notes: Only works with the US Roman (437) and Latin-1 (850) codepages.
+
 Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
 
-2005-07-03: Unnumbered release. Only works with the US Roman (437) and Latin-1 (850) codepages.
+2005-07-03: Unnumbered release.
 
 Find dlurlea.zip (14.8 KB) in the Hobbes archive: util/network/tcpip.
 
@@ -72,7 +74,7 @@ Find tymstamp.zip (414.3 KB) in the Hobbes archive: util/disk.
 
 Author: Jason Stefanovich (2004).
 
-v1.2. Freeware under GPL 2.0 license.
+v1.2. Free under GPL 2.0 license.
 
 Find vfatmon12.zip (146.6 KB) with source code in the Hobbes archive: util/disk.
 
@@ -84,7 +86,7 @@ Find vfatmon12.zip (146.6 KB) with source code in the Hobbes archive: util/disk.
 
 Author: [Norbert Heller](http://www.4-n.de/), Germany (1998).
 
-1998-05-23: Unnumbered release. Freeware under GNU GPL 2.0 license.
+1998-05-23: Unnumbered release. Free under GNU GPL 2.0 license.
 
 Find clone_kill.zip (141.0 KB) with source code in the Hobbes archive: util/file.
 
@@ -160,7 +162,7 @@ Find zipdel.zip (4.3 KB) in the Hobbes archive: util/archiver.
 
 Author: Rupert Weber-Henschel, Germany (1998).
 
-1998-02-18: Unnumbered release. Freeware under GPL 2.0 license.
+1998-02-18: Unnumbered release. Free under GPL 2.0 license.
 
 Find rwpc.zip (38.8 KB) with source code in the Hobbes archive: util/misc.
 
@@ -190,7 +192,7 @@ Find osfindr.zip (18.9 KB) with source code in the Hobbes archive: util/disk.
 
 Author: Tommi Nieminen, Finland (1993).
 
-1993-10-20: v1.2. Freeware under GPL 2.0 license.
+1993-10-20: v1.2. Free under GPL 2.0 license.
 
 Find sosutl12.zip (102.2 KB) with source code in the Hobbes archive: util/disk.
 

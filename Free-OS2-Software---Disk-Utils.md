@@ -8,7 +8,7 @@ Data-CD-Creator helps you creating data CDs with CDRecord/2. It shields you from
 
 Author: Chris Wohlgemuth, Germany (2000-2005).
 
-2005-02-20: v0.56. Freeware under GPL 2.0 license.
+2005-02-20: v0.56. Free under GPL 2.0 license.
 
 Find audiocdcreator_056.zip (1.7 MB) with source code in the Hobbes archive: apps/mmedia/cd/cd-r.
 
@@ -18,7 +18,7 @@ Find audiocdcreator_056.zip (1.7 MB) with source code in the Hobbes archive: app
 
 Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1999); Nikolay Kolosov, Russia (2000).
 
-1998-10-11: 1.0.0 — Last version for OS/2. Freeware under GPL 2.0 license.
+1998-10-11: 1.0.0 — Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [binchunker website](http://he.fi/bchunk/) for recent versions and more.
 
@@ -54,7 +54,7 @@ Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for rec
 
 Authors: originally by Scott Smith (2002-2010); maintained by Lawrence D'Oliveiro (2010-2017); OS/2 port by Nikolay Kolosov, Russia (2004-2007).
 
-2007-01-01: v0.6.12 alpha 2992 — Last version for OS/2. Freeware under GPL 2.0 license.
+2007-01-01: v0.6.12 alpha 2992 — Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [dvdauthor website](http://dvdauthor.sourceforge.net/) for downloads for recent versions, documentation and more.
 
@@ -88,7 +88,7 @@ Find leech120.zip (74.1 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 Authors: Chris Phillips, Petter Reinholdtsen, Steve Dibb et al. (2002-2014); OS/2 port by Nikolay Kolosov, Russia (2006).
 
-2005-12-12: v0.16 — Last version for OS/2. Freeware under GPL 2.0 license.
+2005-12-12: v0.16 — Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the SourceForge project page for compilations for other OSes, source code and more.
 
@@ -98,7 +98,7 @@ Go to the SourceForge project page for compilations for other OSes, source code 
 
 Authors: James Pearson, UK (1997-1998); OS/2 port by Bohumír Hoření, Czech Republic (1998).
 
-1998-08-24: v1.12a4.67. Freeware under GPL 2.0 license.
+1998-08-24: v1.12a4.67. Free under GPL 2.0 license.
 
 Find mkhybrid.zip (576.4 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
@@ -152,7 +152,7 @@ BOOTOS2 is a program to create OS/2 boot diskettes or an OS/2 maintenance partit
 
 Author: Kenneth A. Kahn / IBM Poughkeepsie N.Y. (1999).
 
-1999-10-31: v9.26. Freeware under IBM EWS license.
+1999-10-31: v9.26. Free under IBM EWS license.
 
 Find bootos2.zip (330.6 KB) in the Hobbes archive: util/system.
 
@@ -264,7 +264,7 @@ I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a
 
 Author: Eberhard Mattes, Germany (1996).
 
-1996-08-13: v0.3f. Freeware under GPL 2.0 license.
+1996-08-13: v0.3f. Free under GPL 2.0 license.
 
 Find fst03f.zip (133.9 KB) with source code in the Hobbes archive: util/disk.
 
@@ -302,7 +302,7 @@ Find smartmon.zip (39.8 KB) with source code in the Hobbes archive: util/disk.
 
 Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); original smartsuite package by Michael Cornwell and Andre M. Hedrick; OS/2 port by Alex Samorukov, Russia (2017).
 
-2017-04-23: v6.6 r4424 — Last version for OS/2. Freeware under GPL 2.0 license.
+2017-04-23: v6.6 r4424 — Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, source code, mailing list for support and other questions, documentation and more.
 
@@ -330,7 +330,7 @@ I've improved it to reuse as much original ext2fs code as possible in order to g
 
 Author: Matthieu Willm, Belgium (1995-1997).
 
-1997-08-10: v2.40. Freeware under GPL 2.0 license.
+1997-08-10: v2.40. Free under GPL 2.0 license.
 
 Find ext2_240.zip (2.2 MB) with source code in the Hobbes archive: system/drivers/filesys.
 
@@ -340,7 +340,7 @@ FAT32.IFS for OS/2 will allow you to access FAT32 partitions (max 32 Gb, non rem
 
 Authors: Valery V. Sedletski, Russia (2017-2018); originally by Henk Kelder, Netherlands (2002).
 
-2018-10-16: v0.10 rev 378. Freeware under LGPL 2.1 license.
+2018-10-16: v0.10 rev 378. Free under LGPL 2.1 license.
 
 Download this utility in the OSFree ftp server.
 
@@ -352,7 +352,7 @@ The TVFS provides a virtual OS/2 file system that combines symbolic links, searc
 
 Authors: Tim Francis and Mark D. Leitch for IBM (1994-1998).
 
-1998-04-13: v2.11. Freeware under IBM EWS license.
+1998-04-13: v2.11. Free under IBM EWS license.
 
 Find tvfs211 as an executable file in the Hobbes archive or as a zipped archive in the IBM ftp server.
 
