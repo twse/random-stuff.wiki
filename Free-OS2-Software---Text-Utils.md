@@ -40,7 +40,9 @@ Author: Goran Ivanković, Croatia (2000-2001).
 
 2001-08-08: v1.20.
 
-Find table120en.zip (106.8 KB) — English version or table120sw.zip (107.8 KB) — Swedish version with source code in the Hobbes archive: app/calc.
+Downloads available in the Hobbes archive in apps/calc
+* In English - table120en.zip (106.8 KB)
+* På Svenska - table120sw.zip (107.8 KB)
 
 ***
 
@@ -356,11 +358,13 @@ Files to be converted may reside in a disk file or in the clipboard, and must be
 
 Word processor, spreadsheet, ... file formats are NOT supported."
 
+Package contains source code for the online help.
+
 Author: Goran Ivanković, Croatia (2001).
 
 2001-12-31: v0.92.
 
-Find textc092.zip (448.2 KB) with documentation source code in the Hobbes archive: util/convert.
+Find textc092.zip (448.2 KB) in the Hobbes archive: util/convert.
 
 **UNHTML — HTM to text file converter.**
 
