@@ -18,11 +18,11 @@ Find ascii20b1.zip (80.7 KB) with source code in the Hobbes archive: util/clipbr
 
 You can use Characters Map/2 to insert into documents extended characters not found on most keyboards. These include special characters provided in symbol fonts."
 
-Author: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (1997-2013).
+Author: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (1997-2013). Free under GPL 2.0 license.
 
-2013-10-17: v2.0.5. Freeware under GPL 2.0 license.
+2013-10-17: v2.0.5.
 
-Download this utility as a WarpIN installer from the author's site.
+Download this utility as a WarpIN installer from the author's site. Use the original author's BitBucket repository to report bugs or suggest new features. The GitHub repository at OS/2 World is not a mirror.
 
 **Extended Character Map**
 
@@ -30,7 +30,7 @@ Download this utility as a WarpIN installer from the author's site.
 
 Author: [Alexander Taylor](http://www.altsan.org) (2005-2018).
 
-2018-04-06: v1.6. Freeware under GPL 2.0 license.
+2018-04-06: v1.6. Free under GPL 2.0 license.
 
 Find dbcsmap-1_6.zip (74.3 KB) in the Hobbes archive: util/clipbrd.
 
@@ -52,7 +52,7 @@ Find table120en.zip (106.8 KB) — English version or table120sw.zip (107.8 KB) 
 
 Authors: Piotr Pszczółkowski / Beesoft Software, Poland (2008); OS/2 port by Salvador Parra Camacho, Spain (2011).
 
-2008-06-29: v1.9. Freeware under GPL 2.0 license.
+2008-06-29: v1.9. Free under GPL 2.0 license.
 
 Find beediff19-os2.zip (237.5 KB) in the Hobbes archive: util/file.
 
@@ -94,7 +94,7 @@ The default output from dwdiff is the new text, with the deleted and inserted pa
 
 Author: Gertjan Halkes, Netherlands (2006-2018); OS/2 port by Elbert Pol, Netherlands (2012).
 
-2012-06-12: v2.0.4 — Last version for OS/2. Freeware under GPL 3.0 license.
+2012-06-12: v2.0.4 — Last version for OS/2. Free under GPL 3.0 license.
 
 Go to the [dwdiff website](https://os.ghalkes.nl/dwdiff.html) for downloads for recent versions.
 
@@ -118,7 +118,7 @@ GFC recognises UNIX-style lines (i.e. files using just a newline character to ma
 
 Author: Barney Scott / IBM Hursley, UK (1994).
 
-1994-08-16: v1.2. Freeware under IBM EWS license.
+1994-08-16: v1.2. Free under IBM EWS license.
 
 Find os2gfc.zip (43.7 KB) in the Hobbes archive: util/disk.
 
@@ -156,7 +156,7 @@ You can change the “process” codepage — used primarily for printing and fi
 
 Author: Richard L. Walsh (2001).
 
-2001-11-15: v0.30 beta. Freeware under GPL 2.0 license.
+2001-11-15: v0.30 beta. Free under GPL 2.0 license.
 
 Find cppal030.zip (53.7 KB) with source code in the Hobbes archive: util/wps.
 
@@ -298,7 +298,7 @@ Find rxmulch2.zip (41.7 KB) in the Hobbes archive: dev/rexx.
 
 Author: Ulrich Möller, Germany (1998).
 
-1998-12-28: v0.84. Freeware under GPL 2.0 license.
+1998-12-28: v0.84. Free under GPL 2.0 license.
 
 Find strrpl004.zip (30.2 KB) with source code in the Hobbes archive: util/file.
 
@@ -344,7 +344,7 @@ Find nensc113.zip (61.9 KB) with source code in the Hobbes archive: util/convert
 
 Authors: Andreas Kaiser, Karl Heinz Marbaise, Germany (1996-1997).
 
-1997-03-28: v1.00. Freeware under GPL 2.0 license.
+1997-03-28: v1.00. Free under GPL 2.0 license.
 
 Find txict100.zip (623.2 KB) with precompiled binaries for EMX and Linux with source code in the Hobbes archive: util/convert.
 
@@ -366,7 +366,7 @@ Find textc092.zip (448.2 KB) with documentation source code in the Hobbes archiv
 
 Author: Stephen Loomis (1996-2004).
 
-1996-07-19: Unnumbered release. Freeware under GPL 2.0 license.
+1996-07-19: Unnumbered release. Free under GPL 2.0 license.
 
 Find unhtml.zip (179.6 KB) with source code in the Hobbes archive: internet/www/util.
 
