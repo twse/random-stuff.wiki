@@ -1,4 +1,18 @@
-﻿**Audio MPEG (MP3) Players**
+﻿**Audio Libraries**
+
+**RxWav — REXX library for wave file editing.**
+
+"RxWav library is a set of functions that allow to manipulate RIFF wave audio files, i.e. changing volume level, applying filters, merging different files, etc."
+
+Author: Giorgio Vicario, Italy (1999-2000). Free under GPL 2.0 license.
+
+2003-01-22: v0.11 beta.
+
+Find rxwav.zip (73.1 KB) or rxwavsrc.zip (40.3 KB) in the Hobbes archive: dev/rexx.
+
+***
+
+**Audio MPEG (MP3) Players**
 
 **AudioCenter — Music player front-end.**
 
