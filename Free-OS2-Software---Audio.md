@@ -1,4 +1,14 @@
-﻿**Audio Libraries**
+﻿**Audio Libraries & Utilities**
+
+**Chord & Chordii - Printing Lyrics with Chords.**
+
+**Chord** is a program which converts an ASCII text file containing lyrics and chords for one or more songs into a PostScript file with lyrics and chords typeset in a professional style. **Chordii** is an evoluted version of Chord. It takes a text file with musical chord descriptions and outputs a Postscript file with typesetted music, chords, chord definitions. It can also transpose music and has other facilities.
+
+Authors: original Chord by Martin Leclerc and Mario Dorion (1992-2009); Chordii by Johan Vromans, Adam Monsen et al. (2008-2013); OS/2 port by Mentore Siesto, Italy (2011). Chord: Free under GPL 2.0 license with restrictions. Chordii: Free under GPL 3.0 license.
+
+2013-06-19: v4.5.1.
+
+Go to the [Chordii website](https://www.vromans.org/johan/projects/Chordii/index.html) for docs, changes from other versions and more. See also the [Project Page](https://sourceforge.net/projects/chordii) at SourceForge for downloads.
 
 **RxWav — REXX library for wave file editing.**
 
