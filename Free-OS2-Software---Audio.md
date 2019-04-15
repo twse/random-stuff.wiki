@@ -138,6 +138,6 @@ Find dbcdp021.zip (582.0 KB) in the Hobbes archive: apps/mmedia/cd/player.
 
 Author: Chris Wohlgemuth, Germany (2000).
 
-2000-10-27: v0.2.0. Freeware under GPL 2.0 license.
+2000-10-27: v0.2.0. Free under GPL 2.0 license.
 
 Find warpcd-v0_2_0.zip (141.5 KB) as a WarpIN installer with source code in the Hobbes archive: apps/mmedia/misc.
