@@ -74,7 +74,7 @@ Find tymstamp.zip (414.3 KB) in the Hobbes archive: util/disk.
 
 Author: Jason Stefanovich (2004).
 
-v1.2. Free under GPL 2.0 license.
+2004-06-24: v1.2. Free under GPL 2.0 license.
 
 Find vfatmon12.zip (146.6 KB) with source code in the Hobbes archive: util/disk.
 
