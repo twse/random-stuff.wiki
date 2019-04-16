@@ -108,7 +108,7 @@ Author: Heiko Nitzsche, Germany (2004-2008).
 
 Find del_ea_12.zip (7.5 KB) with English and German versions in the Hobbes archive: util/file.
 
-**PM WIPE**
+**PM WIPE — Delete files and subdirectories permanently.**
 
 "PM WIPE is an easy-to-use PM program for an unrecoverable deletion of files and subdirectories."
 
