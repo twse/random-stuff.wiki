@@ -338,6 +338,8 @@ Find ext2_240.zip (2.2 MB) with source code in the Hobbes archive: system/driver
 
 FAT32.IFS for OS/2 will allow you to access FAT32 partitions (max 32 Gb, non removable) from OS/2.
 
+Package includes docs in English & Korean.
+
 Authors: Valery V. Sedletski, Russia (2017-2018); originally by Henk Kelder, Netherlands (2002).
 
 2018-10-16: v0.10 rev 378. Free under LGPL 2.1 license.
