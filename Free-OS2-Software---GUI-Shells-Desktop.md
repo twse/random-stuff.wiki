@@ -1,6 +1,6 @@
 ﻿**Graphical User Interfaces**
 
-**MShell - Mini PM shell.**
+**MShell — Mini PM shell.**
 
 "MShell is an alternative, simple, mini shell for OS/2 2.X that uses the replaceable shell architecture of the Workplace Shell. With this architecture and their own EXE, programmers can easily make OS/2 a turnkey platform."
 
@@ -36,6 +36,21 @@ Find mlsw101.zip (42.4 KB) in the Hobbes archive: util/wps.
 
 **Text-Based Shells**
 
+**ATSHELL — a simple and flexible RUNWORKPLACE replacement.**
+
+"The AT Desktop Shell (ATSHELL) is a simple RUNWORKPLACE replacement. It allows an arbitrary executable to be run as the desktop program (in place of the Workplace Shell). When this program exits, the ATSHELL dialog (re)appears - allowing you to restart the desktop program, configure a new program, open a command prompt, or shut down the system.
+
+An example of where this might be useful, for instance, is in setting up a 'kiosk' type system to run just a web browser instead of a full desktop."
+
+Author: [Alexander Taylor](http://www.altsan.org/) (2005-2006).
+
+2006-12-09: v0.5. Free under GPL 2.0 license.
+
+Downloads available in the Hobbes archive in util/system
+* In English - atshell_05_en.zip (67.1 KB)
+* Auf Deutsch - atshell_05_de.zip (67.5 KB)
+* Source code - atshell_05_src.zip (42.9 KB)
+
 ***
 
 **Workplace Shell Enhancers**
@@ -68,7 +83,7 @@ Author: Matt Schellhaas (1996).
 
 Find chgct21a.zip (303.6 KB) with source code in the Hobbes archive: util/wps.
 
-**Edge Effects - Display marquee-style lights on your desktop.**
+**Edge Effects — Display marquee-style lights on your desktop.**
 
 "Edge Effects is a Work Place Shell (WPS) animator. It simply puts a set of marquee style lights around the edge of the currently active window."
 
@@ -78,7 +93,7 @@ Author: SLY Industries Inc., Canada (1992).
 
 Find edgefx.zip (37.9 KB) in the Hobbes archive: util/wps.
 
-**Nice OS/2 Enhancer - A system tool to extend PM interface.**
+**Nice OS/2 Enhancer — A system tool to extend PM interface.**
 
 The Nice-OS/2 Enhancer adds new features to the OS/2 operating system. Using this application you will be able:
 * scroll the window content using mouse or keys,
@@ -150,7 +165,7 @@ Author: Roman Stangl, Austria (1996-2000).
 
 Find pc2v220.zip (1.5 MB) in the Hobbes archive: util/wps.
 
-**WPS-Wizard - Workplace Shell classes**
+**WPS-Wizard — Workplace Shell classes.**
 
 "WPS-Wizard V0.6.0 adds an icon engine to the WPS so colorful PNG images can be used as icons. A preview for image files and thumbnails created by the Lucide application is added to the info area. Some of the features are:
 * Configurable menu items
