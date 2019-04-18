@@ -52,7 +52,7 @@ Find filef202.zip (120.1 KB) in the Hobbes archive: util/browser.
 
 **File Manager**
 
-Author: Nam Duy Nguyen, France (1994-2002); maintained by Michel Normand (2002).
+Authors: Nam Duy Nguyen, France (1994-2002); maintained by Michel Normand (2002).
 
 2003-06-08: v4.75 beta.
 
@@ -63,6 +63,18 @@ See the [F website](http://filemanager.free.fr/index.htm) for downloads.
 Authors: Mark Kimes (1993-1998); maintained by Gregg Young; Steven H. Levine (1998-2014).
 
 2015-10-12: v3.24. Free under GPL 2.0 license.
+
+Find this utility in the Netlabs FTP server.
+
+**Larsen Commander**
+
+"Larsen Commander is a first class, powerful, flexible and user friendly GUI file manager and command shell for Windows 95/98/ME/NT4/2000/XP, OS/2 Warp and eCS. It makes your daily file management more productive. Copy, move, rename, delete, browse and edit your files of any types easily. Especially useful for programmers, system administrators and power users that need more control of their system than is possible to achieve by the Windows Explorer and alikes alone. Even beginners will find Larsen Commander useful. You will quickly enable yourself a more enjoyable and effective control of your files and directories."
+
+Authors: Leif-Erik Larsen, Norway (1996-2007); maintained by [Andreas Buchinger](http://web.utanet.at/abuchin1/index_e.html), Austria (2010-2017).
+
+2017-01-24: v1.07.04. Free under GPL 3.0 license.
+
+Find this utility in the Netlabs FTP server.
 
 **Mr. File/PM**
 
