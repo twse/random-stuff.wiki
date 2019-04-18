@@ -1,8 +1,36 @@
 ﻿**Graphical User Interfaces**
 
+**MShell - Mini PM shell.**
+
+"MShell is an alternative, simple, mini shell for OS/2 2.X that uses the replaceable shell architecture of the Workplace Shell. With this architecture and their own EXE, programmers can easily make OS/2 a turnkey platform."
+
+Author: Monte Copeland / IBM Boca Raton (1992-1994).
+
+Free under IBM EWS license.
+
+Find mshell.zip (57.7 KB) with source code in the Hobbes archive: util/wps.
+
 ***
 
 **Task Switchers**
+
+**lSwitcher**
+
+"This software is a task switcher application for OS/2 and eCS, which includes an enhanced replacement for the standard Alt-Tab switcher and a feature-rich task bar. The program is implemented as both a standalone application and as a widget for XWorkplace."
+
+Authors: Andrei Los (1997-2009); maintained by Andy Willis, Gregg Young (2010-2018).
+
+2018-02-01: v2.90.0. Free under GPL 2.0 license.
+
+Find lSwitcher-2-90-0-0.zip (310.4 KB) as a WarpIN installer in the Hobbes archive: util/wps.
+
+**MicroLearn Switcher**
+
+Author: Jari Williamsson / MicroLearn Nordic, Sweden (1994).
+
+1994-05-15: v1.01.
+
+Find mlsw101.zip (42.4 KB) in the Hobbes archive: util/wps.
 
 ***
 
@@ -69,3 +97,55 @@ Author: [Sergey Posokhov](http://www.r-5.org/books/computers/), Russia (1997-201
 2017-02-09: v5.7.1. Free under 'Modified' BSD License.
 
 Find nice-os2-v571.zip (1.6 MB) with source code in the Hobbes archive: util/wps.
+
+**NPS WPS Enhancer**
+
+"NPS WPS Enhancer improves usability and customizability of OS/2, version 2.1 or later. With NPS WPS Enhancer installed on your desktop, you can...
+# sort objects in a folder by file extensions.
+# move folder windows or the system clock window by dragging with mouse button 2.
+# remove the menu items "Sort" and "Arrange" from the desktop popup menu.
+# use the popup menu on OS/2 or DOS command windows, and open files or copy filenames from a file dialog in OS/2 windows.
+# show the Window List by clicking both buttons in almost all windows.
+# select objects in a folder by their names. (wildcards available)
+# remap keys in PM windows or OS/2 command windows. (temporary macro available)
+# move a window by dragging its frame with mouse button 2.
+# make the mouse pointer "wrap" at the edge of the screen.
+# draw lines on the screen.
+# arrange objects in a folder in a matrix.
+# automatically move the mouse pointer to the focused window.
+# decorate the desktop with window shadows.
+# add a "close" button to windows.
+# automatically activate the window under the mouse pointer. (optionally leave Z-order the same)
+# change z-order of folders when you drag objects.
+# use "full window" window drag instead of frame drag.
+# mark and copy command window text with the mouse.
+# paste the clipboard text to command windows with the mouse.
+# drag files which are listed in the list box of a file dialog.
+# change an icon for standard files.  (not available on Warp)
+# enjoy new window open/close animations.
+# scroll folder windows smoothly with their scroll bars.
+# automatically select the menu item under the mouse pointer.
+# change window z-order without changing the focus.
+# use the popup menu on the Entry Fields to copy, cut, and paste.
+
+Each function can be individually enabled, so you can use only the functions you want to. NPS WPS Enhancer hides its window when it starts. Use the Window List to bring up its settings notebook."
+
+Author: [Shinji Takasugi](http://www.airnet.or.jp/~ts), Japan (1996).
+
+1996-11-08: v1.82.
+
+Find npswp182.zip (99.0 KB) with source code in the Hobbes archive: util/wps.
+
+**Program Commander/2**
+
+"PC/2 is a WPS enhancement or replacement, that features a program launcher, Virtual Desktops, Hotkey support, Sliding focus, Advanced Marking, Dynamic Menu Selection, Environment Spaces, WIN95 key support, QuickSwitch and SessionBar window, Hardware Panning support, TitleBar Smarticons, Lockup and Password protection support, Scheduler, WPS extraction and a Spooler Control Window (which enables spooling even when running PC/2 as a WPS replacement).
+
+Running PC/2 as the WPS replacement can save about 4 MB precious RAM, even on well equipped machines you can notice decreased swapper size and activity giving you a performance boost compared to running the WPS (due to the much smaller memory requirements compared with the WPS)."
+
+Package includes a decryption program ProtectIt/2 and tutorials.
+
+Author: Roman Stangl, Austria (1996-2000).
+
+2000-12-01: v2.20.
+
+Find pc2v220.zip (1.5 MB) in the Hobbes archive: util/wps.
