@@ -51,6 +51,34 @@ Downloads available in the Hobbes archive in util/system
 * Auf Deutsch - atshell_05_de.zip (67.5 KB)
 * Source code - atshell_05_src.zip (42.9 KB)
 
+**TShell**
+
+"TSHELL is a text-based, protected-mode shell for OS/2 2.x. Remember OS/2 1.0? TSHELL makes OS/2 2.X look something like OS/2 1.0.
+
+OS/2 1.0 did not have a graphical user interface. When it booted up, you could only start and switch "full-screen" sessions.
+
+With TSHELL you can start and switch sessions, too. Every TSHELL session is a full-screen session. These can be OS/2, DOS, or WINOS2 sessions depending on the machine configuration. As always, you still use alt-esc to switch around sessions and control-esc to show a list of sessions.
+
+Like OS/2 1.0, there is no Presentation Manager. Thus, OS/2 PM applications will not work. There are other restrictions. TSHELL runs DOS and Windows programs if the machine is so configured.
+
+TSHELL may have applications in small, low resource systems, or even embedded systems. It can operate in 4MB with swapping turned off."
+
+Author: Monte Copeland / IBM Boca Raton (1993).
+
+1993-12-13: v1.0.
+
+Find tshell.zip (288.4 KB) in the Hobbes archive: util/shell.
+
+**Yet Another OS/2 Shell**
+
+"This is a shell that runs on top of cmd.exe."
+
+Author: Cjin Pheow Lee, Singapore (1997).
+
+1997-05-12: v1.8.1. Requires EMX.
+
+Find yaos181.zip (132.8 KB) in the Hobbes archive: util/shell.
+
 ***
 
 **Workplace Shell Enhancers**
