@@ -66,6 +66,18 @@ Authors: Mark Kimes (1993-1998); maintained by Gregg Young; Steven H. Levine (19
 
 Find this utility in the Netlabs FTP server.
 
+**K File Wizard**
+
+"This program is a file manager to provide the integrated file management both for the local files and for the remote files."
+
+Package includes docs in English & Korean.
+
+Author: Myung-Hun Ko, South Korea (2014).
+
+2014-08-26: v1.10. Free under GPL 2.0 license.
+
+Find kfw110.zip (419.6 KB) in the Hobbes archive: util/file.
+
 **Larsen Commander**
 
 "Larsen Commander is a first class, powerful, flexible and user friendly GUI file manager and command shell for Windows and OS/2. It makes your daily file management more productive. Copy, move, rename, delete, browse and edit your files of any types easily. Especially useful for programmers, system administrators and power users that need more control of their system than is possible to achieve by the Windows Explorer and alikes alone. Even beginners will find Larsen Commander useful. You will quickly enable yourself a more enjoyable and effective control of your files and directories."
