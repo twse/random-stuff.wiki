@@ -1,0 +1,79 @@
+﻿**File Managers: Long File Name Support**
+
+**File Freedom**
+
+"File Freedom is a very fast, powerful, PM file manager with an uncluttered, easy-to-use interface. It is designed to be a quick and efficient utility that excels in file management and is also easy to use. Yet, it does not skimp on features. In fact, you will find in File Freedom advanced features not found in other file managers. It also provides two harmonious, yet distinct methods of file management: Drag and Drop for those who prefer it, and its native method which is quite fast and easy.
+
+In addition to the basic file operations such as copy, move, rename, delete and changing attributes, File Freedom also supports advanced features such as the capability to look inside a zip file WITHIN a zip file, and configurable timers to automatically refresh the drive table and file folders if you are using File Freedom on a network. Other recent features include a system of Directory Bookmarks that allow quick access to frequently used directories, an Auto-Scroll implementation that speeds selecting or unmarking of files with the mouse, and an Append operation that allows text files to be joined together.
+
+A list of features is presented here:
+* Configurable Timers to allow automatic refresh of Drive Table and File Folders
+* Append text files to a master file.
+* Pop-up Menu
+* Dynamic display and writing of Volume Labels.
+* Create directories 'on the fly' with copy/move operations
+* Copy or Delete complete directory trees that contain files/sub-directories
+* Tree size in bytes at the press of a button
+* Auto-Scroll while selecting files with mouse
+* Create Desktop Objects from program files with single keystroke
+* Directory Bookmarks for quick access to frequently used directories.
+* Sliding windows
+* Toolbar - Verical/Horizontal/Hide
+* Dynamic Pushbutton descriptions on status bar
+* Pushbutton support for search tool (PMSeek or User-Defined)
+* Unlimited Third-Party Viewer support
+* Support for eight User-Defined programs - OS/2-Windows-Dos
+* Support for Rexx scripts with Viewers and User programs
+* File Filters
+* Four different file views including detailed
+* Sort files by Age, Name, Date or Extension in Ascending or Decending order
+* Drag and drop colors and fonts
+* a Pushbutton for your favorite Editor - OS/2-Windows-Dos
+* Hot-Keys (Accelerator Keys)
+* Drag and Drop file management and a fast native alternative
+* Menu bar
+* Dynamic display of Total Files and Bytes Selected, Total Bytes Free on Source and Destination, File count
+* An internal Settings Notebook for configurable options
+* Context Sensitive Help
+* Integrated support for Info-Zip's Zip and Unzip utilities
+* One button Zipping of Files, Directory Trees and Drives
+* One button Unzipping
+* Unzip to New Directory created automatically with same name as zip
+* Built in Zip Viewer
+* even more"
+
+Notes: On startup it will create a program object of itself in the desktop.
+
+Author: Bruce Henry, Canada (1996-1999).
+
+1999-10-11: v2.02.
+
+Find filef202.zip (120.1 KB) in the Hobbes archive: util/browser.
+
+**File Manager**
+
+Author: Nam Duy Nguyen, France (1994-2003).
+
+2003-06-08: v4.75 beta.
+
+Find f475beta.zip (1.4 MB) in the Hobbes archive: util/browser.
+
+**FM/2**
+
+Authors: Mark Kimes (1994-2001); maintained by Gregg Young; Steven H. Levine (2002-2014).
+
+2014-05-23: v3.22.0. Free under GPL 2.0 license.
+
+**Mr. File/PM**
+
+Free under IBM EWS license.
+
+Find mrfil54d.zip (202.2 KB) in the Hobbes archive: util/browser.
+
+**Warp Cabinet**
+
+Author: Richard Dragan for PC Magazine (1996).
+
+1996: v1.0.
+
+Find warpca.zip (299.2 KB) with source code in the Hobbes archive: util/browser.
