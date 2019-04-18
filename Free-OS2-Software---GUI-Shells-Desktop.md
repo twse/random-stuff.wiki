@@ -93,6 +93,16 @@ Author: SLY Industries Inc., Canada (1992).
 
 Find edgefx.zip (37.9 KB) in the Hobbes archive: util/wps.
 
+**Launch Thing**
+
+"Launch Thing is a menu program that replaces the launchpanel that comes with OS/2 3.0 (Warp). It is not nearly as flexible (you cannot drag&drop anything with it), but it is small and easy to use. Furthermore, you can make it pop up whenever your mousecursor hits the bottom or the top of the screen. On top of that you can make sub menus in sub menus and install Launch Thing to replace the Workplace Shell."
+
+Author: Gerard J. Piek, Netherlands (1995).
+
+1995-10-29: v1.0.
+
+Find lnchth1b.zip (33.8 KB) in the Hobbes archive: util/system.
+
 **Nice OS/2 Enhancer — A system tool to extend PM interface.**
 
 The Nice-OS/2 Enhancer adds new features to the OS/2 operating system. Using this application you will be able:
