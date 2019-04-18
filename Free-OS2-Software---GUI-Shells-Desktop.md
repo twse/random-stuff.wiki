@@ -189,6 +189,22 @@ Author: [Shinji Takasugi](http://www.airnet.or.jp/~ts), Japan (1996).
 
 Find npswp182.zip (99.0 KB) with source code in the Hobbes archive: util/wps.
 
+**Polumuh Desktop Environment Shell**
+
+"PDE is the shell replainsment for OS/2 and eCS operating systems. PDE can be used as primary shall or with WorkplaceShell."
+
+Package includes docs in English & Russian.
+
+Author: Vladymyr Sergeyev, Ukraine (2003-2004).
+
+2004-05-30: v0.20. Free under GPL 2.0 license.
+
+Downloads available in the Hobbes archive in apps/wps
+* Full package - pde020_full.zip (3.4 MB)
+* Minimum package - pde_020.zip (2.0 MB)
+* Source code - pde_020_src.zip (838.8 KB)
+* 中文 - pde020_chinese.zip (4.7 KB)
+
 **Program Commander/2**
 
 "PC/2 is a WPS enhancement or replacement, that features a program launcher, Virtual Desktops, Hotkey support, Sliding focus, Advanced Marking, Dynamic Menu Selection, Environment Spaces, WIN95 key support, QuickSwitch and SessionBar window, Hardware Panning support, TitleBar Smarticons, Lockup and Password protection support, Scheduler, WPS extraction and a Spooler Control Window (which enables spooling even when running PC/2 as a WPS replacement).
