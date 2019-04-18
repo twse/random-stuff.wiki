@@ -227,3 +227,24 @@ Author: Chris Wohlgemuth, Germany (2001-2008).
 2008-03-24: v0.6.1 a3. Free under GPL 2.0 license.
 
 Find this utility in the Netlabs FTP server.
+
+**XWorkplace**
+
+XWorkplace is the most feature-rich freeware Workplace Shell enhancer available. Some features:
+* Freely configurable context menus.
+* Extended sort functions: finally there are system-wide default sort options, plus more sort criteria (e.g. sort by extension).
+* Display of folder content in context menus.
+* Freely configurable folder status bars.
+* Freely configurable folder hotkeys.
+* XView file manager.
+
+Authors: Ulrich Möller et al. (1997-2018).
+
+2018-07-31: v1.0.12. Free under GPL 2.0 license.
+
+Downloads available as WarpIN installers in the Hobbes archive in apps/wps/xworkplace
+* In English - xwp-1-0-12-full-en.exe (2.5 MB) or xwp-1-0-12-lite-en.exe (2.2 MB)
+* In Italiano - xwp-1-0-12-full-it.exe (2.6 MB) or xwp-1-0-12-lite-it.exe (2.3 MB)
+* Auf Deutsch - xwp-1-0-12-full-de.exe (2.6 MB) or xwp-1-0-12-lite-de.exe (2.3 MB)
+* In Nederlands - xwp-1-0-12-full-nl.exe (2.6 MB) or xwp-1-0-12-lite-nl.exe (2.2 MB)
+* 日本語 - xwp-1-0-12-full-ja.exe (2.5 MB) or xwp-1-0-12-lite-ja.exe (2.2 MB)
