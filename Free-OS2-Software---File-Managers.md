@@ -68,7 +68,7 @@ Find this utility in the Netlabs FTP server.
 
 **Larsen Commander**
 
-"Larsen Commander is a first class, powerful, flexible and user friendly GUI file manager and command shell for Windows 95/98/ME/NT4/2000/XP, OS/2 Warp and eCS. It makes your daily file management more productive. Copy, move, rename, delete, browse and edit your files of any types easily. Especially useful for programmers, system administrators and power users that need more control of their system than is possible to achieve by the Windows Explorer and alikes alone. Even beginners will find Larsen Commander useful. You will quickly enable yourself a more enjoyable and effective control of your files and directories."
+"Larsen Commander is a first class, powerful, flexible and user friendly GUI file manager and command shell for Windows and OS/2. It makes your daily file management more productive. Copy, move, rename, delete, browse and edit your files of any types easily. Especially useful for programmers, system administrators and power users that need more control of their system than is possible to achieve by the Windows Explorer and alikes alone. Even beginners will find Larsen Commander useful. You will quickly enable yourself a more enjoyable and effective control of your files and directories."
 
 Authors: Leif-Erik Larsen, Norway (1996-2007); maintained by [Andreas Buchinger](http://web.utanet.at/abuchin1/index_e.html), Austria (2010-2017).
 
@@ -125,8 +125,10 @@ Find mrfil54d.zip (202.2 KB) in the Hobbes archive: util/browser.
 
 **Warp Cabinet**
 
+"Warp Cabinet is an OS/2 Warp file management utility that is easier to use than the Drives tool included with OS/2. Its interface is similar to the Windows 3.1 File Manager, but it can display multiple drives in a single window like the Windows 95 Explorer."
+
 Author: Richard Dragan for PC Magazine (1996).
 
-1996: v1.0.
+1996-01-22: v1.0.
 
 Find warpca.zip (299.2 KB) with source code in the Hobbes archive: util/browser.
