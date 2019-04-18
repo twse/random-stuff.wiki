@@ -244,6 +244,14 @@ Author: Chris Wohlgemuth, Germany (2001-2008).
 
 Find this utility in the Netlabs FTP server.
 
+**Warp Enhancer**
+
+Author: Achim Hasenmüller for InnoTek Systemberatung GmbH (1996-1997).
+
+1997-07-25: v0.25 pre-release.
+
+Find we025.zip (144.7 KB) in the Hobbes archive: util/wps.
+
 **XWorkplace**
 
 XWorkplace is the most feature-rich freeware Workplace Shell enhancer available. Some features:
