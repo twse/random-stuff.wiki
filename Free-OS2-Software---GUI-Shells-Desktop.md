@@ -6,7 +6,7 @@
 
 Author: Monte Copeland / IBM Boca Raton (1992-1994).
 
-Free under IBM EWS license.
+1994-10-20: v1.0. Free under IBM EWS license.
 
 Find mshell.zip (57.7 KB) with source code in the Hobbes archive: util/wps.
 
