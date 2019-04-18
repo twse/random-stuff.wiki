@@ -52,21 +52,51 @@ Find filef202.zip (120.1 KB) in the Hobbes archive: util/browser.
 
 **File Manager**
 
-Author: Nam Duy Nguyen, France (1994-2003).
+Author: Nam Duy Nguyen, France (1994-2002); maintained by Michel Normand (2002).
 
 2003-06-08: v4.75 beta.
 
-Find f475beta.zip (1.4 MB) in the Hobbes archive: util/browser.
+See the [F website](http://filemanager.free.fr/index.htm) for downloads.
 
 **FM/2**
 
-Authors: Mark Kimes (1994-2001); maintained by Gregg Young; Steven H. Levine (2002-2014).
+Authors: Mark Kimes (1993-1998); maintained by Gregg Young; Steven H. Levine (1998-2014).
 
-2014-05-23: v3.22.0. Free under GPL 2.0 license.
+2015-10-12: v3.24. Free under GPL 2.0 license.
 
 **Mr. File/PM**
 
-Free under IBM EWS license.
+"Mr. File/PM is a simple OS/2 file manager for OS/2 2.0+ that provides:
+* Support for Y2K.
+* Support for large file sizes.
+* Display seconds value for time last altered.
+* Support for the OS/2 2.0 drag/drop protocol
+* Traversal of directories and drives in the OS/2 file system including:
+  - file/directory sorting
+  - file attribute display
+  - file/directory copy, move, delete, and rename operations
+  - file/directory attribute modification
+  - quick location of files in a directory with 1-2 key strokes
+  - mask specification to view matching file names
+  - display of drive, directory memory, and Selected file size statistics - can be shown dynamically as directories are traversed
+  - quick traversal to directories that you use often
+  - display of all files that reside on a logical drive partition (for file searches, or to find largest or latest file, etc...)
+  - copying the names of selected files/directories to the PM clipboard
+  - displaying all files on a drive or in a particular directory tree
+* Entry of commands that get executed immediately as separate tasks (DOS or OS/2 commands)
+  - including the ability to execute commands using selected files from the file display
+  - including the ability to read lines from the PM clipboard
+* A Tool Bar that accelerates menu options
+* An optional display that can show the entire directory tree for the current drive
+* Customizing Mr. File/PM pull-down menus to automate user-defined commands against selected files
+  - File/Command associations
+  - Drag/Drop Window Associations
+* Customizing Mr. File/PM to determine commands that automatically get executed against files when opened
+* Customizing Mr. File/PM to determine commands that automatically get executed against files when they are dragged and dropped over windows with certain titles
+
+Authors: Michael Kaczmarski / IBM AdStaR Tucson (1996); maintained by Richard J. Moore / IBM Hursley Park (2000).
+
+2000-01-26: v5.4d. Free under IBM EWS license.
 
 Find mrfil54d.zip (202.2 KB) in the Hobbes archive: util/browser.
 
