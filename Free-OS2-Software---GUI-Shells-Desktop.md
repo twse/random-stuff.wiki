@@ -31,3 +31,41 @@ Authors: Peter Garner, Eric Norman, Jack Troughton, Matthew Wagner et al. (1997-
 2000-10-17: v1.40.1.
 
 Find this utility in the Netlabs FTP server.
+
+**Change Controls**
+
+Author: Matt Schellhaas (1996).
+
+1996-01-03: v2.1a. Donationware.
+
+Find chgct21a.zip (303.6 KB) with source code in the Hobbes archive: util/wps.
+
+**Edge Effects - Display marquee-style lights on your desktop.**
+
+"Edge Effects is a Work Place Shell (WPS) animator. It simply puts a set of marquee style lights around the edge of the currently active window."
+
+Author: SLY Industries Inc., Canada (1992).
+
+1992-08-06: v1.0.
+
+Find edgefx.zip (37.9 KB) in the Hobbes archive: util/wps.
+
+**Nice OS/2 Enhancer - A system tool to extend PM interface.**
+
+The Nice-OS/2 Enhancer adds new features to the OS/2 operating system. Using this application you will be able:
+* scroll the window content using mouse or keys,
+* change frames and controls for all windows,
+* extend your workplace by new "Rooms" around the Desktop,
+* define "Hot Keys" to perform various actions,
+* access network drives and FTP folders from file dialogs,
+* manage the priority for visible applications,
+* remove items from the Window list,
+* arrange text, WPS and Java windows by center of the screen,
+* hold "Num Lock" always "ON" or "OFF"
+* and more, more, more...
+
+Author: [Sergey Posokhov](http://www.r-5.org/books/computers/), Russia (1997-2017).
+
+2017-02-09: v5.7.1. Free under 'Modified' BSD License.
+
+Find nice-os2-v571.zip (1.6 MB) with source code in the Hobbes archive: util/wps.
