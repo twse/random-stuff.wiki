@@ -32,6 +32,16 @@ Author: Jari Williamsson / MicroLearn Nordic, Sweden (1994).
 
 Find mlsw101.zip (42.4 KB) in the Hobbes archive: util/wps.
 
+**PMSwitch — Switch between program sessions quickly.**
+
+Notes: Requires EMX.
+
+Author: Ivar E. Høsteng, Norway (1993).
+
+1993-08-22: v2.0.
+
+Find pmswitch.zip (12.8 KB) in the Hobbes archive: util/wps.
+
 ***
 
 **Text-Based Shells**
