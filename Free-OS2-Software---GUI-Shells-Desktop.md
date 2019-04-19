@@ -154,32 +154,32 @@ Find nice-os2-v571.zip (1.6 MB) with source code in the Hobbes archive: util/wps
 **NPS WPS Enhancer**
 
 "NPS WPS Enhancer improves usability and customizability of OS/2, version 2.1 or later. With NPS WPS Enhancer installed on your desktop, you can...
-# sort objects in a folder by file extensions.
-# move folder windows or the system clock window by dragging with mouse button 2.
-# remove the menu items "Sort" and "Arrange" from the desktop popup menu.
-# use the popup menu on OS/2 or DOS command windows, and open files or copy filenames from a file dialog in OS/2 windows.
-# show the Window List by clicking both buttons in almost all windows.
-# select objects in a folder by their names. (wildcards available)
-# remap keys in PM windows or OS/2 command windows. (temporary macro available)
-# move a window by dragging its frame with mouse button 2.
-# make the mouse pointer "wrap" at the edge of the screen.
-# draw lines on the screen.
-# arrange objects in a folder in a matrix.
-# automatically move the mouse pointer to the focused window.
-# decorate the desktop with window shadows.
-# add a "close" button to windows.
-# automatically activate the window under the mouse pointer. (optionally leave Z-order the same)
-# change z-order of folders when you drag objects.
-# use "full window" window drag instead of frame drag.
-# mark and copy command window text with the mouse.
-# paste the clipboard text to command windows with the mouse.
-# drag files which are listed in the list box of a file dialog.
-# change an icon for standard files.  (not available on Warp)
-# enjoy new window open/close animations.
-# scroll folder windows smoothly with their scroll bars.
-# automatically select the menu item under the mouse pointer.
-# change window z-order without changing the focus.
-# use the popup menu on the Entry Fields to copy, cut, and paste.
+1. sort objects in a folder by file extensions.
+2. move folder windows or the system clock window by dragging with mouse button 2.
+3. remove the menu items "Sort" and "Arrange" from the desktop popup menu.
+4. use the popup menu on OS/2 or DOS command windows, and open files or copy filenames from a file dialog in OS/2 windows.
+5. show the Window List by clicking both buttons in almost all windows.
+6. select objects in a folder by their names. (wildcards available)
+7. remap keys in PM windows or OS/2 command windows. (temporary macro available)
+8. move a window by dragging its frame with mouse button 2.
+9. make the mouse pointer "wrap" at the edge of the screen.
+10. draw lines on the screen.
+11. arrange objects in a folder in a matrix.
+12. automatically move the mouse pointer to the focused window.
+13. decorate the desktop with window shadows.
+14. add a "close" button to windows.
+15. automatically activate the window under the mouse pointer. (optionally leave Z-order the same)
+16. change z-order of folders when you drag objects.
+17. use "full window" window drag instead of frame drag.
+18. mark and copy command window text with the mouse.
+19. paste the clipboard text to command windows with the mouse.
+20. drag files which are listed in the list box of a file dialog.
+21. change an icon for standard files.  (not available on Warp)
+22. enjoy new window open/close animations.
+23. scroll folder windows smoothly with their scroll bars.
+24. automatically select the menu item under the mouse pointer.
+25. change window z-order without changing the focus.
+26. use the popup menu on the Entry Fields to copy, cut, and paste.
 
 Each function can be individually enabled, so you can use only the functions you want to. NPS WPS Enhancer hides its window when it starts. Use the Window List to bring up its settings notebook."
 
