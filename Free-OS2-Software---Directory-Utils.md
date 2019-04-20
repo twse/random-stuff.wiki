@@ -32,11 +32,13 @@ Find kc-001.zip (30.4 KB) in the Hobbes archive: util/file.
 
 "This is a command line program that is to be used to view the contents of a directory. This program is designed to be an alternative for DIR. It has also has almost all of the functionality of DIR. The reason I wrote the program was because I disliked DIR and I wanted an easy way to view the information contained in a directory. Like DIR, you can also set default switches in an environment variable."
 
+Package contains compiled binaries for DOS and OS/2.
+
 Author: Dohn Arms (1994-1997).
 
 1997-07-12: v1.32.
 
-Find b_dir132.zip (69.7 KB) with compiled binaries for DOS and OS/2 in the Hobbes archive: util/file.
+Find b_dir132.zip (69.7 KB) in the Hobbes archive: util/file.
 
 **DIRP — Display executable programs in a directory.**
 
@@ -72,21 +74,25 @@ Find os2tree.zip (5.6 KB) in the Hobbes archive: util/disk.
 
 "TREEDO is a simple command line program that does a command through all subdirs, with some dir substitution capabilities and knowledge of MAKE."
 
+Package contains source code.
+
 Author: Mike Lempriere (1994-1995).
 
 1995-07-07: v1.6.
 
-Find treedo16.zip (46.8 KB) with source code in the Hobbes archive: util/disk.
+Find treedo16.zip (46.8 KB) in the Hobbes archive: util/disk.
 
 **TreeSize — A powerful directory space lister.**
 
 "TreeSize is able to calculate all the directories on your drive with size and percentage."
 
+Package contains compiled binaries for DOS and OS/2.
+
 Author: Wolfgang Gürtler / Idead Computersoftware Elaborations, Austria (1993).
 
 1993-11-27: v1.1.
 
-Find treesz11.zip (22.7 KB) with compiled binaries for DOS and OS/2 in the Hobbes archive: util/disk.
+Find treesz11.zip (22.7 KB) in the Hobbes archive: util/disk.
 
 **Usage**
 

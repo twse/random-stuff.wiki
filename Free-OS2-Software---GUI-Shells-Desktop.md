@@ -135,7 +135,7 @@ The Workplace shell uses these associations to determine the action it should ta
 
 Associations can be made basd on file types and on file filters."
 
-Notes: In the source code (source.zip) it includes a file called assoedit.err for errors in the Open Watcom C32 compiler.
+Notes: In the source code (source.zip) it includes a file called ```assoedit.err``` for errors used when compiling with the Open Watcom C32 compiler.
 
 Authors: Henk Kelder, Netherlands (1992); maintained by Andy Willis, Lewis G Rosenthal (2013).
 
@@ -149,9 +149,11 @@ Fino assoed212.zip (310.6 KB) with source code in the Hobbes archive: util/syste
 
 Package includes docs in English & French.
 
-Author: Chris Wohlgemuth, Germany (1997-2011). Free under 'Modified' BSD License.
+Author: Chris Wohlgemuth, Germany (1997-2011).
 
-Find bubblepad_v108.zip (355.6 KB) in the Hobbes
+2011: v1.08. Free under 'Modified' BSD License.
+
+Find bubblepad_v108.zip (355.6 KB) in the Hobbes archive: util/wps.
 
 **CandyBarZ**
 
@@ -175,9 +177,9 @@ Find chgct21a.zip (303.6 KB) with source code in the Hobbes archive: util/wps.
 
 "DeRegisterer is the result of installing BonusPak from OS/2 Warp 3.0 on my computer. I was a bit annoyed that it is so difficult to remove the WPS classes from the system, so I wrote this program. It's very simple, it uses the ```WinDeRegisterObjectClass()``` API to do its work. It doesn't destroy any Objects derived from the deleted class or delete the corresponding dll, so you have to do it on your own."
 
-Author: Jens Glathe, Germany (1995). Free under GPL 3.0 license.
+Author: Jens Glathe, Germany (1995).
 
-1995-02-09: v0.4.
+1995-02-09: v0.4. Free under GPL 3.0 license.
 
 Find DeRegisterer_0-4.zip (289.7 KB) with source code in the Hobbes archive: util/wps.
 

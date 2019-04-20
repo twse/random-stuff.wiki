@@ -46,7 +46,7 @@ Find cd2mp3pm114b.zip (27.6 KB) with source code in the Hobbes archive: apps/mme
 
 Authors: Andreas Müller, Denis Leroy et al. (2002-2005); OS/2 ports by Nikolay Kolosov, Russia (2006), Chris Wohlgemuth, Germany (2000).
 
-Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, supported optical drives and more.
+Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, optical drives supported in the program and more.
 
 **dvdauthor — DVD authoring tools.**
 
@@ -54,7 +54,7 @@ Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for rec
 
 Authors: originally by Scott Smith (2002-2010); maintained by Lawrence D'Oliveiro (2010-2017); OS/2 port by Nikolay Kolosov, Russia (2004-2007).
 
-2007-01-01: v0.6.12 alpha 2992 — Last version for OS/2. Free under GPL 2.0 license.
+2007-01-01: v0.6.12 alpha 2992 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [dvdauthor website](http://dvdauthor.sourceforge.net/) for downloads for recent versions, documentation and more.
 
@@ -88,7 +88,7 @@ Find leech120.zip (74.1 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 Authors: Chris Phillips, Petter Reinholdtsen, Steve Dibb et al. (2002-2014); OS/2 port by Nikolay Kolosov, Russia (2006).
 
-2005-12-12: v0.16 — Last version for OS/2. Free under GPL 2.0 license.
+2005-12-12: v0.16 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the SourceForge project page for compilations for other OSes, source code and more.
 
@@ -256,11 +256,7 @@ Find dstat105.zip (22.9 KB) in the Hobbes archive: util/disk.
 
 **File System Tool — Check HPFS and FAT partitions.**
 
-"fst (File System Tool) is a tool for checking filesystems, like CHKDSK, and for displaying information about filesystems. Currently, fst supports HPFS and FAT (FAT support is quite untested).
-
-Unlike CHKDSK, fst does not fix the errors it finds.
-
-I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a single day. I wanted to know exactly what's going wrong."
+"fst (File System Tool) is a tool for checking filesystems, like CHKDSK, and for displaying information about filesystems. Currently, fst supports HPFS and FAT (FAT support is quite untested). Unlike CHKDSK, fst does not fix the errors it finds. I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a single day. I wanted to know exactly what's going wrong."
 
 Author: Eberhard Mattes, Germany (1996).
 
@@ -302,7 +298,7 @@ Find smartmon.zip (39.8 KB) with source code in the Hobbes archive: util/disk.
 
 Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); original smartsuite package by Michael Cornwell and Andre M. Hedrick; OS/2 port by Alex Samorukov, Russia (2017).
 
-2017-04-23: v6.6 r4424 — Last version for OS/2. Free under GPL 2.0 license.
+2017-04-23: v6.6 r4424 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, source code, mailing list for support and other questions, documentation and more.
 
@@ -394,13 +390,15 @@ Find rxlvm_051.zip (70.2 KB) with source code in the Hobbes archive: dev/rexx.
 
 **HDD_VHD — Convert Virtual PC hard disk images.**
 
+Package contains compiled binaries for Linux, OS/2 and Windows.
+
 Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
 
 2005-06-13: Unnumbered release.
 
-Find hdd_vhd.zip (63.5 KB) with compiled binaries for Linux, OS/2 and Windows in the Hobbes archive: util/file.
+Find hdd_vhd.zip (63.5 KB) in the Hobbes archive: util/file.
 
-**PXTOOL — Plextor re-writable optical drive tester.**
+**PXTOOL — Test your Plextor re-writable optical drives.**
 
 "PXTOOL is a command line tool to control your Plextor CD/DVD writer. You can update firmware, set silent modes, dvd+r test mode, powerec, gigarec, varirec modes with this tool."
 

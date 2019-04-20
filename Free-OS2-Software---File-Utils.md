@@ -48,7 +48,7 @@ Author: [Stéphane Charette](http://charette.no-ip.com:81/main_apps.html) (2001)
 
 2001-07-04: Unnumbered release.
 
-Find filesetdatetime.zip (23.8 KB) with source code in the Hobbes archive: util/disk.
+Find filesetdatetime.zip (23.8 KB) in the Hobbes archive: util/disk.
 
 **KTouch/2 — Programmer's super-touch utility.**
 
@@ -102,11 +102,13 @@ Find deldat10.zip (44.2 KB) with German documentation in the Hobbes archive: uti
 
 "If you ever wanted to remove EAs (extended attributes) from a huge amount of files, you encountered the problem that EAUTIL does not work recursively through a directory tree. I just tried to remove all EAs from my Digicam images before copying them to a CD or DVD. So this REXX script was born. I hope you like it."
 
+Package includes English & German versions.
+
 Author: Heiko Nitzsche, Germany (2004-2008).
 
 2008-08-14: v1.2.
 
-Find del_ea_12.zip (7.5 KB) with English and German versions in the Hobbes archive: util/file.
+Find del_ea_12.zip (7.5 KB) in the Hobbes archive: util/file.
 
 **PM WIPE — Delete files and subdirectories permanently.**
 
@@ -338,11 +340,13 @@ Find split072.zip (281.0 KB) in the Hobbes archive: util/file.
 
 **PSPLIT — Splits and unsplits large files to disk.**
 
+Package contains compiled binaries for DOS and OS/2.
+
 Author: Claes Lindblom, Sweden (1997).
 
 1997-06-15: v1.4.
 
-Find psplit2.zip (17.6 KB) with compiled binaries for DOS and OS/2 in the Hobbes archive: util/archiver.
+Find psplit2.zip (17.6 KB) in the Hobbes archive: util/archiver.
 
 **Spacca/Unisci — File merger and splitter.**
 

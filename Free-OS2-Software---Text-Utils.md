@@ -156,11 +156,13 @@ Find krn.zip (18.7 KB) in the Hobbes archive: util/file.
 
 You can change the “process” codepage - used primarily for printing and file operations - to either value set in config.sys. More usefully, you can also set the PM “message queue” codepage to any of the 100+ values in country.sys. PM will use this codepage to translate keystrokes into characters and character values into the glyphs displayed in a window."
 
+Package contains source code.
+
 Author: Richard L. Walsh (2001).
 
 2001-11-15: v0.30 beta. Free under GPL 2.0 license.
 
-Find cppal030.zip (53.7 KB) with source code in the Hobbes archive: util/wps.
+Find cppal030.zip (53.7 KB) in the Hobbes archive: util/wps.
 
 ***
 
@@ -342,19 +344,17 @@ Find nensc113.zip (61.9 KB) with source code in the Hobbes archive: util/convert
 
 **Texinfo converting tools**
 
+Package contains source code and compiled binaries for Linux and OS/2.
+
 Authors: Andreas Kaiser, Karl Heinz Marbaise, Germany (1996-1997).
 
 1997-03-28: v1.00. Free under GPL 2.0 license.
 
-Find txict100.zip (623.2 KB) with precompiled binaries for EMX and Linux with source code in the Hobbes archive: util/convert.
+Find txict100.zip (623.2 KB) in the Hobbes archive: util/convert.
 
 **Text Converter**
 
-"**Text Converter** is OS/2 PM program to convert text files between various platforms and code pages. Supported code pages used on DOS, OS/2, Internet/Unix, Macintosh, and Windows. You can also add custom code pages if necessary.
-
-Files to be converted may reside in a disk file or in the clipboard, and must be plain (unformatted) text.
-
-Word processor, spreadsheet, ... file formats are NOT supported."
+"**Text Converter** is OS/2 PM program to convert text files between various platforms and code pages. Supported code pages used on DOS, OS/2, Internet/Unix, Macintosh, and Windows. You can also add custom code pages if necessary. Files to be converted may reside in a disk file or in the clipboard, and must be plain (unformatted) text. Word processor, spreadsheet, ... file formats are NOT supported."
 
 Package contains source code for the online help.
 
@@ -366,11 +366,13 @@ Find textc092.zip (448.2 KB) in the Hobbes archive: util/convert.
 
 **UNHTML — HTM to text file converter.**
 
+Package contains source code.
+
 Author: Stephen Loomis (1996-2004).
 
 1996-07-19: Unnumbered release. Free under GPL 2.0 license.
 
-Find unhtml.zip (179.6 KB) with source code in the Hobbes archive: internet/www/util.
+Find unhtml.zip (179.6 KB) in the Hobbes archive: internet/www/util.
 
 **XEOL — Line separator converter.**
 
@@ -381,11 +383,13 @@ Find unhtml.zip (179.6 KB) with source code in the Hobbes archive: internet/www/
 
 XEOL operates as a command line filter. It converts a text stream appearing on the standard input handle, writing the converted lines to the standard output handle."
 
+Package contains compiled binaries for DOS and OS/2.
+
 Author: Paul Gallagher, Australia (1995).
 
 1995-04-13: v1.1.
 
-Find xeol11.zip (17.0 KB) with precompiled binaries for DOS and OS/2 in the Hobbes archive: apps/wp.
+Find xeol11.zip (17.0 KB) in the Hobbes archive: apps/wp.
 
 ***
 
