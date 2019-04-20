@@ -199,6 +199,16 @@ Author: [Shinji Takasugi](http://www.airnet.or.jp/~ts), Japan (1996).
 
 Find npswp182.zip (99.0 KB) with source code in the Hobbes archive: util/wps.
 
+**PageMage - Virtual desktop.**
+
+"PageMage is a virtual desktop utility for OS/2. Essentially, it allows the user to work on several desktops at once."
+
+Author: Carlos Ugarte (1995).
+
+1995-07-22: v0.36.
+
+Find pgmg036.zip (59.3 KB) in the Hobbes archive: util/wps.
+
 **Polumuh Desktop Environment Shell**
 
 "PDE is the shell replacement for OS/2. PDE can be used as primary shell or with Workplace Shell."
