@@ -68,7 +68,7 @@ Find htext201.zip (159.4 KB) in the Hobbes archive: dev/help.
 
 **rtf2html — Convert Rich Text Format documents to HTML pages.**
 
-"rtftohtml was designed to translate existing RTF documents into HTML — the format of the World Wide Web. rtftohtml can also be used to author new documents specifically for the WWW."
+"rtftohtml was designed to translate existing RTF documents into HTML - the format of the World Wide Web. rtftohtml can also be used to author new documents specifically for the WWW."
 
 Authors: Chris Hector (1994); OS/2 port by William Bach (1994).
 
@@ -80,7 +80,7 @@ Find rtf2html.zip (307.1 KB) in the Hobbes archive: apps/internet/www/util.
 
 "Xbin converts a file created by BinHex (usually named with one of the extensions ".hex", ".hcx" or ".hqx" into three host-system files suitable for downloading to a Macintosh via macput."
 
-Author: Dave Johnson et al. (1984), OS/2 port by Michael O. Thompson (1994).
+Authors: Dave Johnson et al. (1984); OS/2 port by Michael O. Thompson (1994).
 
 1984-08-30: v2.3a.
 

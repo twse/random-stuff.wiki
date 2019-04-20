@@ -12,6 +12,40 @@ Find mshell.zip (57.7 KB) with source code in the Hobbes archive: util/wps.
 
 ***
 
+**Program Launchers**
+
+**PM Quick**
+
+"PM Quick can be used to start programs, just like the Desktop, only in a faster, easier way."
+
+Author: Matthijs van Doorn, Netherlands (1991).
+
+1991-05-29: Unnumbered release.
+
+Find pmquick.zip (6.9 KB) in the Hobbes archive: util/system.
+
+**RUN! — Start apps without scripts or ```config.sys``` entries.**
+
+"RUN! can eliminate scripts and ```config.sys``` entries needed to start many programs - particularly those started as 'helper-apps' by other programs. It sets the current drive, directory, and BeginLibPath to the directory containing the .exe, sets any options you've chosen, then starts the program."
+
+Author: Richard L. Walsh (2003-2009).
+
+2009-06-02: v0.80.
+
+Find run_080.zip (22.9 KB) in the Hobbes archive: util/wps.
+
+**SetPriority — Start programs at a defined priority.**
+
+"This is a utility to start a program at a defined priority. It is also able to start a VDM (DOS-session) at a defined priority."
+
+Author: Jens Glathe, Germany (1993-1995).
+
+1995-05-06: v1.03. Free under GPL 3.0 license.
+
+Find SetPriority_1-03.zip (379.7 KB) with source code in the Hobbes archive: util/system.
+
+***
+
 **Task Switchers**
 
 **lSwitcher**
@@ -91,7 +125,23 @@ Find yaos181.zip (132.8 KB) in the Hobbes archive: util/shell.
 
 ***
 
-**Workplace Shell Enhancers**
+**Workplace Shell Enhancers and Utilities**
+
+**ASSOEDIT — WPS association editor.**
+
+"The association editor (*ASSOEDIT.EXE*) is a tool that allows you to inspect and, optionally change associations set for file types and file filters.
+
+The Workplace shell uses these associations to determine the action it should take when a user clicks on a file object that it show in a folder.
+
+Associations can be made basd on file types and on file filters."
+
+Notes: In the source code (source.zip) it includes a file called assoedit.err for errors in the Open Watcom C32 compiler.
+
+Authors: Henk Kelder, Netherlands (1992); maintained by Andy Willis, Lewis G Rosenthal (2013).
+
+2013-03-25: v2.1.2.
+
+Fino assoed212.zip (310.6 KB) with source code in the Hobbes archive: util/system.
 
 **Bubblepad**
 
@@ -120,6 +170,16 @@ Author: Matt Schellhaas (1996).
 1996-01-03: v2.1a. Donationware.
 
 Find chgct21a.zip (303.6 KB) with source code in the Hobbes archive: util/wps.
+
+**DeRegisterer — Remove WPS classes.**
+
+"DeRegisterer is the result of installing BonusPak from OS/2 Warp 3.0 on my computer. I was a bit annoyed that it is so difficult to remove the WPS classes from the system, so I wrote this program. It's very simple, it uses the ```WinDeRegisterObjectClass()``` API to do its work. It doesn't destroy any Objects derived from the deleted class or delete the corresponding dll, so you have to do it on your own."
+
+Author: Jens Glathe, Germany (1995). Free under GPL 3.0 license.
+
+1995-02-09: v0.4.
+
+Find DeRegisterer_0-4.zip (289.7 KB) with source code in the Hobbes archive: util/wps.
 
 **Edge Effects — Display marquee-style lights on your desktop.**
 
@@ -211,7 +271,7 @@ Author: Carlos Ugarte (1995).
 
 Find pgmg036.zip (59.3 KB) in the Hobbes archive: util/wps.
 
-**PMVDesk - Virtual desktop.**
+**PMVDesk — Virtual desktop.**
 
 "PMVDesk is a Virtual Desktop utility for the OS/2 2.x Workplace Shell. When you start the program you will see a 9 button grid. Each button represents a screen (of your current videoadapter resolution). The current screen is marked with an "X".
 
@@ -265,6 +325,16 @@ Authors: Alessandro Cantatore, Italy (1998-2004); maintained by [Alexander Taylo
 
 Find stlr175.zip (114.4 KB) in the Hobbes archive: util/wps.
 
+**VClassed — WPS class editor.**
+
+"VClassed allows you to simply and quickly register or deregister classes and to create new objects from registered classes. The interface is PM and is quite clear so no help is provided in the program."
+
+Authors: Daniele Vistalli, Italy (1997-1998); maintained by Gianfilippo Cimmino, Italy (2014).
+
+1998-12-27: v1.6. Free under GPL 2.0 license.
+
+Find vclassed16.zip (44.1 KB) - program or VClassed_src_1-6.zip (45.9 KB) - source code in the Hobbes archive: util/wps.
+
 **Warp Enhancer**
 
 Author: Achim Hasenmüller for InnoTek Systemberatung GmbH (1996-1997).
@@ -272,6 +342,16 @@ Author: Achim Hasenmüller for InnoTek Systemberatung GmbH (1996-1997).
 1997-07-25: v0.25 pre-release.
 
 Find we025.zip (144.7 KB) in the Hobbes archive: util/wps.
+
+**WPS Class Manager**
+
+"This is a small applet for WPS class management. This program should be used only by advanced OS/2 users, aware of the consequences of registering/deregistering WPS classes."
+
+Author: Alessandro Cantatore, Italy (2003).
+
+2003-08-20: v0.1.
+
+Find classmgr01.zip (19.7 KB) or WPSClassMgr_0-1.zip (109.6 KB) in the Hobbes archive: util/wps.
 
 **WPS-Wizard — Workplace Shell classes.**
 

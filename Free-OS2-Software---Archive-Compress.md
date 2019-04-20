@@ -4,7 +4,7 @@
 
 "4dizzy is a utility to import information from file_id.diz files found in most distributed archives into 4DOS/4OS2 file descriptions. 4DOS/4OS2 stores the description info into a hidden file descript.ion so you may remove any descriptions simply by deleting this file.
 
-4dizzy will process user-defined archives, while any descriptions for any files are preserved. 4dizzy will put a marker description for new archive files it cannot find a file_id.diz file for — any previously processed files are ignored by default."
+4dizzy will process user-defined archives, while any descriptions for any files are preserved. 4dizzy will put a marker description for new archive files it cannot find a file_id.diz file for - any previously processed files are ignored by default."
 
 Author: Olli Männistö, Finland (1996).
 
@@ -22,7 +22,7 @@ Find 4dizzy96.zip (54.7 KB) in the Hobbes archive: util/shell.
 
 Author: [Alexander Taylor](http://www.altsan.org/) (2006-2013).
 
-2013-08-01: v2.2. Freeware under GNU GPL 2.0 license.
+2013-08-01: v2.2. Free under GNU GPL 2.0 license.
 
 Download this utility as a WarpIN installer from the author's site.
 
@@ -90,7 +90,7 @@ Find wexp060z.zip (58.6 KB) in the Hobbes archive: util/archiver.
 
 **WPIView — WPI file viewer.**
 
-"This is, as the name indicates, a viewer for the content of WarpIN archives. Basically WPIView acts as a frontend for WIC.EXE, which comes with each version of WarpIN."
+"This is, as the name indicates, a viewer for the content of WarpIN archives. Basically WPIView acts as a frontend for ```WIC.EXE```, which comes with each version of WarpIN."
 
 Author: Herwig Bauernfeind, Austria (2006-2010).
 
@@ -114,7 +114,7 @@ Find zipme13.zip (159.8 KB) in the Hobbes archive: util/archiver.
 
 Author: Gary L. Robinson (1997-2012).
 
-1998-01-08: v1.27. Freeware under GPL 2.0 license.
+1998-01-08: v1.27. Free under GPL 2.0 license.
 
 Find ZipZap_1-27.zip (761.6 KB) in the Hobbes archive: util/archiver.
 
@@ -130,7 +130,7 @@ LX compresses the files in the same way as LINK386 does. The decompression algor
 
 Authors: originally by Andrew Zabolotny, Russia (1996-1997); maintained by Max Alekseyev, Russia (2001-2015), Silvan Scherrer / bitwise works GmbH, Switzerland (2017).
 
-2017-09-26: v1.3.9. Freeware under GPL 2.0 license. Available in the bitwise works GmbH GitHub repository.
+2017-09-26: v1.3.9. Free under GPL 2.0 license. Available in the bitwise works GmbH GitHub repository.
 
 ***
 
@@ -146,7 +146,7 @@ Author: OS/2 port by Andrew A. Belov et al.
 
 Authors: Stuart Caie, UK (2000-2018); OS/2 ports by Alex Samorukov, Russia (2002), Mentore Siesto, Italy (2011).
 
-2006-06-21: v1.2 — Last version for OS/2. Freeware under GPL 2.0 license.
+2006-06-21: v1.2 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [CABextract website](https://www.cabextract.org.uk/) for downloads for recent versions and more.
 
@@ -192,6 +192,6 @@ Find xdskf100.zip (96.8 KB) in the Hobbes archive: util/system.
 
 Authors: Jens Bäckman, Ulrich Möller, Netlabs et al. (1997-2016).
 
-2016-01-25: v1.0.22. Freeware under GPL 2.0 license.
+2016-01-25: v1.0.22. Free under GPL 2.0 license.
 
 Find warpin-1-0-22.zip (1.2 MB) in the Hobbes archive: util/archiver.

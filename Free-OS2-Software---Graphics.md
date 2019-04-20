@@ -39,6 +39,8 @@ Author: [Wim Brul](https://home.hccnet.nl/w.m.brul/), Netherlands (2016).
 
 Go to the WebSee website, [in English](https://home.hccnet.nl/w.m.brul/uvcvideo/index.html) / [in Nederlands](https://home.hccnet.nl/w.m.brul/uvcvideo/dutch.html) to download the product or source code. The Hobbes archive has the same download.
 
+Find ptpro111.zip (78.1 KB) - program or ptpro111-src.zip (104.5 KB) - source code in the Hobbes archive: apps/graphics.
+
 ### Image Processing
 ## ANImate GIF — Script-based GIF animator.
 Author: Craig A. Morrison (1997).
@@ -303,8 +305,6 @@ Downloads available in the Hobbes archive in dev/rexx
 * Program - prtgraph_2.2.zip (402.9K)
 * Source code - prtgraph_src.zip (1.6MB)
 
-Find prtgraph_2.2.zip (402.9 KB) — program or prtgraph_src.zip (1.6 MB) — source code in the Hobbes archive: dev/rexx.
-
 ## GRFXREXX — REXX utils to fetch information from graphics files.
 "Here are five REXX programs designed to fetch information from graphics files (BMP, GIF, PNG, JPEG, PCX). I initially wrote them as a part of a program that documents the FILES.BBS files of my BBS system (LoraBBS).
 
@@ -379,7 +379,7 @@ The most common applications of GD involve website development, although it can 
 
 Authors: Pierre-Alain Joye et al. (2000-2021); original GD by Thomas Boutell / Cold Spring Harbor Laboratory (1994-2004); OS/2 ports by Michael Reinsch, Germany (1999), Ilya Zakharevich (2005).
 
-2004-11-03: v2.0.33 — Last version for OS/2.
+2004-11-03: v2.0.33 - Last version for OS/2.
 
 Go to the [LibGD website](https://libgd.github.io/) for stable and development releases for other OSes, documentation, IRC channels, mailing lists and more.
 
@@ -467,7 +467,7 @@ Find pmsan052.zip (1.5MB) in the Hobbes archive: apps/graphics/scan.
 
 Authors: Greg Roelofs et al. (1995-2007); OS/2 port by Mentore Siesto, Italy (2016).
 
-2007-07-07: v2.3.0 — Last version for OS/2.
+2007-07-07: v2.3.0 - Last version for OS/2.
 
 Find pngcheck-2.3.0_os2.zip (185.5K) in the Hobbes archive: apps/graphics.
 
@@ -476,14 +476,14 @@ Find pngcheck-2.3.0_os2.zip (185.5K) in the Hobbes archive: apps/graphics.
 
 Authors: David Beckett et al. (1998-2017); OS/2 port by Peter Weilbacher, Germany (2004).
 
-1998-03-10: v1.11 — Last version for OS/2.
+1998-03-10: v1.11 - Last version for OS/2.
 
 ## PPM2FLI — Create a FLI animation from a set of static images.
 "PPM2FLI can read directly PPM, PGM, PBM and FBM files. If necessary it performs a quantization. The filters of the NETPBM, PBMPLUS and FBM package can be used as read filters. Together with one of this packages a large number of image formats can be handled."
 
 Authors: Klaus Ehrenfried, Germany (1993-2002); OS/2 port by Oleg Deribas, Russia (2001).
 
-2001-11-04: v2.0d — Last version for OS/2.
+2001-11-04: v2.0d - Last version for OS/2.
 
 Find ppm2fli-2.0d-os2.zip (128.3K) in the Hobbes archive: apps/graphics/animate.
 
@@ -528,14 +528,12 @@ Find rxttf.zip (59.8K) with source code in the Hobbes archive: dev/rexx.
 
 Authors: David Mosberger-Tang et al. (1998-2021); OS/2 ports by Yuri Dario, Italy (2002); [Paul John Floyd](http://paulf.free.fr/software_os2.html), Australia (2003-2005), [Paul Smedley](https://os2ports.smedley.info), Australia (2001-2012).
 
-2011-02-14: v1.0.22 — Last version for OS/2.
+2011-02-14: v1.0.22 - Last version for OS/2.
 
 Go to the [SANE website](http://www.sane-project.org/) for downloads for recent releases, mailing lists and more. Use the GitLab repositories to report issues with either the backend, frontend or website.
 
 ## Squash — Batch resizer.
 "Squash allows resizing of images in a batch mode. It is friendly and usable and does one thing well - resizing images."
-
-Package contains Spanish translation.
 
 Authors: Sebastián Ruiz, Spain (2007); OS/2 port by Salvador Parra Camacho, Spain (2011).
 
@@ -607,7 +605,7 @@ DCRaw can convert from RAW photocameras image format to common image formats lik
 
 Authors: [David Coffin](http://www.dechifro.org/) (1997-2018); OS/2 ports by Bill Nau (2011), Mentore Siesto, Italy (2016).
 
-2015-04-10: v9.25.0 — Last version for OS/2. Freeware under GPL 2.0 license.
+2015-04-10: v9.25.0 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [DCRaw website](http://www.cybercom.net/~dcoffin/dcraw/) for more info, questions and supported cameras.
 
@@ -639,7 +637,7 @@ Find info2bmp.zip (18.4K) in the Hobbes archive: util/convert.
 ## JasPer — JPEG-2000 converter.
 Authors: Michael David Adams, Canada (2001-2022); OS/2 ports by Mentore Siesto, Italy (2012-2016), Dave Yeo (2008).
 
-2007-01-19: v1.900.1 — Last version for OS/2.
+2007-01-19: v1.900.1 - Last version for OS/2.
 
 Go to the [original JasPer website](https://www.ece.uvic.ca/~frodo/jasper/) or [current JasPer website](https://jasper-software.github.io/jasper/) for downloads of newer versions and more.
 
@@ -648,7 +646,7 @@ Go to the [original JasPer website](https://www.ece.uvic.ca/~frodo/jasper/) or [
 
 Authors: Christian Stigen Larsen / Boost.ai, Norway (2006-2016); Christoph Raitzig, Germany (2020); OS/2 port by Gianfilippo Cimmino, Italy (2015).
 
-2006-09-04: v1.0.6 — Last version for OS/2.
+2006-09-04: v1.0.6 - Last version for OS/2.
 
 Go to the [jp2a website](https://csl.name/jp2a/) for more info.
 
@@ -729,11 +727,11 @@ Authors: Darío Ignacio Aguilera, Spain (2010-2015); OS/2 port by Salvador Parra
 Find qiviewer040-os2.zip (418.2K) in the Hobbes archive: apps/graphics/viewer.
 
 ## QVV — Qt image viewer.
-Authors: [Vladi Belperchinov-Shabanski](http://cade.noxrun.com/), Bulgaria (1999-2021); OS/2 port by Salvador Parra Camacho, Spain (2011).
+Authors: [Vladi Belperchinov-Shabanski](http://cade.datamax.bg/), Bulgaria (1999-2021); OS/2 port by Salvador Parra Camacho, Spain (2011).
 
 2009-11-01: v4.02 - Last version for OS/2. Free under GPL 2.0 license.
 
-Go to the [QVV website](http://cade.noxrun.com/projects/qvv/) for downloads and screenshots under Linux.
+Go to the [QVV website](http://cade.datamax.bg/qvv) for downloads and screenshots.
 
 ## RXMMIO.DLL — convert image files.
 "RXMMIO.DLL is a REXX DLL to manipulate image files using the OS/2 or eComStation Multimedia I/O Procedures included with the operating system. Functions to get image information, converting between various image file formats and merging single images into one multipage image file are provided. In addition, a number of basic non MM/2 related image processing functions are included for grayscale conversion, brightness manipulation, image trimming, image sizing, image zooming and RLE24 to no compression conversion."
@@ -837,9 +835,9 @@ GIMP offers a variety of plug-ins that perform a variety of image manipulations.
 
 Authors: Original GIMP by Spencer Kimball and Peter Mattis (1995-1998); maintained by Sven Neumann, Michael Natterer et al. (1999-2026); OS/2 ports by Hung-Chi Chu, Taiwan (1998), Frank Giessler, Germany (2005) et al.
 
-2005-06-27: v2.2.8 — Last version for OS/2. Freeware under GPL 3.0 license.
+2005-06-27: v2.2.8 - Last version for OS/2. Free under GPL 3.0 license.
 
-Go to the [GIMP website](https://www.gimp.org) for downloads for other OSes, tutorials, wiki, data sets, mailing lists, and more. Use the GitLab GNOME server to report bugs or suggest new features for recent versions.
+Go to the [GIMP website](https://www.gimp.org) for downloads for other OSes, tutorials, wiki, data sets, mailing lists, and more. Use the GitLab GNOME instance to report bugs or suggest new features for recent versions.
 
 ## Knotter — Interactive designer for Celtic knots.
 Knotter is a free and open source customizable interlace designer. 

@@ -64,7 +64,7 @@ Find beediff19-os2.zip (237.5 KB) in the Hobbes archive: util/file.
 
 Authors: The Regents of the University of California (1987-1993); OS/2 port by Yuri Baranov, Russia (2001).
 
-2001-03-13: Unnumbered release. Free under BSD with advertising clause and GPL 2.0 licenses.
+2001-03-13: Unnumbered release. Free under 'Modified' BSD with advertising clause and GPL 2.0 licenses.
 
 Find cmp.zip (64.8 KB) in the Hobbes archive: util/file.
 
@@ -90,13 +90,13 @@ Find contrast.zip (56.4 KB) in the Hobbes archive: util/file.
 
 **dwdiff — Front-end for diff.**
 
-"dwdiff is a front-end for the diff program that operates at the word level instead of the line level. It is different from wdiff in that it allows the user to specify what should be considered whitespace, and in that it takes an optional list of characters that should be considered delimiters. Delimiters are single characters that are treated as if the are words, even when there is no whitespace separating them from preceding words or delimiters. dwdiff is mostly commandline compatible with wdiff. Only the --autopager, --terminal and --avoid-wraps options are not supported.
+"dwdiff is a front-end for the diff program that operates at the word level instead of the line level. It is different from wdiff in that it allows the user to specify what should be considered whitespace, and in that it takes an optional list of characters that should be considered delimiters. Delimiters are single characters that are treated as if the are words, even when there is no whitespace separating them from preceding words or delimiters. dwdiff is mostly commandline compatible with wdiff. Only the ```--autopager```, ```--terminal``` and ```--avoid-wraps``` options are not supported.
 
 The default output from dwdiff is the new text, with the deleted and inserted parts annotated with markers. Command line options are available to change both what is printed, and the markers."
 
-Author: Gertjan Halkes, Netherlands (2006-2018); OS/2 port by Elbert Pol, Netherlands (2012).
+Authors: Gertjan Halkes, Netherlands (2006-2018); OS/2 port by Elbert Pol, Netherlands (2012).
 
-2012-06-12: v2.0.4 — Last version for OS/2. Free under GPL 3.0 license.
+2012-06-12: v2.0.4 - Last version for OS/2. Free under GPL 3.0 license.
 
 Go to the [dwdiff website](https://os.ghalkes.nl/dwdiff.html) for downloads for recent versions.
 
@@ -116,7 +116,7 @@ Find gdiff.zip (190.5 KB) with source code in the Hobbes archive: util/file.
 
 "GFC is a graphical file comparison program. It compares two files on disk and notes lines that are common on both. A bar chart is drawn, giving an overall view of which lines match, and the text of either file, or a composite file, is displayed. The default view is the composite file. Standard clipboard functions can be used for simple editing of the composite file, which may be saved.
 
-GFC recognises UNIX-style lines (i.e. files using just a newline character to mark the end of a line, rather than OS/2's carriage return — newline combination)."
+GFC recognises UNIX-style lines (i.e. files using just a newline character to mark the end of a line, rather than OS/2's carriage return - newline combination)."
 
 Author: Barney Scott / IBM Hursley, UK (1994).
 
@@ -154,7 +154,7 @@ Find krn.zip (18.7 KB) in the Hobbes archive: util/file.
 
 "CpPal uses drag and drop to let you query and change the codepages used by PM-based programs that are already running. Its primary purpose is to let the occasional users of non-Latin-1 languages view text in those languages more easily.
 
-You can change the “process” codepage — used primarily for printing and file operations — to either value set in config.sys. More usefully, you can also set the PM “message queue” codepage to any of the 100+ values in country.sys. PM will use this codepage to translate keystrokes into characters and character values into the glyphs displayed in a window."
+You can change the “process” codepage - used primarily for printing and file operations - to either value set in config.sys. More usefully, you can also set the PM “message queue” codepage to any of the 100+ values in country.sys. PM will use this codepage to translate keystrokes into characters and character values into the glyphs displayed in a window."
 
 Author: Richard L. Walsh (2001).
 
@@ -196,11 +196,13 @@ Find findnew.zip (1.8 KB) in the Hobbes archive: util/file.
 
 "I wrote HexFind mainly because I wanted a program that would search for any sequence of bytes in any type of file, in contrast to the grep family or the system's find command which is restricted to string patterns and files of printable lines. Therefore the search argument is given to HexFind as a sequence of bytes in hexadecimal notation, a pair for each byte, and the positions in the files matching the pattern are output as byte offsets from the beginning (hexadecimal and decimal)."
 
+Package includes source code and binaries for Win32 and OS/2.
+
 Author: Heinz Repp, Germany (1998-2000).
 
 2000-10-11: v2.1.
 
-Find hexfindo.zip (27.3 KB) with source code and precompiled binaries for Win32 and OS/2 in the Hobbes archive: util/file.
+Find hexfindo.zip (27.3 KB) in the Hobbes archive: util/file.
 
 **KKC — KWIC concordance program.**
 
@@ -284,11 +286,7 @@ Find repltext.zip (43.3 KB) in the Hobbes archive: util/misc.
 
 **RxMulch — REXX utility.**
 
-"RxMulch is a simple REXX-program which allows for counting the occurences of a string in a file and for replacing strings in a file.
-
-You may tell RxMulch the strings on the command-line or use a simple ASCII file which may contain several search and replacement strings (each being on its own line).
-
-It is also possible to use RxMulch as a function for other REXX-programs."
+"RxMulch is a simple REXX-program which allows for counting the occurences of a string in a file and for replacing strings in a file. You may tell RxMulch the strings on the command-line or use a simple ASCII file which may contain several search and replacement strings (each being on its own line). It is also possible to use RxMulch as a function for other REXX-programs."
 
 Author: Rony G. Flatscher, Austria (1996).
 

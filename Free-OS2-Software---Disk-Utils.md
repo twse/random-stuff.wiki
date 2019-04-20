@@ -18,7 +18,7 @@ Find audiocdcreator_056.zip (1.7 MB) with source code in the Hobbes archive: app
 
 Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1999); Nikolay Kolosov, Russia (2000).
 
-1998-10-11: 1.0.0 — Last version for OS/2. Free under GPL 2.0 license.
+1998-10-11: 1.0.0 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [binchunker website](http://he.fi/bchunk/) for recent versions and more.
 
