@@ -201,7 +201,7 @@ Find npswp182.zip (99.0 KB) with source code in the Hobbes archive: util/wps.
 
 **Polumuh Desktop Environment Shell**
 
-"PDE is the shell replainsment for OS/2 and eCS operating systems. PDE can be used as primary shall or with WorkplaceShell."
+"PDE is the shell replacement for OS/2 and eCS operating systems. PDE can be used as primary shall or with WorkplaceShell."
 
 Package includes docs in English & Russian.
 
@@ -221,13 +221,21 @@ Downloads available in the Hobbes archive in apps/wps
 
 Running PC/2 as the WPS replacement can save about 4 MB precious RAM, even on well equipped machines you can notice decreased swapper size and activity giving you a performance boost compared to running the WPS (due to the much smaller memory requirements compared with the WPS)."
 
-Package includes a decryption program ProtectIt/2 and tutorials.
+Package includes a decryption program called ProtectIt/2 (used to unprotect zipped archives with password) and tutorials.
 
 Author: Roman Stangl, Austria (1996-2000).
 
 2000-12-01: v2.20.
 
 Find pc2v220.zip (1.5 MB) in the Hobbes archive: util/wps.
+
+**Warp Enhancer**
+
+Author: Achim Hasenmüller for InnoTek Systemberatung GmbH (1996-1997).
+
+1997-07-25: v0.25 pre-release.
+
+Find we025.zip (144.7 KB) in the Hobbes archive: util/wps.
 
 **WPS-Wizard — Workplace Shell classes.**
 
@@ -253,14 +261,6 @@ Author: Chris Wohlgemuth, Germany (2001-2008).
 2008-03-24: v0.6.1 a3. Free under GPL 2.0 license.
 
 Find this utility in the Netlabs FTP server.
-
-**Warp Enhancer**
-
-Author: Achim Hasenmüller for InnoTek Systemberatung GmbH (1996-1997).
-
-1997-07-25: v0.25 pre-release.
-
-Find we025.zip (144.7 KB) in the Hobbes archive: util/wps.
 
 **XWorkplace**
 
