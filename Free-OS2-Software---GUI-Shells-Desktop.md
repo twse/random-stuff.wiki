@@ -201,7 +201,7 @@ Find npswp182.zip (99.0 KB) with source code in the Hobbes archive: util/wps.
 
 **Polumuh Desktop Environment Shell**
 
-"PDE is the shell replacement for OS/2 and eCS operating systems. PDE can be used as primary shall or with WorkplaceShell."
+"PDE is the shell replacement for OS/2. PDE can be used as primary shell or with Workplace Shell."
 
 Package includes docs in English & Russian.
 
@@ -228,6 +228,18 @@ Author: Roman Stangl, Austria (1996-2000).
 2000-12-01: v2.20.
 
 Find pc2v220.zip (1.5 MB) in the Hobbes archive: util/wps.
+
+**Styler/2**
+
+"Styler/2 is a user interface enhancer for OS/2. Both the aesthetics and the behavior of various OS/2 Presentation Manager windows and controls can be easily modified to meet your needs.
+
+You will be able to use bitmaps and shades as titlebar backgrounds, choose any bitmap (of appropriate size) for the window buttons and enable all dialog windows to use your favorite font."
+
+Authors: Alessandro Cantatore, Italy (1998-2004); maintained by [Alexander Taylor](http://www.altsan.org/) (2008-2018).
+
+2017-03-08: StylerLite v1.1.200. Free under GPL 3.0 license.
+
+Find stlr175.zip (114.4 KB) in the Hobbes archive: util/wps.
 
 **Warp Enhancer**
 
