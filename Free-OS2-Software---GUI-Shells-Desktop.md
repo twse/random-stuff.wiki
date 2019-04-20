@@ -193,11 +193,13 @@ Find nice-os2-v571.zip (1.6 MB) with source code in the Hobbes archive: util/wps
 
 Each function can be individually enabled, so you can use only the functions you want to. NPS WPS Enhancer hides its window when it starts. Use the Window List to bring up its settings notebook."
 
-Author: [Shinji Takasugi](http://www.airnet.or.jp/~ts), Japan (1996).
+Author: [Shinji Takasugi](http://www.sf.airnet.ne.jp/~ts), Japan (1996).
 
 1996-11-08: v1.82.
 
 Find npswp182.zip (99.0 KB) with source code in the Hobbes archive: util/wps.
+
+See also the [NPS WPS Enhancer website](http://www.sf.airnet.ne.jp/~ts/npswps/index.html) which has the same downloads but includes an LHA package and function reference.
 
 **PageMage - Virtual desktop.**
 
@@ -208,6 +210,18 @@ Author: Carlos Ugarte (1995).
 1995-07-22: v0.36.
 
 Find pgmg036.zip (59.3 KB) in the Hobbes archive: util/wps.
+
+**PMVDesk - Virtual desktop.**
+
+"PMVDesk is a Virtual Desktop utility for the OS/2 2.x Workplace Shell. When you start the program you will see a 9 button grid. Each button represents a screen (of your current videoadapter resolution). The current screen is marked with an "X".
+
+When you press one of the buttons (move the cursor over it and click mouse button 1) you move to that virtual location. (In this version you can not see your open windows in the PMVDesk application, ...but just wait for the future versions). Your Workplace Shell Desktop (icons) will always be visible. This way you can easily get hold of those objects (where ever you are)."
+
+Author: Carrick von Schoultz, Finland (1994).
+
+1994-01-05: v0.25.
+
+Find pmvd025.zip (21.8 KB) in the Hobbes archive: util/wps.
 
 **Polumuh Desktop Environment Shell**
 
