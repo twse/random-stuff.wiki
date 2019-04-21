@@ -1,4 +1,24 @@
-﻿**Sorter — Psion sorting utility**
+**Dupes — Psion program.**
+
+"Dupes is a program to identify Duplicate files and give the option to delete selected files on the S3a."
+
+Author: John Boyce / JBSoft, UK (1993).
+
+1993-11-14: v1.0.
+
+Available in the PDA Software Library as dupes or dupes3 in opa files.
+
+**JBFind — Psion program.**
+
+"JBFind is a program that will search for files or text/hex within files, optionally down directory trees, across drives and within files that are open."
+
+Author: John Boyce / JBSoft, UK (1994).
+
+1995-11-21: v2.4.
+
+Available in the PDA Software Library as jbfind.opa (16.8K).
+
+﻿**Sorter — Psion sorting utility.**
 
 Author: Tal Dayan, Israel (1992).
 
