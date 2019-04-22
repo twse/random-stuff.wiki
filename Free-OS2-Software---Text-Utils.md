@@ -395,6 +395,12 @@ Find xeol11.zip (17.0 KB) in the Hobbes archive: apps/wp.
 
 **Text Viewers**
 
+**Acrobat Reader — PDF viewer and editor.**
+
+Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2018); OS/2 port by InnoTek Systemberatung GmbH, Germany (2002-2004).
+
+2001-12-28: v5.1 - Last version for OS/2.
+
 **A_TYPE/2 — Display ASCII / ANSI / ANSI MUSIC / AVATAR files from OS/2.**
 
 "Many BBS programs today allow for avatar codes to be sent to the user. Avatar, as a whole, is a better choice then ANSI as it takes fewer bytes to send across the line. However, there are only two editors at this point can save their graphics in an avatar format. When you exit the editor, you have no way of displaying the avatar file without showing it through the BBS software or booting up the editor again. With A_TYPE/2 you have a quick way of displaying avatar files from the command line."
