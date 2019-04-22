@@ -423,6 +423,28 @@ Author: Martin Thierer, Germany (1994).
 
 Find jlist01.zip (185.2 KB) in the Hobbes archive: util/convert.
 
+**Lucide — Document Viewer.**
+
+"**Lucide** is a plugin-based document viewer with support for various file formats, primarily, Adobe's Portable Document Format (PDF). It provides a SOM-based plugin architecture which allows third-party developers to easily add plugins to support additional file formats."
+
+Authors: Eugene Romanenko, Russia (2006-2007), Dmitry A. Kuminov, Russia (2010-2011), Netlabs et al. (2016-2019).
+
+2019-01-08: v1.41 RC4. Free under CDDL and LGPL 2.1 licenses.
+
+See the [TRAC project page](http://trac.netlabs.org/lucide/) to view the source code online or report bugs.
+
+Find this utility in the Netlabs FTP server. Additional language files also available as WarpIN installers:
+* V Čeština - lucide_cz.wpi (8.06 KB)
+* På Dansk - lucide_da.wpi (4.66 KB)
+* Auf Deutsch - lucide_de.wpi (7.96 KB)
+* En Español - lucide_es.wpi (6.93 KB)
+* En Français - lucide_fr.wpi (8.12 KB)
+* In Italiano - lucide_it.wpi (6.76 KB)
+* In Nederlands - lucide_nl.wpi (7.06 KB)
+* В Русский - lucide_ru.wpi (4.83 KB)
+* På Svenska - lucide_sv.wpi (4.45 KB)
+* 中文 - lucide_tw.wpi (4.55 KB)
+
 **ReRead — Simple text file viewer.**
 
 "Pretty simple, eh? Well, it's not much of a program to begin with. Right now all it does is read files and spit it on the screen, allowing you to browse back and forth."
