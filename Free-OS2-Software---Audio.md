@@ -18,7 +18,9 @@ Author: Giorgio Vicario, Italy (1999-2000). Free under GPL 2.0 license.
 
 2003-01-22: v0.11 beta.
 
-Find rxwav.zip (73.1 KB) or rxwavsrc.zip (40.3 KB) in the Hobbes archive: dev/rexx.
+Downloads available in the Hobbes archive in dev/rexx
+* Library - rxwav.zip (73.1 KB)
+* Source code - rxwavsrc.zip (40.3 KB)
 
 ***
 
