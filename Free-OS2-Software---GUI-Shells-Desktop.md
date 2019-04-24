@@ -14,6 +14,16 @@ Find mshell.zip (57.7 KB) with source code in the Hobbes archive: util/wps.
 
 **Program Launchers**
 
+**KeyMaster Pro — Hot keying utility.**
+
+"KeyMaster Pro (KMP) is a simple yet very useful "hot keying" utility and allows you to launch your favorite applications and utilities using a key combination, from anywhere in the system (except for full-screen sessions). The key combinations supported are almost all sequences of the type Ctrl-Shift-Key."
+
+Author: John McCalla, Canada (1994).
+
+1994-02-25: v1.1.
+
+Find kmp11.zip (26.8 KB) in the Hobbes archive: util/system.
+
 **PM Quick**
 
 "PM Quick can be used to start programs, just like the Desktop, only in a faster, easier way."
