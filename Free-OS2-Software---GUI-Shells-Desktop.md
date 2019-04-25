@@ -325,6 +325,18 @@ Author: Roman Stangl, Austria (1996-2000).
 
 Find pc2v220.zip (1.5 MB) in the Hobbes archive: util/wps.
 
+**RoboSave — A Utility for Saving the OS/2 Desktop.**
+
+"ROBOSAVE is a tool which allows you to quickly and easily back up the OS/2 2.x Desktop. In addition you can save a limited number of user-specified files. If problems occur later, you can easily restore the saved information. Because it is so easy to do a ROBOSAVE, you will find that doing frequent backups is quite painless.
+
+The OS/2 2.x Desktop consists of control information for such things as folders, program objects, printer objects, and shadows. It also contains data about the tailoring you have done for colors, fonts, titles, window positions, associations, and much more. You may have invested a significant amount of time in adjusting the Desktop to your preferences. ROBOSAVE provides a good way to protect that investment."
+
+Authors: Richard R. Kurtz and Jeffrey G. Knauth for IBM (1993).
+
+1993-11-09: v3.04. Free under IBM EWS license.
+
+Find robosave.zip (100.7 KB) in the Hobbes archive: util/wps.
+
 **Styler/2**
 
 "Styler/2 is a user interface enhancer for OS/2. Both the aesthetics and the behavior of various OS/2 Presentation Manager windows and controls can be easily modified to meet your needs.
