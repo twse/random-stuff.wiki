@@ -342,6 +342,16 @@ Authors: Craig Southeren, Australia; OS/2 port by Darrel R. Hankerson (1992).
 
 Find nensc113.zip (61.9 KB) with source code in the Hobbes archive: util/convert.
 
+**Resources Translator**
+
+Package contains docs in English & Russian.
+
+Author: Alexander Kragel, Bulgaria (2002).
+
+2002-12-13: v1.4.005.
+
+Find rt.zip (19.4 KB) in the Hobbes archive: util/convert.
+
 **Texinfo converting tools**
 
 Package contains source code and compiled binaries for Linux and OS/2.
