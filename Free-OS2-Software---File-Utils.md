@@ -8,7 +8,7 @@ Author: Rolf Lochbühler, Germany (1999).
 
 1999-01-31: v1.5.
 
-Find alfld_15.zip (4.8 KB) in the Hobbes archive: util/disk.
+Find alfld_15.zip (4.8K) in the Hobbes archive: util/disk.
 
 **chdate — File date change utility.**
 
@@ -18,11 +18,11 @@ Author: Marcel van de Vusse / Legacy Software (1995).
 
 1996-01-21: v1.0.
 
-Find chdate10.zip (16.4 KB) in the Hobbes archive: util/file.
+Find chdate10.zip (16.4K) in the Hobbes archive: util/file.
 
 **DLURLEA — Add .URL/.SUBJECT extended attributes to Mozilla downloads.**
 
-"It will search the %HOME%Mozilla subdirs for downloads.rdf and attach a .URL/.SUBJECT EA to all files that still exist in the download directory containing the URL it was downloaded from."
+"It will search the ```%HOME%Mozilla``` subdirs for downloads.rdf and attach a ```.URL```/```.SUBJECT``` EA to all files that still exist in the download directory containing the URL it was downloaded from."
 
 Notes: Only works with the US Roman (437) and Latin-1 (850) codepages.
 
@@ -30,7 +30,7 @@ Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
 
 2005-07-03: Unnumbered release.
 
-Find dlurlea.zip (14.8 KB) in the Hobbes archive: util/network/tcpip.
+Find dlurlea.zip (14.8K) in the Hobbes archive: util/network/tcpip.
 
 **EA-Browser — Extended attributes editor.**
 
@@ -38,7 +38,7 @@ Author: Henk Kelder, Netherlands (1998).
 
 1998-05-07: v0.31.
 
-Find eabr031.zip (65.3 KB) in the Hobbes archive: util/disk.
+Find eabr031.zip (65.3K) in the Hobbes archive: util/disk.
 
 **FileSetDateTime — Change timestamp in files.**
 
@@ -48,7 +48,7 @@ Author: [Stéphane Charette](http://charette.no-ip.com:81/main_apps.html) (2001)
 
 2001-07-04: Unnumbered release.
 
-Find filesetdatetime.zip (23.8 KB) in the Hobbes archive: util/disk.
+Find filesetdatetime.zip (23.8K) in the Hobbes archive: util/disk.
 
 **KTouch/2 — Programmer's super-touch utility.**
 
@@ -58,7 +58,7 @@ Author: Kevin G. McCoy (1998).
 
 1998-12-21: v1.2.
 
-Find ktouch.zip (50.5 KB) in the Hobbes archive: util/disk.
+Find ktouch.zip (50.5K) in the Hobbes archive: util/disk.
 
 **TYM-STAMP — Change date/time stamp on files.**
 
@@ -68,15 +68,17 @@ Author: Pete Graszer (1995).
 
 1995-06-23: v1.0.
 
-Find tymstamp.zip (414.3 KB) in the Hobbes archive: util/disk.
+Find tymstamp.zip (414.3K) in the Hobbes archive: util/disk.
 
 **VFATMon — Convert VFAT long names to Extended Attributes.**
+
+Package includes source code.
 
 Author: Jason Stefanovich (2004).
 
 2004-06-24: v1.2. Free under GPL 2.0 license.
 
-Find vfatmon12.zip (146.6 KB) with source code in the Hobbes archive: util/disk.
+Find vfatmon12.zip (146.6K) in the Hobbes archive: util/disk.
 
 ***
 
@@ -84,11 +86,13 @@ Find vfatmon12.zip (146.6 KB) with source code in the Hobbes archive: util/disk.
 
 **Clone Killer — Duplicate file finder.**
 
+Package includes source code.
+
 Author: [Norbert Heller](http://www.4-n.de/), Germany (1998).
 
 1998-05-23: Unnumbered release. Free under GNU GPL 2.0 license.
 
-Find clone_kill.zip (141.0 KB) with source code in the Hobbes archive: util/file.
+Find clone_kill.zip (141.0K) in the Hobbes archive: util/file.
 
 **DelDat — Temporary directory cleaner.**
 
@@ -96,7 +100,7 @@ Author: Carsten Nimz, Germany (1999).
 
 1999-08-18: v1.0.
 
-Find deldat10.zip (44.2 KB) with German documentation in the Hobbes archive: util/disk.
+Find deldat10.zip (44.2K) with German documentation in the Hobbes archive: util/disk.
 
 **del_ea — Removes EAs recursively from all files of a directory tree.**
 
@@ -108,7 +112,7 @@ Author: Heiko Nitzsche, Germany (2004-2008).
 
 2008-08-14: v1.2.
 
-Find del_ea_12.zip (7.5 KB) in the Hobbes archive: util/file.
+Find del_ea_12.zip (7.5K) in the Hobbes archive: util/file.
 
 **PM WIPE — Delete files and subdirectories permanently.**
 
@@ -118,7 +122,7 @@ Author: Ralf Hauser / IBM T.J. Watson Research Center (1994).
 
 1994-11-01: v1.01.
 
-Find pmwip101.zip (79.6 KB) in the Hobbes archive: util/disk.
+Find pmwip101.zip (79.6K) in the Hobbes archive: util/disk.
 
 **R_EADATA — Remove extended attributes on files.**
 
@@ -126,7 +130,7 @@ Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (1999).
 
 1999-06-21: Unnumbered release.
 
-Find r_eadata.zip (12.2 KB) in the Hobbes archive: util/disk.
+Find r_eadata.zip (12.2K) in the Hobbes archive: util/disk.
 
 **VSZAP — Subdirectory & file remover.**
 
@@ -134,7 +138,7 @@ Author: VS2 (1992).
 
 1992-01-29: v1.0.
 
-Find vszap10.zip (6.4 KB) in the Hobbes archive: util/disk.
+Find vszap10.zip (6.4K) in the Hobbes archive: util/disk.
 
 **XDEL — an enhanced DEL command for OS/2.**
 
@@ -144,7 +148,7 @@ Author: Klaus Joosz, Germany (1995-2004).
 
 2004-12-28: v1.09.
 
-Find xdel109.zip (75.4 KB) in the Hobbes archive: util/disk.
+Find xdel109.zip (75.4K) in the Hobbes archive: util/disk.
 
 **ZIPDEL — Delete files that were unpacked from zip or tar files.**
 
@@ -154,7 +158,7 @@ Author: Wonkoo Kim (1995-1997).
 
 1997-04-14: Unnumbered release.
 
-Find zipdel.zip (4.3 KB) in the Hobbes archive: util/archiver.
+Find zipdel.zip (4.3K) in the Hobbes archive: util/archiver.
 
 ***
 
@@ -162,11 +166,13 @@ Find zipdel.zip (4.3 KB) in the Hobbes archive: util/archiver.
 
 **RWPC — Find duplicate executable files along the PATH.**
 
+Package includes source code.
+
 Author: Rupert Weber-Henschel, Germany (1998).
 
 1998-02-18: Unnumbered release. Free under GPL 2.0 license.
 
-Find rwpc.zip (38.8 KB) with source code in the Hobbes archive: util/misc.
+Find rwpc.zip (38.8K) in the Hobbes archive: util/misc.
 
 ***
 
@@ -180,7 +186,7 @@ Author: Kai-Uwe Rommel, Germany (1995).
 
 1995-11-29: v7.2.
 
-Find forall72.zip (30.5 KB) in the Hobbes archive: util/disk.
+Find forall72.zip (30.5K) in the Hobbes archive: util/disk.
 
 **PM File Finder — OS/2 PM program (8.3 filenames only).**
 
@@ -188,7 +194,7 @@ Author: Jerry Weldon / Eikon Systems, Inc. (1988).
 
 1988-01-11: v1.00.
 
-Find osfindr.zip (18.9 KB) with source code in the Hobbes archive: util/disk.
+Find osfindr.zip (18.9K) with source code in the Hobbes archive: util/disk.
 
 **SOS Utilities — File finder and directory tree printer.**
 
@@ -196,7 +202,7 @@ Author: Tommi Nieminen, Finland (1993).
 
 1993-10-20: v1.2. Free under GPL 2.0 license.
 
-Find sosutl12.zip (102.2 KB) with source code in the Hobbes archive: util/disk.
+Find sosutl12.zip (102.2K) with source code in the Hobbes archive: util/disk.
 
 ***
 
@@ -210,7 +216,7 @@ Author: Rolf Lochbühler, Germany (1999).
 
 1999-01-31: v4.13.
 
-Find fcopy413.zip (11.0 KB) in the Hobbes archive: util/disk.
+Find fcopy413.zip (11.0K) in the Hobbes archive: util/disk.
 
 **KCopy/2 — File copy program between VFAT and other partitions that OS/2 supports.**
 
@@ -222,7 +228,7 @@ Author: Myung-Hun Ko, South Korea (1999).
 
 1999-11-26: v0.3.0.
 
-Find kc030.zip (113.0 KB) with source code in the Hobbes archive: util/file.
+Find kc030.zip (113.0K) with source code in the Hobbes archive: util/file.
 
 **RCopy — XCopy replacement.**
 
@@ -230,7 +236,7 @@ Author: Vitus Jensen, Germany (1997).
 
 1997-09-28: v0.1.
 
-Find rcopy01.zip (13.1 KB) with source code in the Hobbes archive: util/file.
+Find rcopy01.zip (13.1K) with source code in the Hobbes archive: util/file.
 
 ***
 
@@ -242,7 +248,7 @@ Author: Fritz Schori, Switzerland (2010).
 
 2010-05-14: Unnumbered release.
 
-Find dhrename.zip (26.7 KB) with source code in the Hobbes archive: util/file.
+Find dhrename.zip (26.7K) with source code in the Hobbes archive: util/file.
 
 **Massive File Renamer/2**
 
@@ -250,7 +256,7 @@ Author: Miles Kuperus (2005).
 
 2005-08-08: v1.01.
 
-Find mfr2_101.zip (57.6 KB) in the Hobbes archive: util/file.
+Find mfr2_101.zip (57.6K) in the Hobbes archive: util/file.
 
 **REN_BLANK — Rename blanked files to non-blanked.**
 
@@ -260,7 +266,7 @@ Author: Ingmar Hensler, Germany (2002).
 
 2002-03-29: Unnumbered release.
 
-Find ren_blank.zip (34.3 KB) with German docs and source code in the Hobbes archive: util/file.
+Find ren_blank.zip (34.3K) with German docs and source code in the Hobbes archive: util/file.
 
 **RENEX — Utility for batch-renaming files using regular expressions.**
 
@@ -270,7 +276,7 @@ Author: [Alexander Taylor](http://www.altsan.org/) (2005-2006).
 
 2006-02-20: v0.94.
 
-Find renex_094.zip (4.0 KB) in the Hobbes archive: util/file.
+Find renex_094.zip (4.0K) in the Hobbes archive: util/file.
 
 **RenHTML — Rename HTML files to titles.**
 
@@ -280,7 +286,7 @@ Author: Rossen Assenov (1996-1998).
 
 1997-05-23: v1.0.
 
-Find renhtml1.zip (38.8 KB) with source code in the Hobbes archive: apps/internet/www/util.
+Find renhtml1.zip (38.8K) with source code in the Hobbes archive: apps/internet/www/util.
 
 **Short Filename Namer — Links long filenames to short filenames with Toronto Virtual File System.**
 
@@ -292,7 +298,7 @@ Author: [Samuel Audet](http:.//www.step.polymtl.ca/~guardia/), Canada (1998).
 
 1998-02-28: v1.0.
 
-Find sfn10.zip (2.7 KB) in the Hobbes archive: util/disk.
+Find sfn10.zip (2.7K) in the Hobbes archive: util/disk.
 
 **SmartRename**
 
@@ -302,7 +308,7 @@ Author: Jan Waliszewski, Poland (2009-2010).
 
 2010-07-29: v0.2.
 
-Find SmartRen09os2.zip (44.2 KB) with test files in the Hobbes archive: util/file.
+Find SmartRen09os2.zip (44.2K) with test files in the Hobbes archive: util/file.
 
 **ToLower — Converts all filenames in current directory to lowercase.**
 
@@ -312,7 +318,7 @@ Author: Tilo Elstner, Germany (1997-09-19).
 
 1997-09-19: v1.0.
 
-Find tolower1.zip (5.5 KB) with source code in the Hobbes archive: util/disk.
+Find tolower1.zip (5.5K) with source code in the Hobbes archive: util/disk.
 
 ***
 
@@ -326,7 +332,7 @@ Author: Don K. Eitner (2004).
 
 2004-02-09: v0.65. Free under 'Modified' BSD License.
 
-Find desplit065.zip (92.3 KB) with source code in the Hobbes archive: util/file.
+Find desplit065.zip (92.3K) with source code in the Hobbes archive: util/file.
 
 **PMSplit**
 
@@ -336,7 +342,7 @@ Author: Michael Eckert, Germany (2000).
 
 2000-10-21: v0.72.
 
-Find split072.zip (281.0 KB) in the Hobbes archive: util/file.
+Find split072.zip (281.0K) in the Hobbes archive: util/file.
 
 **PSPLIT — Splits and unsplits large files to disk.**
 
@@ -346,7 +352,7 @@ Author: Claes Lindblom, Sweden (1997).
 
 1997-06-15: v1.4.
 
-Find psplit2.zip (17.6 KB) in the Hobbes archive: util/archiver.
+Find psplit2.zip (17.6K) in the Hobbes archive: util/archiver.
 
 **Spacca/Unisci — File merger and splitter.**
 
@@ -354,7 +360,7 @@ Author: Enrico Demarin, Italy (1994).
 
 1994: Unnumbered release.
 
-Find spacca.zip (25.3 KB) in the Hobbes archive: util/disk.
+Find spacca.zip (25.3K) in the Hobbes archive: util/disk.
 
 ***
 
@@ -370,7 +376,7 @@ Author: Stepan Kazakov, Russia (2001-2002).
 
 2002-08-04: v0.1.4.
 
-Find dsync014.zip (29.2 KB) in the Hobbes archive: util/backup.
+Find dsync014.zip (29.2K) in the Hobbes archive: util/backup.
 
 **EQTREE — Directory tree synchronizer.**
 
@@ -384,7 +390,7 @@ Author: Stephan Gerle, Germany (1994).
 
 1994-04-08: Unnumbered release.
 
-Find eqtree.zip (23.8 KB) with source code in the Hobbes archive: util/disk.
+Find eqtree.zip (23.8K) with source code in the Hobbes archive: util/disk.
 
 **SyncDir**
 
@@ -392,7 +398,7 @@ Author: David Azarewicz (2010).
 
 2010-05-19: v1.5.
 
-Find syncdir15.zip (16.2 KB) in the Hobbes archive: util/file.
+Find syncdir15.zip (16.2K) in the Hobbes archive: util/file.
 
 ***
 
@@ -406,7 +412,7 @@ Author: Ali Onur Cinar, Turkey (1997).
 
 1997-07-22: v1.2.0.
 
-Find butcher2.zip (21.9 KB) in the Hobbes archive: util/disk.
+Find butcher2.zip (21.9K) in the Hobbes archive: util/disk.
 
 **HPFSUtil — HPFS drive tester.**
 
@@ -416,4 +422,4 @@ Author: Mike Ruskai (1999).
 
 1999-11-27: v0.02.
 
-Find hpfsut02.zip (57.8 KB) with source code in the Hobbes archive: util/disk.
+Find hpfsut02.zip (57.8K) with source code in the Hobbes archive: util/disk.
