@@ -2,9 +2,9 @@
 
 **4dizzy — Import BBS to 4DOS file descriptions.**
 
-"4dizzy is a utility to import information from file_id.diz files found in most distributed archives into 4DOS/4OS2 file descriptions. 4DOS/4OS2 stores the description info into a hidden file descript.ion so you may remove any descriptions simply by deleting this file.
+"4dizzy is a utility to import information from ```file_id.diz``` files found in most distributed archives into 4DOS/4OS2 file descriptions. 4DOS/4OS2 stores the description info into a hidden file descript.ion so you may remove any descriptions simply by deleting this file.
 
-4dizzy will process user-defined archives, while any descriptions for any files are preserved. 4dizzy will put a marker description for new archive files it cannot find a file_id.diz file for - any previously processed files are ignored by default."
+4dizzy will process user-defined archives, while any descriptions for any files are preserved. 4dizzy will put a marker description for new archive files it cannot find a ```file_id.diz``` file for - any previously processed files are ignored by default."
 
 Author: Olli Männistö, Finland (1996).
 
@@ -98,7 +98,7 @@ Author: Herwig Bauernfeind, Austria (2006-2010).
 
 **ZiPMe — PM ZIP shell.**
 
-"This is ZiPMe, a multithreaded zip shell that helps you to manage zip archives of the INFO-Zip versions zip.exe 2.0 and unzip.exe 5.1. Newer ZIP versions can be used, if there is no change in the command line arguments."
+"This is ZiPMe, a multithreaded zip shell that helps you to manage zip archives of INFO-Zip programs. Newer ZIP versions can be used, if there is no change in the command line arguments."
 
 Package contains English & German versions.
 
@@ -124,7 +124,7 @@ Find ZipZap_1-27.zip (761.6K) in the Hobbes archive: util/archiver.
 
 **LX lite — a compressor for OS/2 executables.**
 
-This is a fantastic program to pack OS/2 executables in Linear Executable (LX) format. OS/2 uses the LX format for .EXE, .DLL, .PDR, .QPR, .DRV, .FON and .SYS files. Virtual Device Drivers (VDDs) for DOS sessions are also in LX format. You can even compress the OS/2 kernel (os2krnl)!
+This is a fantastic program to pack OS/2 executables in Linear Executable (LX) format. OS/2 uses the LX format for .EXE, .DLL, .PDR, .QPR, .DRV, .FON and .SYS files. Virtual Device Drivers (VDDs) for DOS sessions are also in LX format. You can even compress the OS/2 kernel (```os2krnl```)!
 
 LX compresses the files in the same way as LINK386 does. The decompression algorithm is part of the OS/2 WARP program loader. So files compressed with LX are "simple" OS/2 executables. There's no additional stub program necessary to uncompress the compressed files.
 
@@ -176,7 +176,7 @@ Find pmunzip.zip (70.6K) in the Hobbes archive: util/archiver.
 
 **XDSKF — Self-extract DSK files.**
 
-"The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with SAVEDSKF or EMT Suite). For the task of extracting the image to a diskette using this extension, the LOADDSKF program is being embedded in self-extracting diskette image executables."
+"The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with ```SAVEDSKF``` or ```EMT Suite```). For the task of extracting the image to a diskette using this extension, the ```LOADDSKF``` program is being embedded in self-extracting diskette image executables."
 
 Author: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2004).
 
@@ -194,4 +194,4 @@ Authors: Jens Bäckman, Ulrich Möller, Netlabs et al. (1997-2016).
 
 2016-01-25: v1.0.22. Free under GPL 2.0 license.
 
-Find warpin-1-0-22.zip (1.2 MB) in the Hobbes archive: util/archiver.
+Find warpin-1-0-22.zip (1.2M) in the Hobbes archive: util/archiver.
