@@ -10,7 +10,7 @@ Author: Chris Wohlgemuth, Germany (2000-2005).
 
 2005-02-20: v0.56. Free under GPL 2.0 license.
 
-Find audiocdcreator_056.zip (1.7 MB) with source code in the Hobbes archive: apps/mmedia/cd/cd-r.
+Find audiocdcreator_056.zip (1.7M) with source code in the Hobbes archive: apps/mmedia/cd/cd-r.
 
 **binchunker — Convert .bin and .cue files to .iso and .cdr tracks.**
 
@@ -30,7 +30,7 @@ Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001)
 
 1998-02-05: v1.10.
 
-Find cd2mp3110.zip (27.6 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
+Find cd2mp3110.zip (27.6K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 **CD2MP3PM — An Interface for CD and WAV to MP3 Conversion.**
 
@@ -38,7 +38,7 @@ Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001)
 
 2009-06-04: v1.14b.
 
-Find cd2mp3pm114b.zip (27.6 KB) with source code in the Hobbes archive: apps/mmedia/cd/grabber.
+Find cd2mp3pm114b.zip (27.6K) with source code in the Hobbes archive: apps/mmedia/cd/grabber.
 
 **cdrdao — write CD-R/RW in Disc-At-Once mode.**
 
@@ -72,7 +72,7 @@ Author: Nikolay Kolosov, Russia (2010).
 
 2010-10-10: v2.0.6.
 
-Find dvddao-2.0.6.zip (214.3 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
+Find dvddao-2.0.6.zip (214.3K) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
 **Leech — Reliable CD-ROM Digital Audio Grabber with advanced de-jittering capabilities.**
 
@@ -82,7 +82,7 @@ Author: Mads Orbesen Troest / SIRIUS Cybernetics, Denmark (1998).
 
 1998-05-01: v1.20. Cardware.
 
-Find leech120.zip (74.1 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
+Find leech120.zip (74.1K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 **lsdvd — Print information about the contents of structure of each DVD.**
 
@@ -100,7 +100,7 @@ Authors: James Pearson, UK (1997-1998); OS/2 port by Bohumír Hoření, Czech Re
 
 1998-08-24: v1.12a4.67. Free under GPL 2.0 license.
 
-Find mkhybrid.zip (576.4 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
+Find mkhybrid.zip (576.4K) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
 **PMConverter — MP3 Encoder Frontend with CDDB Support.**
 
@@ -108,7 +108,7 @@ Author: Markus Hannig, Germany (1997-1998).
 
 1998-03-01: v0.06 public beta.
 
-Find pmconv006.zip (283.9 KB) with German docs in the Hobbes archive: apps/mmedia/cd/grabber.
+Find pmconv006.zip (283.9K) with German docs in the Hobbes archive: apps/mmedia/cd/grabber.
 
 **Warp CD-Copy**
 
@@ -116,7 +116,7 @@ Author: Przemysław Dobrowolski, Poland (1999-2000).
 
 2000-06-10: v2.0 Release Candidate 2.
 
-Find wcdcopy_cr201.zip (501.0 KB) in the Hobbes archive: apps/mmedia/cd/grabber.
+Find wcdcopy_cr201.zip (501.0K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 ***
 
@@ -154,7 +154,7 @@ Author: Kenneth A. Kahn / IBM Poughkeepsie N.Y. (1999).
 
 1999-10-31: v9.26. Free under IBM EWS license.
 
-Find bootos2.zip (330.6 KB) in the Hobbes archive: util/system.
+Find bootos2.zip (330.6K) in the Hobbes archive: util/system.
 
 **EMT4PM — Diskette imager.**
 
@@ -176,7 +176,7 @@ Author: Alfredo Fernández Díaz, Spain (2004).
 
 2004-12-15: v0.1.5.
 
-Find f32blank.zip (16.8 KB) in the Hobbes archive: util/disk.
+Find f32blank.zip (16.8K) in the Hobbes archive: util/disk.
 
 **KORT_IMG — Compress DOS images booted on a floppy disk.**
 
@@ -188,7 +188,7 @@ Author: Henk den Adel, Netherlands (1994).
 
 1994-11-12: Unnumbered release.
 
-Find kort_img.zip (23.7 KB) with English and Dutch versions in the Hobbes archive: util/disk.
+Find kort_img.zip (23.7K) with English and Dutch versions in the Hobbes archive: util/disk.
 
 **PM Disk Map — Produces a map of all disk drives.**
 
@@ -198,7 +198,7 @@ Author: Joël Armengaud, France (1990).
 
 1990: v1.0.
 
-Find diskmap.zip (26.3 KB) in the Hobbes archive: util/disk.
+Find diskmap.zip (26.3K) in the Hobbes archive: util/disk.
 
 **PmDup — Diskette copier.**
 
@@ -208,7 +208,7 @@ Author: Roland Mayer, Germany (1994).
 
 1994-10-12: v1.03.
 
-Find pmdup13.zip (34.6 KB) in the Hohbes archive: util/disk.
+Find pmdup13.zip (34.6K) in the Hohbes archive: util/disk.
 
 **QFormat — Quick floppy formatter.**
 
@@ -218,7 +218,7 @@ Author: John K. Gotwals (1992).
 
 1992-07-26: v1.0.
 
-Find qformat.zip (17.9 KB) with source code in the Hobbes archive: util/disk.
+Find qformat.zip (17.9K) with source code in the Hobbes archive: util/disk.
 
 **WRITBOOT — Write a bootblock on a floppy.**
 
@@ -228,7 +228,7 @@ Author: Peter R. Flass (2001-2002).
 
 2002-01-24: Unnumbered release.
 
-Find writboot.zip (33.9 KB) with source code in the Hobbes archive: util/disk.
+Find writboot.zip (33.9K) with source code in the Hobbes archive: util/disk.
 
 ***
 
@@ -242,7 +242,7 @@ Author: Mike Ruskai (1996).
 
 1996-11-27: v034.
 
-Find drchk034.zip (19.3 KB) in the Hobbes archive: util/disk.
+Find drchk034.zip (19.3K) in the Hobbes archive: util/disk.
 
 **DSTAT — Reports information about your disk drives.**
 
@@ -252,7 +252,7 @@ Author: Per Bjälevik / TauZero Systems, Sweden (1996).
 
 1996-06-30: v1.05.
 
-Find dstat105.zip (22.9 KB) in the Hobbes archive: util/disk.
+Find dstat105.zip (22.9K) in the Hobbes archive: util/disk.
 
 **File System Tool — Check HPFS and FAT partitions.**
 
@@ -262,7 +262,7 @@ Author: Eberhard Mattes, Germany (1996).
 
 1996-08-13: v0.3f. Free under GPL 2.0 license.
 
-Find fst03f.zip (133.9 KB) with source code in the Hobbes archive: util/disk.
+Find fst03f.zip (133.9K) with source code in the Hobbes archive: util/disk.
 
 **KNOWDISK**
 
@@ -272,7 +272,7 @@ Author: Pete Graszer (1995).
 
 1995-06-23: v1.3.
 
-Find knowdisk.zip (413.2 KB) in the Hobbes archive: util/disk.
+Find knowdisk.zip (413.2K) in the Hobbes archive: util/disk.
 
 **SCSIMON — SCSI HDD monitoring tool.**
 
@@ -282,7 +282,7 @@ Author: Nikolay Kolosov, Russia (2006).
 
 2006-07-19: v0.0.2.
 
-Find scsimon-0.0.2.zip (82.8 KB) in the Hobbes archive: util/disk.
+Find scsimon-0.0.2.zip (82.8K) in the Hobbes archive: util/disk.
 
 **SMARTMON — IDE HDD S.M.A.R.T. monitor.**
 
@@ -290,7 +290,7 @@ Author: Andrew A. Belov, Russia (2005).
 
 2005-04-10: v1.55.
 
-Find smartmon.zip (39.8 KB) with source code in the Hobbes archive: util/disk.
+Find smartmon.zip (39.8K) with source code in the Hobbes archive: util/disk.
 
 **SMART Monitoring Tools — S.M.A.R.T. utility toolset.**
 
@@ -310,7 +310,7 @@ Author: Paul S. Gazo, Canada (1993-1994).
 
 1994-06-02: v1.00.
 
-Find waste2.zip (13.8 KB) in the Hobbes archive: util/disk.
+Find waste2.zip (13.8K) in the Hobbes archive: util/disk.
 
 ***
 
@@ -328,7 +328,7 @@ Author: Matthieu Willm, Belgium (1995-1997).
 
 1997-08-10: v2.40. Free under GPL 2.0 license.
 
-Find ext2_240.zip (2.2 MB) with source code in the Hobbes archive: system/drivers/filesys.
+Find ext2_240.zip (2.2M) with source code in the Hobbes archive: system/drivers/filesys.
 
 **FAT32**
 
@@ -366,7 +366,7 @@ Author: Frank Ambacher, Germany (2005).
 
 2005-12-17: v1.1.5.
 
-Find hdman115.zip (219.9 KB) with source code in the Hobbes archive: util/disk.
+Find hdman115.zip (219.9K) with source code in the Hobbes archive: util/disk.
 
 **RxLVM — REXX library for Logical Volume Manager.**
 
@@ -378,7 +378,7 @@ Author: [Alexander Taylor](http://www.altsan.org/) (2006-2007).
 
 2007-03-17: v0.5.1. Free under 'Modified' BSD License.
 
-Find rxlvm_051.zip (70.2 KB) with source code in the Hobbes archive: dev/rexx.
+Find rxlvm_051.zip (70.2K) with source code in the Hobbes archive: dev/rexx.
 
 ***
 
@@ -396,7 +396,7 @@ Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
 
 2005-06-13: Unnumbered release.
 
-Find hdd_vhd.zip (63.5 KB) in the Hobbes archive: util/file.
+Find hdd_vhd.zip (63.5K) in the Hobbes archive: util/file.
 
 **PXTOOL — Test your Plextor re-writable optical drives.**
 
@@ -406,4 +406,4 @@ Author: Nikolay Kolosov, Russia (2007).
 
 2007-08-21: v0.0.2.
 
-Find pxtool-0.0.2.zip (594.7 KB) in the Hobbes archive: apps/mmedia/cd/cd-r.
+Find pxtool-0.0.2.zip (594.7K) in the Hobbes archive: apps/mmedia/cd/cd-r.
