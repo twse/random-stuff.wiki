@@ -8,7 +8,7 @@ Author: Coolware (1996).
 
 1996-04-23: v2.4.
 
-Find pmde24.zip (45.3 KB) in the Hobbes archive: util/disk.
+Find pmde24.zip (45.3K) in the Hobbes archive: util/disk.
 
 ***
 
@@ -22,7 +22,7 @@ Author: Artem Davidenko, Russia (2001).
 
 2001-09-26: v0.01.
 
-Find kc-001.zip (30.4 KB) in the Hobbes archive: util/file.
+Find kc-001.zip (30.4K) in the Hobbes archive: util/file.
 
 ***
 
@@ -38,7 +38,7 @@ Author: Dohn Arms (1994-1997).
 
 1997-07-12: v1.32.
 
-Find b_dir132.zip (69.7 KB) in the Hobbes archive: util/file.
+Find b_dir132.zip (69.7K) in the Hobbes archive: util/file.
 
 **DIRP — Display executable programs in a directory.**
 
@@ -50,7 +50,7 @@ Author: Richard Hulme, UK (1995).
 
 1995-04-16: v2.02.
 
-Find dirp202.zip (26.1 KB) in the Hobbes archive: util/disk.
+Find dirp202.zip (26.1K) in the Hobbes archive: util/disk.
 
 **HPFSdate — HPFS directory display utility.**
 
@@ -60,7 +60,7 @@ Author: Rob Hamerling, Netherlands (2003).
 
 2003-11-16: v1.0.0.
 
-Find hpfsd100.zip (30.7 KB) with source code in the Hobbes archive: util/file.
+Find hpfsd100.zip (30.7K) with source code in the Hobbes archive: util/file.
 
 **SeeTree**
 
@@ -68,7 +68,7 @@ Author: Hector L. Santos (1987).
 
 1987-12-11: v1.0.
 
-Find os2tree.zip (5.6 KB) in the Hobbes archive: util/disk.
+Find os2tree.zip (5.6K) in the Hobbes archive: util/disk.
 
 **TreeDo — Traverse a dir tree performing command.**
 
@@ -80,7 +80,7 @@ Author: Mike Lempriere (1994-1995).
 
 1995-07-07: v1.6.
 
-Find treedo16.zip (46.8 KB) in the Hobbes archive: util/disk.
+Find treedo16.zip (46.8K) in the Hobbes archive: util/disk.
 
 **TreeSize — A powerful directory space lister.**
 
@@ -92,7 +92,7 @@ Author: Wolfgang Gürtler / Idead Computersoftware Elaborations, Austria (1993).
 
 1993-11-27: v1.1.
 
-Find treesz11.zip (22.7 KB) in the Hobbes archive: util/disk.
+Find treesz11.zip (22.7K) in the Hobbes archive: util/disk.
 
 **Usage**
 
@@ -102,7 +102,7 @@ Author: John Ridges (1990).
 
 1990: v1.0. Public Domain.
 
-Find Usage-1_0.zip (11.7 KB) with source code in the Hobbes archive: util/disk.
+Find Usage-1_0.zip (11.7K) with source code in the Hobbes archive: util/disk.
 
 ***
 
@@ -118,7 +118,7 @@ Author: [Martin Vieregg](http://www.hypermake.com/), Germany (1995-2000).
 
 2000-03-21: v2.03.
 
-Find cd_short.zip (28.5 KB) in the Hobbes archive: util/shell.
+Find cd_short.zip (28.5K) in the Hobbes archive: util/shell.
 
 **GO2 — Directory/disk changing utility.**
 
@@ -128,7 +128,7 @@ Author: James E. Johnson Jr. (1995-1996).
 
 1996-01-20: v1.2.
 
-Find go2_12.zip (21.2 KB) in the Hobbes archive: util/disk.
+Find go2_12.zip (21.2K) in the Hobbes archive: util/disk.
 
 **JLCD — CD replacement/directory viewer.**
 
@@ -136,4 +136,4 @@ Author: Jari Laaksonen, Finland (1998).
 
 1998-09-05: v1.0.
 
-Find jlcd10.zip (58.7 KB) with source code in the Hobbes archive: util/browser.
+Find jlcd10.zip (58.7K) with source code in the Hobbes archive: util/browser.

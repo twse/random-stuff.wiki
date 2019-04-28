@@ -10,7 +10,7 @@ Author: Olli Männistö, Finland (1996).
 
 1996-10-28: v9.6. Cardware.
 
-Find 4dizzy96.zip (54.7 KB) in the Hobbes archive: util/shell.
+Find 4dizzy96.zip (54.7K) in the Hobbes archive: util/shell.
 
 ***
 
@@ -32,7 +32,7 @@ Author: Kevin Ash, UK (1998).
 
 1998-09-20: v1.0.
 
-Find kazip1.zip (342.2 KB) in the Hobbes archive: util/archiver.
+Find kazip1.zip (342.2K) in the Hobbes archive: util/archiver.
 
 **Simple ZipShell — OS/2 PM and REXX program.**
 
@@ -46,7 +46,7 @@ Author: [Martin Vieregg](http://www.hypermake.de/), Germany (1993-1998).
 
 1998-08-24: v2.1.
 
-Find zipshell.zip (33.3 KB) in the Hobbes archive: util/archiver.
+Find zipshell.zip (33.3K) in the Hobbes archive: util/archiver.
 
 **TarGZipPM — .tar.gz user interface.**
 
@@ -54,7 +54,7 @@ Author: Virtual Publication, UK (1998).
 
 1998-11-08: v1.6. Emailware.
 
-Find targzippm16.zip (430.8 KB) in the Hobbes archive: util/archiver.
+Find targzippm16.zip (430.8K) in the Hobbes archive: util/archiver.
 
 **The Archive Folder**
 
@@ -64,7 +64,7 @@ Author: Thomas Olsen, Denmark (1996).
 
 1996-10-18: v0.32 beta.
 
-Find af0_32b.zip (265.3 KB) in the Hobbes archive: util/archiver.
+Find af0_32b.zip (265.3K) in the Hobbes archive: util/archiver.
 
 **The UnZip Shell — ZIP file archive front-end.**
 
@@ -86,7 +86,7 @@ Author: Salvador Parra Camacho, Spain (2003).
 
 2003-12-12: v0.6.0.
 
-Find wexp060z.zip (58.6 KB) in the Hobbes archive: util/archiver.
+Find wexp060z.zip (58.6K) in the Hobbes archive: util/archiver.
 
 **WPIView — WPI file viewer.**
 
@@ -106,7 +106,7 @@ Author: Peter Eggert, Germany (1995-1996).
 
 1996-06-14: v1.3. Cardware.
 
-Find zipme13.zip (159.8 KB) in the Hobbes archive: util/archiver.
+Find zipme13.zip (159.8K) in the Hobbes archive: util/archiver.
 
 **ZipZap — Archive editor.**
 
@@ -116,7 +116,7 @@ Author: Gary L. Robinson (1997-2012).
 
 1998-01-08: v1.27. Free under GPL 2.0 license.
 
-Find ZipZap_1-27.zip (761.6 KB) in the Hobbes archive: util/archiver.
+Find ZipZap_1-27.zip (761.6K) in the Hobbes archive: util/archiver.
 
 ***
 
@@ -164,7 +164,7 @@ Author: Lothar Söns, Germany (2017-2018).
 
 2018-12-17: v1.05.
 
-Find lszipwiz-1.05.zip (397.7 KB) in the Hobbes archive: util/archiver.
+Find lszipwiz-1.05.zip (397.7K) in the Hobbes archive: util/archiver.
 
 **PMUnZip — View and extract zip files.**
 
@@ -172,7 +172,7 @@ Author: Gunner Prießnitz, Canada (2007).
 
 2007-12-07: v1.0.
 
-Find pmunzip.zip (70.6 KB) in the Hobbes archive: util/archiver.
+Find pmunzip.zip (70.6K) in the Hobbes archive: util/archiver.
 
 **XDSKF — Self-extract DSK files.**
 
@@ -182,7 +182,7 @@ Author: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2004).
 
 2004-03-10: v1.00.
 
-Find xdskf100.zip (96.8 KB) in the Hobbes archive: util/system.
+Find xdskf100.zip (96.8K) in the Hobbes archive: util/system.
 
 ***
 

@@ -19,8 +19,8 @@ Author: Giorgio Vicario, Italy (1999-2000). Free under GPL 2.0 license.
 2003-01-22: v0.11 beta.
 
 Downloads available in the Hobbes archive in dev/rexx
-* Library - rxwav.zip (73.1 KB)
-* Source code - rxwavsrc.zip (40.3 KB)
+* Library - rxwav.zip (73.1K)
+* Source code - rxwavsrc.zip (40.3K)
 
 ***
 
@@ -34,7 +34,7 @@ Author: Kevin Langman, Canada (1998-2001).
 
 2001-08-14: v1.00.
 
-Find audc100.zip (116.7 KB) in the Hobbes archive: apps/media/jukebox.
+Find audc100.zip (116.7K) in the Hobbes archive: apps/media/jukebox.
 
 **mpg123 — Fast console MPEG Audio Player and decoder library**
 
@@ -74,7 +74,7 @@ Author: Len Dorfman / MultiGrain Software et al. (1995).
 
 1995-02-14: v0.4.
 
-Find calliope.zip (77.3 KB) in the Hobbes archive: apps/mmedia/video/players.
+Find calliope.zip (77.3K) in the Hobbes archive: apps/mmedia/video/players.
 
 ***
 
@@ -88,7 +88,7 @@ Author: Julien Pierre (1995-1996).
 
 1996-07-11: v1.09.
 
-Find dmp109.zip (242.3 KB) with source code in the Hobbes archive: apps/mmedia/music/mod/players.
+Find dmp109.zip (242.3K) with source code in the Hobbes archive: apps/mmedia/music/mod/players.
 
 **PowerMOD — Small MOD music player.**
 
@@ -98,7 +98,7 @@ Author: Antony T Curtis, UK (1996-1998).
 
 1998-08-28: v0.39.
 
-Find pmod039.zip (73.0 KB) in the Hobbes archive: apps/mmedia/music/mod/players.
+Find pmod039.zip (73.0K) in the Hobbes archive: apps/mmedia/music/mod/players.
 
 **UltiMOD — MOD player.**
 
@@ -106,7 +106,7 @@ Author: Sander van Leeuwen, Netherlands (1995-1996).
 
 1996-10-01: v1.5.
 
-Find ultra120.zip (337.5 KB) in the Hobbes archive: apps/mmedia/music/mod/players.
+Find ultra120.zip (337.5K) in the Hobbes archive: apps/mmedia/music/mod/players.
 
 ***
 
@@ -134,7 +134,7 @@ Author: Lyndsay A Roger, New Zealand (1994-1996).
 
 1996-04-10: v1.66.
 
-Find cdbox166.zip (106.8 KB) in the Hobbes archive: apps/mmedia/cd/player.
+Find cdbox166.zip (106.8K) in the Hobbes archive: apps/mmedia/cd/player.
 
 **DB CD Player — Audio CD player with CD info database.**
 
@@ -142,7 +142,7 @@ Author: Frank Carlsson, Sweden (1996).
 
 1996-04-13: v0.21.
 
-Find dbcdp021.zip (582.0 KB) in the Hobbes archive: apps/mmedia/cd/player.
+Find dbcdp021.zip (582.0K) in the Hobbes archive: apps/mmedia/cd/player.
 
 **WarpCD — CD player with WinAmp skin support.**
 
@@ -152,4 +152,4 @@ Author: Chris Wohlgemuth, Germany (2000).
 
 2000-10-27: v0.2.0. Free under GPL 2.0 license.
 
-Find warpcd-v0_2_0.zip (141.5 KB) as a WarpIN installer with source code in the Hobbes archive: apps/mmedia/misc.
+Find warpcd-v0_2_0.zip (141.5K) as a WarpIN installer with source code in the Hobbes archive: apps/mmedia/misc.

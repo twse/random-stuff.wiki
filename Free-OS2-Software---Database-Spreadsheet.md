@@ -16,7 +16,7 @@ Author: Lutz Wagner, Germany (2013).
 
 2013-10-11: Unnumbered release.
 
-Find db2edit_20131011.zip (118.5 KB) with source code in the Hobbes archive: apps/database.
+Find db2edit_20131011.zip (118.5K) with source code in the Hobbes archive: apps/database.
 
 **dBase Info — Database viewer and editor.**
 
@@ -28,7 +28,7 @@ Author: Goran Ivanković, Croatia (1998-2000).
 
 2000-04-17: v0.96.
 
-Find dbfin096.zip (319.2 KB) in the Hobbes archive: apps/database.
+Find dbfin096.zip (319.2K) in the Hobbes archive: apps/database.
 
 **DBF Forge — Database editor.**
 
@@ -40,7 +40,7 @@ Author: Alexander Kryzhanovsky, Russia (1998).
 
 1998-11-27: v0.04b.
 
-Find dbffg04b.zip (144.3 KB) in the Hobbes archive: apps/database.
+Find dbffg04b.zip (144.3K) in the Hobbes archive: apps/database.
 
 ***
 
@@ -54,7 +54,7 @@ Author: Kenneth A. Kahn for IBM (1991-1993).
 
 1993-06-25: Unnumbered release. Free under IBM EWS license.
 
-Find bn2src.zip (23.3 KB) in the Hobbes archive: dev/util.
+Find bn2src.zip (23.3K) in the Hobbes archive: dev/util.
 
 **HyperText — IPF converter and help file interpreter.**
 
@@ -64,7 +64,7 @@ Authors: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2007); ma
 
 2015-12-20: v2.01.
 
-Find htext201.zip (159.4 KB) in the Hobbes archive: dev/help.
+Find htext201.zip (159.4K) in the Hobbes archive: dev/help.
 
 **rtf2html — Convert Rich Text Format documents to HTML pages.**
 
@@ -74,7 +74,7 @@ Authors: Chris Hector (1994); OS/2 port by William Bach (1994).
 
 1994-11-05: v2.7.5.
 
-Find rtf2html.zip (307.1 KB) in the Hobbes archive: apps/internet/www/util.
+Find rtf2html.zip (307.1K) in the Hobbes archive: apps/internet/www/util.
 
 **XBIN — Convert files created by BinHex.**
 
@@ -84,7 +84,7 @@ Authors: Dave Johnson et al. (1984); OS/2 port by Michael O. Thompson (1994).
 
 1984-08-30: v2.3a.
 
-Find xbin21.zip (88.1 KB) with source code in the Hobbes archive: util/archiver.
+Find xbin21.zip (88.1K) with source code in the Hobbes archive: util/archiver.
 
 ***
 
