@@ -48,6 +48,20 @@ Authors: Michael Hipp et al. (1997-2018); OS/2 ports by Andrew Alexeyenko, Russi
 
 Go to the [mpg123 website](http://www.mpg123.org/) for downloads for recent releases, version changes and more.
 
+**MPlayer — Audio and video player.**
+
+"MPlayer is a movie player which runs on many systems. It plays most MPEG/VOB, AVI, Ogg/OGM, VIVO, ASF/WMA/WMV, QT/MOV/MP4, RealMedia, Matroska, NUT, NuppelVideo, FLI, YUV4MPEG, FILM, RoQ, PVA files, supported by many native, XAnim, and Win32 DLL codecs. You can watch VideoCD, SVCD, DVD, 3ivx, DivX 3/4/5, WMV and even H.264 movies.
+
+Another great feature of MPlayer is the wide range of supported output drivers. It works with X11, Xv, DGA, OpenGL, SVGAlib, fbdev, AAlib, DirectFB, but you can use GGI, SDL (and this way all their drivers), VESA (on every VESA compatible card, even without X11!) and some low level card-specific drivers (for Matrox, 3Dfx and ATI), too! Most of them support software or hardware scaling, so you can enjoy movies in fullscreen. MPlayer supports displaying through some hardware MPEG decoder boards, such as the Siemens DVB, DXR2 and DXR3/Hollywood+.
+
+MPlayer has an onscreen display (OSD) for status information, nice big antialiased shaded subtitles and visual feedback for keyboard controls. European/ISO 8859-1,2 (Hungarian, English, Czech, etc), Cyrillic and Korean fonts are supported along with 12 subtitle formats (MicroDVD, SubRip, OGM, SubViewer, Sami, VPlayer, RT, SSA, AQTitle, JACOsub, PJS and our own: MPsub). DVD subtitles (SPU streams, VOBsub and Closed Captions) are supported as well."
+
+Authors: Árpád Gereöffy et al. (2000-2019); OS/2 ports by Myung-Hun Ko, South Korea (2008-2016); [Paul Smedley](https://os2ports.smedley.id.au/), Australia (2007).
+
+2016-02-16: v1.3.0 - Last version for OS/2. Free under GPL 2.0 license.
+
+Go to the [MPlayer website](http://www.mplayerhq.hu/) for compilations for other OSes, screenshots, documentation and more.
+
 **PM123 — Audio player.**
 
 PM123 is a high-quality digital audio player for OS/2.
@@ -84,11 +98,13 @@ Find calliope.zip (77.3K) in the Hobbes archive: apps/mmedia/video/players.
 
 "Dual Module Player is a program for playing music modules on different sound systems on IBM PC compatible machines. It uses DSMI sound programming interface (Digital Sound & Music Interface) to achieve high quality sound and wide sound card support."
 
+Package contains source code.
+
 Author: Julien Pierre (1995-1996).
 
 1996-07-11: v1.09.
 
-Find dmp109.zip (242.3K) with source code in the Hobbes archive: apps/mmedia/music/mod/players.
+Find dmp109.zip (242.3K) in the Hobbes archive: apps/mmedia/music/mod/players.
 
 **PowerMOD — Small MOD music player.**
 
