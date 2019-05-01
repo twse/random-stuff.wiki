@@ -316,6 +316,22 @@ Author: Harald Kipp, Germany (1997).
 
 Find brane10.zip (40.1 KB) in the Hobbes archive: util/convert.
 
+**ConText/2**
+
+"ConText is a utility for converting text from one encoding (codepage) to another. 
+
+It does two useful things. First of all, it lets you convert text from one arbitrary codepage to another. That is, all character byte values are changed as needed to preserve the original meaning of each character under the target codepage. (Note, however, that all text is displayed using the current Presentation Manager codepage.)
+
+Second, ConText also supports the copy and paste of Unicode text (such as may be copied using one of the Mozilla products) to and from the clipboard."
+
+Package includes source code.
+
+Author: [Alexander Taylor](http://www.altsan.org/), 2006-2007.
+
+2007-02-02: v0.4. Free under 'Modified' BSD License.
+
+Use the author's website to download this program.
+
 **flip — Convert Unix to DOS newlines.**
 
 This utility converts UNIX to DOS newlines.
@@ -336,11 +352,13 @@ Find makedoc.zip (41.9 KB) in the Hobbes archive: util/convert.
 
 **nenscript — PostScript converter.**
 
+Package contains source code.
+
 Authors: Craig Southeren, Australia; OS/2 port by Darrel R. Hankerson (1992).
 
 1992-10-02: v1.13.
 
-Find nensc113.zip (61.9 KB) with source code in the Hobbes archive: util/convert.
+Find nensc113.zip (61.9 KB) in the Hobbes archive: util/convert.
 
 **Resources Translator**
 
