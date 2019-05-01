@@ -96,6 +96,16 @@ Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherre
 
 Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other OSes, screenshots, version history and more.
 
+**VLC media player — Audio player capable of playing videos.**
+
+VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
+
+Authors: [VideoLAN](http://www.videolan.org/) et al. (1996-2019), OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
+
+2019-01-10: v3.0.6. Free under GPL 2.0 license.
+
+Go to the [VLC website](http://www.videolan.org/vlc) for downloads for other OSes, screenshots and more.
+
 ***
 
 **Interactive & Command Line Audio CD Players**
