@@ -82,6 +82,20 @@ Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2017); [Marce
 
 See [here](http://maazl.de/project/pm123/index.html) or [here](http://www.5nets.ru/pm123.html) for download links.
 
+**SMPlayer — Audio player capable of playing videos.**
+
+"SMPlayer is a free media player for Windows and Linux with **built-in codecs** that can play virtually all video and audio formats. It doesn't need any external codecs. Just install SMPlayer and you'll be able to play all formats without the hassle to find and install codec packs.
+
+One of the most interesting features of SMPlayer: it **remembers the settings of all files you play**. So you start to watch a movie but you have to leave... don't worry, when you open that movie again it will be resumed at the same point you left it, and with the same settings: audio track, subtitles, volume...
+
+SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles. "
+
+Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherrer (2014-2017).
+
+2017-01-20: v17.1.0GA - Last version for OS/2. Free under GPL 2.0 license.
+
+Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other OSes, screenshots, version history and more.
+
 ***
 
 **Interactive & Command Line Audio CD Players**
