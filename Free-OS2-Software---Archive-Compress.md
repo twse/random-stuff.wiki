@@ -184,6 +184,14 @@ Author: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2004).
 
 Find xdskf100.zip (96.8K) in the Hobbes archive: util/system.
 
+**zlib — Data compression library.**
+
+Authors: Jean-loup Gailly, Mark Adler et al. (1995-2017); OS/2 ports by Christoph Brendes, Germany (2005), [Takashi Ebisawa](http://bauxite.sakura.ne.jp/software/os2/), Japan (2005-2009), Myung-Hun Ko, South Korea (2015), Russell O'Connor (2002), Mikuláš Patočka, Czech Republic (2011-2018), Mentore Siesto, Italy (2012), Vadim Yegorov, Russia (2003), Dave Yeo (2006).
+
+2017-01-15: v1.2.11.
+
+Go to the [zlib website](http://www.zlib.net/) for downloads for other OSes, manual, license agreement and more.
+
 ***
 
 **Installers**
