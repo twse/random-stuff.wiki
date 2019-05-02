@@ -45,3 +45,15 @@ Author: Ken Kinoshita / Pretty Pop Software, Japan (1998-2000).
 2000-08-20: v1.10. Free under GPL 2.0 license.
 
 Find Goose-1_10.zip (255.1K) in the Hobbes archive: apps/internet/www/util.
+
+**HTML Wizard**
+
+"HTML Wizard is an editor designed to make writing WWW documents for WWW pages a lot easier."
+
+Author: Dirk Terrell, Canada (1996). Public domain.
+
+1996-08-25: v1.60.
+
+Downloads available in the Hobbes archive in apps/internet/www/editors
+* Program - htmlwiz.zip (1.0M)
+* VX-REXX source code - HTMLWizard_src_1-60.zip (87.1K)
