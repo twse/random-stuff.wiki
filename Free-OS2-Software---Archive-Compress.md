@@ -184,6 +184,18 @@ Author: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2004).
 
 Find xdskf100.zip (96.8K) in the Hobbes archive: util/system.
 
+**rxGZlib — GZIP compression procedures for OS/2 REXX.**
+
+"These procedures will deflate, and inflate, both strings and files. Deflate & inflage are used by the popular GZIP compression program; hence the output of these procedures is readable by GZIP.EXE (and vice versa)."
+
+Package contains C source code.
+
+Author: Daniel Hellerstein (1999).
+
+1999-12-21: v1.01.
+
+Find rxgzlib.zip (133.4K) in the Hobbes archive: dev/rexx.
+
 **zlib — Data compression library.**
 
 Authors: Jean-loup Gailly, Mark Adler et al. (1995-2017); OS/2 ports by Christoph Brendes, Germany (2005), [Takashi Ebisawa](http://bauxite.sakura.ne.jp/software/os2/), Japan (2005-2009), Myung-Hun Ko, South Korea (2015), Russell O'Connor (2002), Mikuláš Patočka, Czech Republic (2011-2018), Mentore Siesto, Italy (2012), Vadim Yegorov, Russia (2003), Dave Yeo (2006).
