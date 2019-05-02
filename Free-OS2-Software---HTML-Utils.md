@@ -22,6 +22,16 @@ Find unipage.zip (16.7K) in the Hobbes archive: util/convert.
 
 **Viewers and Editors**
 
+**EHTML**
+
+"EHTML is designed to aid in the creation and maintenance of web pages that are accessed on the Internet by programs like WebExplorer."
+
+Author: Gunner Prießnitz, Canada (1995).
+
+1995-05-02: v0.9.
+
+Find ehtmlb9.zip (69.1K) in the Hobbes archive: apps/internet/www/editors.
+
 **Gismo — HTML color coordinating utility.**
 
 "Gismo is the unique color coordinating utility for those who uses editors to make html documents with various color RGB codes. You may copy the RGB codes which indicated in Gismo to the Clipboard and copy it into the appropriate form in your html documents. You may use your favorite text editors and/or html editors. The Gismo can be worked with any editors that can be correspondent with the clipboards."
