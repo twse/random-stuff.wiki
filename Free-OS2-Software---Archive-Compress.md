@@ -138,9 +138,9 @@ Authors: originally by Andrew Zabolotny, Russia (1996-1997); maintained by Max A
 
 **ARJ**
 
-See description in the [Free Software for DOS website](http://www.reimagery.com/fsfd/arc1.htm).
+**ARJ** is a popular and versatile shareware archiver (free for individual use only). Compression stats are average but ARJ's file management capabilities are unmatched. An excellent choice for maintaining backups. Can archive files to multiple volumes regardless of destination media. Can create self-extracting archive EXEs. Supports Long File Names under all Win32. Free for individual use, except "you cannot distribute ARJ self extracting files publicly without a license". Also see the author's JAR archiver – many options, better compression, like ARJ free for individual use.
 
-Author: OS/2 port by Andrew A. Belov et al.
+Authors: Robert K. Jung / [Arj Software](http://www.arjsoftware.com/index.html) (2002, 2005); OS/2 port by Andrew A. Belov, Russia et al.
 
 **CABextract — a program to extract Microsoft Cabinet files.**
 
@@ -176,7 +176,7 @@ Find pmunzip.zip (70.6K) in the Hobbes archive: util/archiver.
 
 **XDSKF — Self-extract DSK files.**
 
-"The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with ```SAVEDSKF``` or ```EMT Suite```). For the task of extracting the image to a diskette using this extension, the ```LOADDSKF``` program is being embedded in self-extracting diskette image executables."
+"The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with ```SAVEDSKF``` or EMT Suite). For the task of extracting the image to a diskette using this extension, the ```LOADDSKF``` program is being embedded in self-extracting diskette image executables."
 
 Author: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2004).
 
