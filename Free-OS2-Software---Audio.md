@@ -104,7 +104,7 @@ Authors: [VideoLAN](http://www.videolan.org/) et al. (1996-2019), OS/2 port by M
 
 2019-01-10: v3.0.6. Free under GPL 2.0 license.
 
-Go to the [VLC website](http://www.videolan.org/vlc) for downloads for other OSes, screenshots and more.
+Go to the [VLC website](http://www.videolan.org/vlc) for downloads for other OSes, screenshots, source code, wiki and more.
 
 ***
 
