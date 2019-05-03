@@ -104,11 +104,25 @@ Find mkhybrid.zip (576.4K) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
 **PMConverter — MP3 Encoder Frontend with CDDB Support.**
 
+Package includes docs in German.
+
 Author: Markus Hannig, Germany (1997-1998).
 
 1998-03-01: v0.06 public beta.
 
-Find pmconv006.zip (283.9K) with German docs in the Hobbes archive: apps/mmedia/cd/grabber.
+Find pmconv006.zip (283.9K) in the Hobbes archive: apps/mmedia/cd/grabber.
+
+**PopCD! — Pop Up CD-ROM Object Utility.**
+
+"PopCD! is ‘Pop Up CD-ROM/Removable media/Audio CD Object’ Utility. When you insert CD-ROM/Removable media/Audio CD, PopCD! creates its object on desktop and open/play. And PopCD! ejects CD-ROM/Removable Media/Audio CD when you drag and drop object into shredder."
+
+Package includes source code and docs in English & Japanese.
+
+Author: Ken Kinoshita / Pretty Pop Software, Japan (1999-2011).
+
+2004-09-12: v2.20. Free under GPL 2.0 license.
+
+Find PopCD-2_20.zip (938.9K) in the Hobbes archive: util/wps.
 
 **Warp CD-Copy**
 
