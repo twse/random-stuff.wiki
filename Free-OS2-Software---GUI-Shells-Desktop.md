@@ -1,3 +1,29 @@
+**Folder Utilities**
+
+**Group Folder — Split folders into sections.**
+
+"To handle the problem of getting to an object in a folder, many users create a special folder to hold objects that they frequently use. But often this new folder becomes filled with objects, some of which are only used once a month while others are used hourly. Locating a desired object in such a folder can be like trying to find "a needle in a haystack".
+
+To solve the retrieval problem, Group Folder allows you to create visible subsections within a given folder. Thus, you have more control over the organization of the contents of folders. The grouping of related objects helps you locate the object you want more quickly.
+
+But some things are better seen than described. To see how the Group Folder's Group View can be used to organize a collection of objects in a folder, select "Create standard groups" from the menu bar and an example set of groups based on the objects installed with OS/2 will be created."
+
+Author: Dan Kehn for IBM (1993).
+
+1993-10-29: Unnumbered release. Free under IBM EWS license.
+
+Find gfoldr.zip (90.0K) in the Hobbes archive: util/wps.
+
+**Private Folder — Password protect private folders.**
+
+Author: Michel Granger for IBM France (1992).
+
+1993-01-29: v1.2.
+
+Find privf.zip (54.3K) in the Hobbes archive: util/wps.
+
+***
+
 ﻿**Graphical User Interfaces**
 
 **MShell — Mini PM shell.**
