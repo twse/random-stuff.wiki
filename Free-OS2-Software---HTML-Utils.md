@@ -54,7 +54,7 @@ Find ehtmlb9.zip (69.1K) in the Hobbes archive: apps/internet/www/editors.
 
 **Gismo — HTML color coordinating utility.**
 
-"Gismo is the unique color coordinating utility for those who uses editors to make html documents with various color RGB codes. You may copy the RGB codes which indicated in Gismo to the Clipboard and copy it into the appropriate form in your html documents. You may use your favorite text editors and/or html editors. The Gismo can be worked with any editors that can be correspondent with the clipboards."
+"Gismo is the unique color coordinating utility for those who uses editors to make html documents with various color RGB codes. You may copy the RGB codes which indicated in Gismo to the Clipboard and copy it into the appropriate form in your html documents. You may use your favorite text editors and/or html editors. Gismo will work with any editor correspondent with the clipboards."
 
 Package contains source code and docs in English & Japanese.
 
@@ -80,9 +80,9 @@ Find Goose-1_10.zip (255.1K) in the Hobbes archive: apps/internet/www/util.
 
 "HTML Wizard is an editor designed to make writing WWW documents for WWW pages a lot easier."
 
-Author: Dirk Terrell, Canada (1996). Public domain.
+Author: Dirk Terrell (1996).
 
-1996-08-25: v1.60.
+1996-08-25: v1.60. Public domain.
 
 Downloads available in the Hobbes archive in apps/internet/www/editors
 * Program - htmlwiz.zip (1.0M)

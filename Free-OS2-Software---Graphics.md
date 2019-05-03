@@ -17,11 +17,7 @@ Author: Richard L. Walsh (2007-2015).
 
 2015-01-23: v1.5.3. Free under MPL 1.1 license.
 
-Downloads available in the Hobbes archive in apps/graphics
-* Program - camera153.zip (230.9K)
-* Source code - camera153-src.zip (480.5K)
-
-Find camera153.zip (230.9 KB) or camera153-src.zip (480.5 KB) from the Hobbes archive: apps/graphics.
+Find camera153.zip (230.9K) or camera153-src.zip (480.5K) from the Hobbes archive: apps/graphics.
 
 ## PTPro — Retrieve & rename photos from your PTP camera.
 "PTPro is a command line utility for retrieving pictures & information from your PTP (Picture Transfer Protocol) based digital camera. PTPro uses only generic PTP features so it should work with most cameras produced in the last few years but it will be unable to exploit any special features they may have."
@@ -39,7 +35,7 @@ Author: [Wim Brul](https://home.hccnet.nl/w.m.brul/), Netherlands (2016).
 
 Go to the WebSee website, [in English](https://home.hccnet.nl/w.m.brul/uvcvideo/index.html) / [in Nederlands](https://home.hccnet.nl/w.m.brul/uvcvideo/dutch.html) to download the product or source code. The Hobbes archive has the same download.
 
-Find ptpro111.zip (78.1 KB) - program or ptpro111-src.zip (104.5 KB) - source code in the Hobbes archive: apps/graphics.
+Find ptpro111.zip (78.1K) - program or ptpro111-src.zip (104.5K) - source code in the Hobbes archive: apps/graphics.
 
 ### Image Processing
 ## ANImate GIF — Script-based GIF animator.
@@ -453,7 +449,7 @@ Author: Lutz Wagner, Germany (2013).
 
 2013-10-10: Unnumbered release.
 
-Find PMExif_20131010.zip (1007.8K) in the Hobbes archive: apps/graphics.
+Find PMExif_20131010.zip (1007.8K) with source code in the Hobbes archive: apps/graphics.
 
 ## PMSANE — PM scanner program and SANE frontend.
 Author: Stan Irish, Australia (1999).
@@ -621,7 +617,7 @@ Author: Martin Erzberger / Softwired Inc., Switzerland (1989-1993).
 
 1993-01-05: v2.02.
 
-Find imshow.zip (85.2K) in the Hobbes archive: apps/graphics/viewer.
+Find imshow.zip (85.2K) with source code in the Hobbes archive: apps/graphics/viewer.
 
 ## INFO2BMP — Convert Amiga icons to OS/2 format.
 "This is a tool to assist you in converting icons from Amiga to OS/2. Amiga has all kinds of strange icon sizes, so this program converts .info files to OS/2 bitmaps. You can then use the icon editor to load the bitmaps and, through cut and paste, create OS/2 icons.
@@ -782,7 +778,7 @@ Authors: originally by Leonardo Pinó Werlinger, Spain (2004); source code distr
 
 2015-04-25: v0.94. Free under GPL 2.0 license.
 
-Find winico094.zip (115.8K) in the Hobbes archive: apps/graphics/convert.
+Find winico094.zip (115.8K) with source code in the Hobbes archive: apps/graphics/convert.
 
 ## XIcon — Convert icons to OS/2 format.
 XIcon is a conversion program for translating icons between various formats.
