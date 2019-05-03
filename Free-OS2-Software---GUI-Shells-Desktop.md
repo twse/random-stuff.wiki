@@ -60,6 +60,16 @@ Author: Matthijs van Doorn, Netherlands (1991).
 
 Find pmquick.zip (6.9 KB) in the Hobbes archive: util/system.
 
+**Program Creator — Create program objects easily.**
+
+"Program Creator is a REXX-program which creates program objects on the desktop from any program file giving it the program's name without the path and extension."
+
+Author: Anssi Blomqvist, Finland (1997).
+
+1997-01-26: v1.22.
+
+Find prcr.zip (11.5K) in the Hobbes archive: util/wps.
+
 **RUN! — Start apps without scripts or ```config.sys``` entries.**
 
 "RUN! can eliminate scripts and ```config.sys``` entries needed to start many programs - particularly those started as 'helper-apps' by other programs. It sets the current drive, directory, and BeginLibPath to the directory containing the .exe, sets any options you've chosen, then starts the program."
