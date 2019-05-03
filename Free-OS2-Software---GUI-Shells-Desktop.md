@@ -1,4 +1,4 @@
-**Folder Utilities**
+﻿**Folder Utilities**
 
 **Group Folder — Split folders into sections.**
 
@@ -24,7 +24,7 @@ Find privf.zip (54.3K) in the Hobbes archive: util/wps.
 
 ***
 
-﻿**Graphical User Interfaces**
+**Graphical User Interfaces**
 
 **MShell — Mini PM shell.**
 
@@ -172,6 +172,24 @@ Find yaos181.zip (132.8 KB) in the Hobbes archive: util/shell.
 ***
 
 **Workplace Shell Enhancers and Utilities**
+
+**AddIcon**
+
+"AddIcon is written in REXX and runs under IBM OS/2 Version 2.0 or later. This release of OS/2 incorporates a highly graphical environment called the Workplace Shell.
+
+Using the drive objects, users are permitted to manipulate the files on the system. Each file can be represented by an icon. With Windows and OS/2 program files, and some data files, a pre-built icon is available so that Icon View displays colorful, useful icons.
+
+However, with many other program and data files, OS/2 uses a default, colorless icon. (For an example, open an Icon View for the root directory in which OS/2 is installed. The OS/2 README file will display with an icon that is not much more than a rectangle.)
+
+To easily distinguish between files it is often useful to attach an icon. OS/2 provides a method of doing so from the Workplace Shell. (From any open directory window from any drive object, select the file for which you wish to change the icon, click on it with mouse button two, then select Open → Settings. Click on the General tab, then use the provided controls to change the icon.) However, this method is not helpful when one wishes to attach icons to large numbers of files at once. Also, some users prefer a command line method.
+
+AddIcon can attach icons from the command line using a simple REXX function. The icon file (ending in .ICO) must be in OS/2 format. It can be created by the OS/2 Icon Editor (that ships with OS/2 2.0), supplied by a software vendor, or even downloaded from a BBS or online service. Icons created for Microsoft Windows 3.x can be converted to OS/2 format using the CVTICO utility, available from many OS/2 BBSes and online services.
+
+Author: Timothy F. Sipples for IBM Singapore (1992).
+
+1992-07-11: v1.1.
+
+Find addico11.zip (51.K) in the Hobbes archive: util/wps.
 
 **ASSOEDIT — WPS association editor.**
 
@@ -346,6 +364,16 @@ Downloads available in the Hobbes archive in apps/wps
 * Minimum package - pde_020.zip (2.0 MB)
 * Source code - pde_020_src.zip (838.8 KB)
 * 中文 - pde020_chinese.zip (4.7 KB)
+
+**Popup — Add clipboard menu to text fields.**
+
+"This is a WPS extension for clipboard actions for all entry fields controls via mouse (like Windows)."
+
+Author: Eugen Kuleshov, Russia (1999).
+
+1999-05-03: v1.04.
+
+Find popup104.zip (27.7K) in the Hobbes archive: util/wps.
 
 **Program Commander/2**
 
