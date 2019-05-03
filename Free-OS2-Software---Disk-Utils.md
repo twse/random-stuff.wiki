@@ -6,11 +6,13 @@
 
 Data-CD-Creator helps you creating data CDs with CDRecord/2. It shields you from the command line syntax of CDRecord/2 and mkisofs. As a folder subclass it uses features of the WPS like Drag and Drop and context menus."
 
+Package contains source code.
+
 Author: Chris Wohlgemuth, Germany (2000-2005).
 
 2005-02-20: v0.56. Free under GPL 2.0 license.
 
-Find audiocdcreator_056.zip (1.7M) with source code in the Hobbes archive: apps/mmedia/cd/cd-r.
+Find audiocdcreator_056.zip (1.7M) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
 **binchunker — Convert .bin and .cue files to .iso and .cdr tracks.**
 
@@ -90,7 +92,7 @@ Authors: Chris Phillips, Petter Reinholdtsen, Steve Dibb et al. (2002-2014); OS/
 
 2005-12-12: v0.16 - Last version for OS/2. Free under GPL 2.0 license.
 
-Go to the SourceForge project page for compilations for other OSes, source code and more.
+Go to the [SourceForge project page](https://sourceforge.net/projects/lsdvd) for compilations for other OSes, source code and more.
 
 **mkhybrid — make ISO9660FS/HFS shared hybrid CD volume.**
 
@@ -164,7 +166,7 @@ Download this utility from the author's site with the OS/2 programs page.
 
 BOOTOS2 is a program to create OS/2 boot diskettes or an OS/2 maintenance partition.
 
-Author: Kenneth A. Kahn / IBM Poughkeepsie N.Y. (1999).
+Author: Kenneth A. Kahn for IBM Poughkeepsie N.Y. (1999).
 
 1999-10-31: v9.26. Free under IBM EWS license.
 
@@ -198,11 +200,13 @@ Find f32blank.zip (16.8K) in the Hobbes archive: util/disk.
 
 The original disk image is not changed. A new image is produced, named KORT.IMG. If you fill in KORT.IMG in the settings of a "DOS from Drive A:" icon, you will have a plain DOS session, occupying minimal memory."
 
+Package contains versions in English & Dutch.
+
 Author: Henk den Adel, Netherlands (1994).
 
 1994-11-12: Unnumbered release.
 
-Find kort_img.zip (23.7K) with English and Dutch versions in the Hobbes archive: util/disk.
+Find kort_img.zip (23.7K) in the Hobbes archive: util/disk.
 
 **PM Disk Map — Produces a map of all disk drives.**
 
@@ -238,11 +242,13 @@ Find qformat.zip (17.9K) with source code in the Hobbes archive: util/disk.
 
 "WRITBOOT is a small program to write a floppy bootblock from a binary file. The file should be exactly 512 bytes long, and may be generated e.g. using the ```-f bin``` option of NASM. The contents of the file are checked only in length = 512 bytes and signature in bytes 510 and 511 is \\x55 \\xAA."
 
+Package contains source code.
+
 Author: Peter R. Flass (2001-2002).
 
 2002-01-24: Unnumbered release.
 
-Find writboot.zip (33.9K) with source code in the Hobbes archive: util/disk.
+Find writboot.zip (33.9K) in the Hobbes archive: util/disk.
 
 ***
 
@@ -272,11 +278,13 @@ Find dstat105.zip (22.9K) in the Hobbes archive: util/disk.
 
 "fst (File System Tool) is a tool for checking filesystems, like CHKDSK, and for displaying information about filesystems. Currently, fst supports HPFS and FAT (FAT support is quite untested). Unlike CHKDSK, fst does not fix the errors it finds. I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a single day. I wanted to know exactly what's going wrong."
 
+Package contains source code.
+
 Author: Eberhard Mattes, Germany (1996).
 
 1996-08-13: v0.3f. Free under GPL 2.0 license.
 
-Find fst03f.zip (133.9K) with source code in the Hobbes archive: util/disk.
+Find fst03f.zip (133.9K) in the Hobbes archive: util/disk.
 
 **KNOWDISK**
 
@@ -338,11 +346,13 @@ My initial purpose was to get limited read only access to ext2fs partitions from
 
 I've improved it to reuse as much original ext2fs code as possible in order to get an almost full featured ext2fs driver on OS/2. I wrote a kind of IFS to VFS translation layer, and ported some Linux kernel services in order to minimize the changes required into the ext2fs sources. Now that ext2-os2 is 32 bits, these changes are minimal."
 
+Package contains source code.
+
 Author: Matthieu Willm, Belgium (1995-1997).
 
 1997-08-10: v2.40. Free under GPL 2.0 license.
 
-Find ext2_240.zip (2.2M) with source code in the Hobbes archive: system/drivers/filesys.
+Find ext2_240.zip (2.2M) in the Hobbes archive: system/drivers/filesys.
 
 **FAT32**
 
@@ -366,7 +376,7 @@ Authors: Tim Francis and Mark D. Leitch for IBM (1994-1998).
 
 1998-04-13: v2.11. Free under IBM EWS license.
 
-Find tvfs211 as an executable file in the Hobbes archive or as a zipped archive in the IBM ftp server.
+Find tvfs211 as an executable file in the Hobbes archive or as a zipped archive in the IBM FTP server.
 
 ***
 
@@ -388,11 +398,13 @@ Find hdman115.zip (219.9K) with source code in the Hobbes archive: util/disk.
 
 At present, you are limited on read-only, LVM functions. That is, you cannot use RxLVM to make any actual changes to volumes or partitions."
 
+Package contains source code.
+
 Author: [Alexander Taylor](http://www.altsan.org/) (2006-2007).
 
 2007-03-17: v0.5.1. Free under 'Modified' BSD License.
 
-Find rxlvm_051.zip (70.2K) with source code in the Hobbes archive: dev/rexx.
+Find rxlvm_051.zip (70.2K) in the Hobbes archive: dev/rexx.
 
 ***
 
