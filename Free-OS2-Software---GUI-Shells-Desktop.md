@@ -337,6 +337,32 @@ Author: Carlos Ugarte (1995).
 
 Find pgmg036.zip (59.3 KB) in the Hobbes archive: util/wps.
 
+**PMPause — Typing monitor, OOS micropause hints.**
+
+"PMPause is a small (7K executable, plus 3K DLL) OS/2 PM based program designed to remind you that it is time to take a break from typing and stretch a little. It does this by monitoring your keyboard usage, and mouse usage, and displaying a small (or if you wish, large) graph which rises when you have been using the keyboard/mouse recently, and falls when you have not been using the keyboard/mouse recently. Optionally it can make a small beep when the graph reaches the top limit, as an additional hint that you should take a break.
+
+This program could form part of your strategy to avoid, or manage, OOS (RSI), but you SHOULD NOT rely on the program alone. It is intended to remind you to take micropause type breaks, but does not force you to take them."
+
+Package contains C source code.
+
+Author: Ewen McNeill, New Zealand (1997-1998).
+
+1998-01-13: v0.16. Free under GPL 2.0 license.
+
+Find pmp016.zip (28.0K) in the Hobbes archive: util/wps.
+
+**PmPopup/2 — Create a configurable dialog box.**
+
+"PmPopup/2 creates a configurable dialog box for IBM OS/2 upwards of V.2.1 with up to 255 characters text (also on several lines), up to three buttons and a timer function. On leaving the dialog an ErrorLevel will be returned."
+
+Package contains docs in English & German.
+
+Author: Christian Biskup, Germany (1995)
+
+1995-09-01: v1.0.
+
+Find pmpopup2.zip (24.5K) in the Hobbes archive: util/wps.
+
 **PMVDesk — Virtual desktop.**
 
 "PMVDesk is a Virtual Desktop utility for the OS/2 2.x Workplace Shell. When you start the program you will see a 9 button grid. Each button represents a screen (of your current videoadapter resolution). The current screen is marked with an "X".
