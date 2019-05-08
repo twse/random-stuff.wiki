@@ -10,6 +10,18 @@ Authors: original Chord by Martin Leclerc and Mario Dorion (1992-2009); Chordii 
 
 Go to the [Chordii website](https://www.vromans.org/johan/projects/Chordii/index.html) for docs, changes from other versions and more. See also the [Project Page](https://sourceforge.net/projects/chordii) at SourceForge for downloads.
 
+**Flacon — Audio File Encoder.**
+
+"Flacon extracts individual tracks from one big audio file containing the entire album of music and saves them as separate audio files.
+
+To do this, it uses information from the appropriate CUE file. Besides, Flacon makes it possible to conveniently revise or specify tags both for all tracks at once or for each tag separately."
+
+Authors: Alexander Sokolov, Russia (2012-2019); OS/2 port by Gianfilippo Cimmino, Italy (2015).
+
+2016-01-31: v2.0.1 - Last version for OS/2. Free under LGPL 2.1 license.
+
+Go to the [Flacon website](http://flacon.github.io/) for screenshots, downloads for other OSes and more.
+
 **Mup — Musical Publisher.**
 
 Mup (Musical Publisher) is a little command-line program which reads an ASCII file containing specific directives and gives in output brilliant PostScript files containing musical scores with notes, staffs, clefs, tempo and key signature, with many features and facilities.
