@@ -346,13 +346,27 @@ Author: Nikolay Kolosov, Russia (2006).
 
 Find scsimon-0.0.2.zip (82.8K) in the Hobbes archive: util/disk.
 
+**SHOWFRAG — Display the fragmentation of FAT drives.**
+
+"Showfrag is an OS/2 port of PC Magazine's CHKFRAG. Like CHKFRAG it will display a list of files which are fragmented and return an exit code based on run time switches."
+
+Package contains C source code and compiled binaries for DOS and OS/2.
+
+Authors: originally by Bob Flanders and Michael Holmes for PC Magazine; OS/2 port by Dennis Lang (1992).
+
+1992-02-06: v1.1.
+
+Find showfrag.zip (29.5K) in the Hobbes archive: util/disk.
+
 **SMARTMON — IDE HDD S.M.A.R.T. monitor.**
+
+Package contains source code.
 
 Author: Andrew A. Belov, Russia (2005).
 
 2005-04-10: v1.55.
 
-Find smartmon.zip (39.8K) with source code in the Hobbes archive: util/disk.
+Find smartmon.zip (39.8K) in the Hobbes archive: util/disk.
 
 **SMART Monitoring Tools — S.M.A.R.T. utility toolset.**
 
