@@ -172,6 +172,14 @@ Author: Kenneth A. Kahn for IBM Poughkeepsie N.Y. (1999).
 
 Find bootos2.zip (330.6K) in the Hobbes archive: util/system.
 
+**Disk Label Utility**
+
+Author: Jim Huang (1990).
+
+1990-09-15: v1.00.00b.
+
+Find dlabel.zip (17.6K) in the Hobbes archive: util/disk.
+
 **EMT4PM — Diskette imager.**
 
 EMT4PM is a utility to build disk images and write images to disk.
@@ -267,6 +275,16 @@ Author: John K. Gotwals (1992).
 1992-07-26: v1.0.
 
 Find qformat.zip (17.9K) in the Hobbes archive: util/disk.
+
+**RWTEST**
+
+This program will write and read an ever-growing file to disk (until you stop it) and will compare each character that it reads to the value that it should be. Will give you an error if the data does not match the expected value. For a true test of the drive; you may want to disable lazy-writes and reduce the cache's timeout values down to very low numbers.
+
+Author: Turgut Kalfaoğlu, Turkey (1999).
+
+1999-06-23: Unnumbered release.
+
+Find rwtest.zip (28.9K) in the Hobbes archive: util/disk.
 
 **WRITBOOT — Write a bootblock on a floppy.**
 
