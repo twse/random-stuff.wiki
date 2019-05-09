@@ -114,6 +114,20 @@ Author: Heiko Nitzsche, Germany (2004-2008).
 
 Find del_ea_12.zip (7.5K) in the Hobbes archive: util/file.
 
+**File Phoenix — Recover deleted files.**
+
+"File Phoenix is a data recovery tool which recovers files accidentally erased. Both HPFS and FAT files are supported.
+
+File Phoenix will scan a selected drive and list all files which are possibly recoverable. You can then select one or more files and recover them to another drive. File Phoenix forces you to recover the file to another drive since writing to the original drive may corrupt the data you're trying to recover."
+
+Notes: This program fails on partitions greater than 2Gb or with HPFS 2.3.
+
+Author: Joe DiAdamo, Canada (1997).
+
+1997-01-30: v1.35. Free under IBM EWS license.
+
+Find phenx135.zip (91.3K) in the Hobbes archive: util/disk.
+
 **PM WIPE — Delete files and subdirectories permanently.**
 
 "PM WIPE is an easy-to-use PM program for an unrecoverable deletion of files and subdirectories."
@@ -424,12 +438,14 @@ Author: Ali Onur Cinar, Turkey (1997).
 
 Find butcher2.zip (21.9K) in the Hobbes archive: util/disk.
 
-**HPFSUtil — HPFS drive tester.**
+**LongNameChecker**
 
-"This program is a consolidation of various test programs I put together while investigating the structure of HPFS, with the original purpose of discovering just how much space HPFS takes up for itself, and how that amount correlates with drive size."
+"The main purpose of this utility is to check the long filename of a file. A check is performed to see if the long filename is:
+* Decidedly different from the real name and therefore possibly incorrect
+* A duplicate of the long filename exists in the same directory"
 
-Author: Mike Ruskai (1999).
+Author: Keith Merrington, Netherlands (2015).
 
-1999-11-27: v0.02.
+2015-04-20: v1.0.
 
-Find hpfsut02.zip (57.8K) with source code in the Hobbes archive: util/disk.
+Find LNameChk.zip (74.2K) in the Hobbes archive: util/disk.

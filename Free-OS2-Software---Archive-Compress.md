@@ -1,5 +1,13 @@
 ﻿**Archive Description List (files.bbs) Creators**
 
+**4Desy/2 — 4DOS and 4OS2 description file editor.**
+
+Author: Wolfram Körner, Germany (1994).
+
+1994-12-09: v1.40. Cardware.
+
+Find 4desy140.zip (103.1K) in the Hobbes archive: util/shell.
+
 **4dizzy — Import BBS to 4DOS file descriptions.**
 
 "4dizzy is a utility to import information from ```file_id.diz``` files found in most distributed archives into 4DOS/4OS2 file descriptions. 4DOS/4OS2 stores the description info into a hidden file descript.ion so you may remove any descriptions simply by deleting this file.

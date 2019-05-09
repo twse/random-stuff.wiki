@@ -84,6 +84,14 @@ Authors: Árpád Gereöffy et al. (2000-2019); OS/2 ports by Myung-Hun Ko, South
 
 Go to the [MPlayer website](http://www.mplayerhq.hu/) for compilations for other OSes, screenshots, documentation and more.
 
+**Playlist — Drag-and-drop WAV file jukebox.**
+
+Author: Randall W. Jenkins (1996).
+
+1996-07-03: v1.00. Cardware.
+
+Find playlist.zip (408.3K) in the Hobbes archive: apps/mmedia/jukebox.
+
 **PM123 — Audio player.**
 
 PM123 is a high-quality digital audio player for OS/2.

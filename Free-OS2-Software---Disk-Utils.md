@@ -36,11 +36,13 @@ Find cd2mp3110.zip (27.6K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 **CD2MP3PM — An Interface for CD and WAV to MP3 Conversion.**
 
+Package contains source code.
+
 Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001).
 
 2009-06-04: v1.14b.
 
-Find cd2mp3pm114b.zip (27.6K) with source code in the Hobbes archive: apps/mmedia/cd/grabber.
+Find cd2mp3pm114b.zip (27.6K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 **cdrdao — write CD-R/RW in Disc-At-Once mode.**
 
@@ -126,6 +128,16 @@ Author: Ken Kinoshita / Pretty Pop Software, Japan (1999-2011).
 
 Find PopCD-2_20.zip (938.9K) in the Hobbes archive: util/wps.
 
+**SCSI Audio Dump — Dump data from audio CDs.**
+
+"This program should enable you to dump audio data from your audio CDs with SCSI CDROM drives."
+
+Author: Daniel Dorau, Germany (1997-1998).
+
+1998-07-14: Unnumbered release.
+
+Find sadump98.zip (89.2K) in the Hobbes archive: apps/mmedia/cd/grabber.
+
 **Warp CD-Copy**
 
 Author: Przemysław Dobrowolski, Poland (1999-2000).
@@ -202,6 +214,18 @@ Author: Alfredo Fernández Díaz, Spain (2004).
 
 Find f32blank.zip (16.8K) in the Hobbes archive: util/disk.
 
+**HPFSUtil — HPFS drive tester.**
+
+"This program is a consolidation of various test programs I put together while investigating the structure of HPFS, with the original purpose of discovering just how much space HPFS takes up for itself, and how that amount correlates with drive size."
+
+Package contains source code.
+
+Author: Mike Ruskai (1999).
+
+1999-11-27: v0.02.
+
+Find hpfsut02.zip (57.8K) in the Hobbes archive: util/disk.
+
 **KORT_IMG — Compress DOS images booted on a floppy disk.**
 
 "KORT_IMG converts a large disk image into a smaller one. The program shrinks the length of a bootable image to the total length of all files as mentioned in the directory of the diskette. So it is of vital importance to align the files on the diskette before the disk is converted into an image (VMDISK). No unoccupied clusters must be present between files. It will ruin your image.
@@ -246,7 +270,7 @@ Author: Roland Mayer, Germany (1994).
 
 Find pmdup13.zip (34.6K) in the Hobbes archive: util/disk.
 
-**PMFormat**
+**PMFORMAT**
 
 "PMFORMAT is capable to format all common diskette formats with every usual (and unusual) capacity.
 
@@ -343,6 +367,16 @@ Author: Pete Graszer (1995).
 1995-06-23: v1.3.
 
 Find knowdisk.zip (413.2K) in the Hobbes archive: util/disk.
+
+**PMTreeSize**
+
+"PMTreeSize is a program to determine the tree size of each folder."
+
+Author: Torsten Balle Koefoed / SIRIUS Cybernetics, Denmark (1998).
+
+1998-05-09: v1.00.
+
+Find pmts100.zip (88.7K) in the Hobbes archive: util/disk.
 
 **Safecopy — Data recovery tool.**
 
