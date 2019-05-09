@@ -316,6 +316,16 @@ Author: Pete Graszer (1995).
 
 Find knowdisk.zip (413.2K) in the Hobbes archive: util/disk.
 
+**Safecopy — Data recovery tool.**
+
+"safecopy is a data recovery tool which tries to extract as much data as possible from a problematic (i.e. damaged sectors) source - like floppy drives, hard disk partitions, CDs, tape devices, ..., where other tools like dd would fail due to I/O errors."
+
+Authors: Eric Noack (2005-2012); OS/2 port by Gianfilippo Cimmino, Italy (2014).
+
+2012-03-10: v1.7. Free under GPL 2.0 license.
+
+Go to the [Safecopy website](http://safecopy.sourceforge.net/) for version changes.
+
 **SCSIMON — SCSI HDD monitoring tool.**
 
 "SCSIMON is a simple command line tool to show status for your SCSI HDD. It prints out revision, manufacture date, start/stop count, drive temperature and error counters and log. Along with printing human readable info to stdout, SCSIMON can periodically print formatted info to syslog and existing named pipe, which make it possible to use with WPS pipe-based monitors, such as SysBar/2 or other."
