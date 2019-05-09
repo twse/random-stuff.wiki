@@ -226,17 +226,37 @@ Author: Roland Mayer, Germany (1994).
 
 1994-10-12: v1.03.
 
-Find pmdup13.zip (34.6K) in the Hohbes archive: util/disk.
+Find pmdup13.zip (34.6K) in the Hobbes archive: util/disk.
+
+**PMFormat**
+
+"PMFORMAT is capable to format all common diskette formats with every usual (and unusual) capacity.
+
+The program offers the following features:
+* Simple selection out of 2 drives in standard mode.
+* Selection out of up to 26 drives in enhanced mode.
+* Support of all standard diskette formats (DD, HD, ED) as well as special formats for logical EXTDSKDD-drives.
+* Quick format function. It deletes all system areas of a diskette, but takes all bad sectors into consideration.
+* Exchange boot sector This function allows to exchange the boot sector of the inserted diskette against a new one, which will allow you to start your system off the hard disk without removing the diskette, if this diskette doesn't contain an operating system.
+* Safety warning for non-empty diskettes. This warning may be switched off.
+
+Author: Noller & Breining Software (2000-2015).
+
+2001-02-14: v2.16. Free under 'Modified' BSD License.
+
+Find PMFormat_2-16.zip (79.4K) in the Hobbes archive: util/disk.
 
 **QFormat — Quick floppy formatter.**
 
 "This program will quick format 360KB, 720KB, 1.2MB and 1.44MB diskettes. This program will not format 2.88MB diskettes."
 
+Package contains source code.
+
 Author: John K. Gotwals (1992).
 
 1992-07-26: v1.0.
 
-Find qformat.zip (17.9K) with source code in the Hobbes archive: util/disk.
+Find qformat.zip (17.9K) in the Hobbes archive: util/disk.
 
 **WRITBOOT — Write a bootblock on a floppy.**
 
@@ -323,6 +343,18 @@ Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); or
 2017-04-23: v6.6 r4424 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, source code, mailing list for support and other questions, documentation and more.
+
+**TFile**
+
+"TFile is a utility designed to present file system information in ways that have value to file system maintainers. LAN maintainers or single system users may find this utility helpful in tracking down the largest files on a drive, or the least recently accessed files on a drive.
+
+I wrote this utility so that I could automate the removal of files which haven't been accessed in a certain period of time from a particularly full server disk."
+
+Author: Tom Brown, Canada (1997).
+
+1997-03-01: v1.00. Public Domain.
+
+Find tfile10.zip (290.4K) in the Hobbes archive: util/disk.
 
 **Waste/2 — Calculate space lost to cluster size.**
 
