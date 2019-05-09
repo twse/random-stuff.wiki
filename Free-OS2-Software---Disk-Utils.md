@@ -96,7 +96,7 @@ Go to the [SourceForge project page](https://sourceforge.net/projects/lsdvd) for
 
 **mkhybrid — make ISO9660FS/HFS shared hybrid CD volume.**
 
-"mkhybrid is effectively a pre-mastering program to generate an HFS/ISO9660/JOLIET hybrid filesystem. It is based on mkisofs(1) and will generate a pure ISO9660 filesystem unless the HFS hybrid command line options are given."
+"mkhybrid is effectively a pre-mastering program to generate an HFS/ISO9660/JOLIET hybrid filesystem. It is based on ```mkisofs(1)``` and will generate a pure ISO9660 filesystem unless the HFS hybrid command line options are given."
 
 Authors: James Pearson, UK (1997-1998); OS/2 port by Bohumír Hoření, Czech Republic (1998).
 
@@ -207,6 +207,16 @@ Author: Henk den Adel, Netherlands (1994).
 1994-11-12: Unnumbered release.
 
 Find kort_img.zip (23.7K) in the Hobbes archive: util/disk.
+
+**MEject — Media eject/load program.**
+
+"This small program just eject/load a media in any drive that support this function."
+
+Author: Roger Sennert, Germany (1996).
+
+1996-11-17: v1.0.
+
+Find meject10.zip (16.3K) in the Hobbes archive: util/disk.
 
 **PM Disk Map — Produces a map of all disk drives.**
 
@@ -353,6 +363,24 @@ Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); or
 2017-04-23: v6.6 r4424 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for downloads for recent versions and other OSes, updates, source code, mailing list for support and other questions, documentation and more.
+
+**Spacehog — Hide diskspace above 2G-512b.**
+
+"This PUBLIC DOMAIN program helps you maintain the amount of free space in the specified drive to under 2G-512 Bytes. (Because HPFS allocates space in 512 byte units.) Thus stopping programs using 32-bit signed integer math from seeing space above 2G-512 bytes as negative.
+
+If it can't find the \\SPACEHOG directory in the specified partition, it behaves like a run-of-the-mill freespace reporting utility, albeit it can handle disk partitions up to 999,999,999,999 bytes in size. (see Split000()) It reports the file system type and in the case of LAN drive, the NETBIOS alias name.
+
+If it sees the \\SPACEHOG directory, which you have to create explicitly, it will create dummy files there as needed to maintain the 2G-512 byte freespace ceiling for that disk partition (you may have to run this twice). The dummy files are named with simple integers, from 0 thru 99999999...
+
+If the amount of reserved space needed is less than 2G-512 bytes, it will shrink or expand the size of the \\SPACEHOG\\0 file instead."
+
+Package contains C source code.
+
+Author: Wing F. Yuen (2000).
+
+2000-06-19: v1.07. Public domain.
+
+Find spacehog.zip (56.0K) in the Hobbes archive: util/disk.
 
 **TFile**
 
