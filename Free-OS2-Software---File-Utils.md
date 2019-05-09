@@ -178,6 +178,16 @@ Find rwpc.zip (38.8K) in the Hobbes archive: util/misc.
 
 **File Finders**
 
+**FileSpy — Investigate the type of files, never looking at the filename.**
+
+Package contains docs in English & German.
+
+Author: Walter Koch, Germany (1994-1995).
+
+1996-01-01: Unnumbered release. Cardware.
+
+Find filespy.zip (51.0K) in the Hobbes archive: util/disk.
+
 **FORALL — File finder.**
 
 "FORALL is a file finder which supports extended wildcards and file attributes and timestamps as selection criterias as well as the existence of extended attributes."
