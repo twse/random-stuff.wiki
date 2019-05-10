@@ -22,6 +22,16 @@ Authors: Alexander Sokolov, Russia (2012-2019); OS/2 port by Gianfilippo Cimmino
 
 Go to the [Flacon website](http://flacon.github.io/) for screenshots, downloads for other OSes and more.
 
+**LAME - A high quality MP3 encoder.**
+
+LAME is an educational tool to be used for learning about MP3 encoding. The goal of the LAME project is to improve the psycho acoustics, quality and speed of MP3 encoding.
+
+Authors: Mark Taylor, Michael Cheng et al. (1998-2017); OS/2 ports by Nick Burch (2001); Oliver Cremer, Germany (2013-2018); Myung-Hun Ko, South Korea (2008-2018); Érico Mascarenhas Mendonça, Brazil (2001); [Paul Smedley](https://os2ports.smedley.id.au/), Australia (2003); Alex Strelnikov, Russia (2004-2006); Michael Such, France (2002).
+
+2017-10-13: v3.100. Free under LGPL 2.1 license.
+
+Go to the [LAME website](http://lame.sourceforge.net/) for downloads for other OSes, source code, docs and more.
+
 **Mup — Musical Publisher.**
 
 Mup (Musical Publisher) is a little command-line program which reads an ASCII file containing specific directives and gives in output brilliant PostScript files containing musical scores with notes, staffs, clefs, tempo and key signature, with many features and facilities.
@@ -31,6 +41,18 @@ Authors: [Arkkra Enterprises](http://www.arkkra.com/) (1995-2017); OS/2 port by 
 2015-12-12: v6.4 - Last version for OS/2. Free under 'Modified' BSD License.
 
 Go to the [Mup website](http://www.arkkra.com/) for downloads for other OSes, documentation and more.
+
+**Opus**
+
+Opus is a totally open, royalty-free, highly versatile audio codec. Opus is unmatched for interactive speech and music transmission over the Internet, but is also intended for storage and streaming applications. It is standardized by the Internet Engineering Task Force (IETF) as RFC 6716 which incorporated technology from Skype's SILK codec and Xiph.Org's CELT codec. Opus can be adjusted seamlessly between high and low bitrates, and internally, it transitions between a linear prediction codec at lower bitrates and a transform codec at higher bitrates (as well as a hybrid for a short overlap).
+
+Opus has a very low algorithmic delay (22.5 ms by default), which is a necessity for use as part of a low audio latency communication link, which can permit natural conversation, networked music performances, or lip sync at live events. Packages include Library for developers an tools for decoding/encoding audio files.
+
+Authors: Xiph.org Foundation et al. (2001-2019); OS/2 ports by Gianfilippo Cimmino, Italy (2013); [Takashi Ebisawa](http://bauxite.sakura.ne.jp/software/os2/), Japan (2012); Dave Yeo (2016).
+
+2016-01-13: libopus v1.1.2 - Last version for OS/2. Free under 'Modified' BSD License.
+
+Go to the [Opus website](http://www.opus-codec.org/) for downloads for other OSes, source code, docs and more.
 
 **RxWav — REXX library for wave file editing.**
 
