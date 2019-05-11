@@ -1,12 +1,32 @@
 ﻿**Audio Libraries & Utilities**
 
-**aacgain — Utility to adjust volume of mp3 and aac files.**
+**AACgain — Utility to adjust volume of mp3 and aac files.**
 
 Authors: David Lasker / Altos Design, Inc. (2004-2010); OS/2 port by Gianfilippo Cimmino, Italy (2017).
 
 2010-08-02: v1.9.
 
-Go to the [aacgain website](http://aacgain.altosdesign.com/) for version changes.
+Go to the [AACgain website](http://aacgain.altosdesign.com/) for version changes.
+
+**Agathon**
+
+"The Agathon PM Synth is a simple tool for playing music on OS/2 Warp. It allows you to play music on your sound card by using the PC keyboard as a MIDI keyboard. This is crude, but quite enjoyable for people wanting to experiment without buying a full MIDI keyboard. Songs can be recorded in up to 16 tracks, played back and saved to disk for keeping to a later date.
+
+This is the second beta of Agathon, and adds multichannel record and playback, as well as file I/O to the basic keyboard functionality in the first beta. In addition, some fixes have been made.
+
+The user interface is still very crude, this will hopefully be adressed by the next release. First it will only look right in 1024×768. The program is "usable" in lower resolutions as well, but it won't be a pretty sight.
+
+Usage should be fairly self explanatory, play music using your keyboard, press record to record as you play, press play to play back what you've recorded. You can record up to 16 channels, each with their own instruments.
+
+If ever a sound gets "stuck" press "Stop" to stop all sounds."
+
+Package includes sample files.
+
+Author: Harald Eilertsen, Norway (1997).
+
+1997-05-19: Beta 2.
+
+Find agathon.zip (50.3K) in the Hobbes archive: apps/mmedia/music/midi/keyboard.
 
 **Chord & Chordii — Printing Lyrics with Chords.**
 
@@ -84,6 +104,30 @@ Authors: [Arkkra Enterprises](http://www.arkkra.com/) (1995-2017); OS/2 port by 
 
 Go to the [Mup website](http://www.arkkra.com/) for downloads for other OSes, documentation and more.
 
+**MyMP3 — PM App that edits ID3 Tag of preselected *.mp3 files.**
+
+"The ID3 tag is the binary string, placed at the end of the mp3 file. The string contains the song title, artist, album, year of release, a comment and the genre (once you fill it in). It may be empty (just spaces recorded) or non-existant on some files.  
+
+This program is my small contribution to help make editing & renaming MP3 Files easier; Useful after downloading files, copying files from friends or after grabbing music from your own collection. Use at your own risk and enjoy."
+
+Author: Charles Cohen, Canada (2001).
+
+2001-01-10: Unnumbered release.
+
+Find mymp3.zip (133.4K) in the Hobbes archive: apps/mmedia/sound/util.
+
+**OplID — Detect presence of OPL FM-sound chips.**
+
+"This is a little utility that will identify if and what kind of OPL chip you have on your system. Any OPL chip is assumed to be at port 389."
+
+Package contains a bound executable for OS/2 and DOS.
+
+Author: François D. Ménard, Canada (1994).
+
+1994-06-05: v1.0.
+
+Find oplid.zip (30.8K) in the Hobbes archive: apps/mmedia/sound/util.
+
 **Opus**
 
 Opus is a totally open, royalty-free, highly versatile audio codec. Opus is unmatched for interactive speech and music transmission over the Internet, but is also intended for storage and streaming applications. It is standardized by the Internet Engineering Task Force (IETF) as RFC 6716 which incorporated technology from Skype's SILK codec and Xiph.Org's CELT codec. Opus can be adjusted seamlessly between high and low bitrates, and internally, it transitions between a linear prediction codec at lower bitrates and a transform codec at higher bitrates (as well as a hybrid for a short overlap).
@@ -95,6 +139,26 @@ Authors: Xiph.org Foundation et al. (2001-2019); OS/2 ports by Gianfilippo Cimmi
 2016-01-13: libopus v1.1.2 - Last version for OS/2. Free under 'Modified' BSD License.
 
 Go to the [Opus website](http://www.opus-codec.org/) for downloads for other OSes, source code, docs and more.
+
+**PMPiano**
+
+"Piano is a Presentation Manager application (for OS/2 2.x) that turns your computer into a MIDI controller. In other words, it allows you to play notes on external MIDI sound modules from your computer via a MIDI interface. If you have a sound card with a built-in sound module that is triggered via MIDI notes (such as a Turtle Beech MultiSound or a Roland RAP-10, SCC-1, or other such cards, with appropriate OS/2 driver), then you can play those as well. Piano also allows you to generate many other types of MIDI data such as Volume, Pan, Reverb Level, Chorus Level, Pitch Wheel, Moderation Wheel, AfterTouch (Key Pressure) and Channel Pressure so that if your MIDI sound module supports these codes, you can control the module appropriately."
+
+Author: Jeff Glatt (1994).
+
+1994-01-02: Unnumbered release.
+
+Find pmpiano.zip (31.9K) in the Hobbes archive: apps/mmedia/music/midi/keyboard.
+
+**RxShout**
+
+RxShout is a source client for a streaming server, clone of original shout utility (with some additional features). The purpose of this client is to provide an mp3-stream to a Icecast server.
+
+Author: Andrey Vasilkin, Russia (2007).
+
+2007-08-06: Unnumbered release.
+
+Find rxshout.zip (25.1K) in the Hobbes archive: apps/mmedia/sound.
 
 **RxWav — REXX library for wave file editing.**
 
@@ -149,6 +213,16 @@ Author: Mike Ruskai (1998).
 1998-09-28: v0.99b.
 
 Find wpl0996b.zip (358.2K) in the Hobbes archive: apps/mmedia/sound/util.
+
+**WAVECHK — Checks files for AIFF or WAVE information.**
+
+"WAVECHK is an OS/2 command line utility that checks if a file is an AIFF (Mac digital audio) or WAVE (clone digital audio) file, and if so, prints out audio-related information about the file."
+
+Author: Jeff Glatt (1995).
+
+1995-08-06: v1.1.
+
+Find wavchk.zip (9.1K) in the Hobbes archive: apps/mmedia/sound/util.
 
 **wavmix — Simple command line 44.1khz stereo wav file mixer.**
 
