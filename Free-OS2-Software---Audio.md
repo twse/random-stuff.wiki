@@ -1,5 +1,13 @@
 ﻿**Audio Libraries & Utilities**
 
+**aacgain — Utility to adjust volume of mp3 and aac files.**
+
+Authors: David Lasker / Altos Design, Inc. (2004-2010); OS/2 port by Gianfilippo Cimmino, Italy (2017).
+
+2010-08-02: v1.9.
+
+Go to the [aacgain website](http://aacgain.altosdesign.com/) for version changes.
+
 **Chord & Chordii — Printing Lyrics with Chords.**
 
 **Chord** is a program which converts an ASCII text file containing lyrics and chords for one or more songs into a PostScript file with lyrics and chords typeset in a professional style. **Chordii** is an evoluted version of Chord. It takes a text file with musical chord descriptions and outputs a Postscript file with typesetted music, chords, chord definitions. It can also transpose music and has other facilities.
@@ -22,7 +30,7 @@ Authors: Alexander Sokolov, Russia (2012-2019); OS/2 port by Gianfilippo Cimmino
 
 Go to the [Flacon website](http://flacon.github.io/) for screenshots, downloads for other OSes and more.
 
-**LAME - A high quality MP3 encoder.**
+**LAME — A high quality MP3 encoder.**
 
 LAME is an educational tool to be used for learning about MP3 encoding. The goal of the LAME project is to improve the psycho acoustics, quality and speed of MP3 encoding.
 
@@ -31,6 +39,40 @@ Authors: Mark Taylor, Michael Cheng et al. (1998-2017); OS/2 ports by Nick Burch
 2017-10-13: v3.100. Free under LGPL 2.1 license.
 
 Go to the [LAME website](http://lame.sourceforge.net/) for downloads for other OSes, source code, docs and more.
+
+**MadCast**
+
+"I have mp3-station in our local network and many VBR-encoded mp3-files. I'm very lazy to re-encode it as normal CBR mp3's and this is main reason why I had to write this little program."
+
+Package contains C source code.
+
+Author: Dmitry V. Zakharov, Russia (2002).
+
+2002-06-16: v0.0.1.
+
+Find madcast.zip (23.9K) in the Hobbes archive: apps/mmedia/sound.
+
+**Minta — MP3 information, tagging and listing PM- utility.**
+
+"Minta is an MP3 information, tagging and listing utility for OS/2. It displays information for MP3 audio files, allows adding and removing of ID3-tags (v1.0/v1.1) which provide the ability to store Title, Artist, Album etc. with the file and are used by many MP3 players and can output all files with (user selectable parts of) their info to listfiles.
+
+Minta allows easy editing of multiple files, either one by one or all at once. Among its various features, the program provides an easy-to-use PM interface, WPS support and a broad range of configuration options."
+
+Package contains source code.
+
+Author: [Thorsten Thielen](http://www.c2226.de/), Germany (1998-2003).
+
+2003-01-12: v2.52. Free under GPL 2.0 license.
+
+Find minta252.zip (720.9K) in the Hobbes archive: apps/mmedia/sound/util or download it from the author's site.
+
+**mp3asm — MP3 file tester/assembler.**
+
+Authors: Oliver Fromme, Germany (1997); OS/2 port by Oleg Titov, Russia (1997).
+
+1997-10-05: v0.1.
+
+Find mp3asm01.zip (30.8K) in the Hobbes archive: apps/mmedia/sound/util.
 
 **Mup — Musical Publisher.**
 
@@ -65,6 +107,26 @@ Author: Giorgio Vicario, Italy (1999-2000). Free under GPL 2.0 license.
 Downloads available in the Hobbes archive in dev/rexx
 * Library - rxwav.zip (73.1K)
 * Source code - rxwavsrc.zip (40.3K)
+
+**SoX — Sound eXchange.**
+
+"SoX is the Swiss Army Knife of sound processing utilities. It can convert audio files to other popular audio file types and also apply sound effects and filters during the conversion."
+
+Authors: Lance Norskog et al. (1991-2015); OS/2 ports by Chris Bagwell (1998-2004), Stefan A. Deutscher (2006), Mentore Siesto, Italy (2011), Michel Such, France (2000).
+
+2008-11-09: v14.2.0 - Last version for OS/2. Free under GPL 2.0 and LGPL 2.1 licenses.
+
+Go to the [SoX website](http://sox.sourceforge.net/) for features, docs, mailing list and more.
+
+**VoiX — Voice suppressor.**
+
+VoiX is an open-source vocal elimination program written in ANSI C. It can reduce the vocal track from a stereo song. This program is based on the dsp_centercut plugin.
+
+Author: Zhichao Zhang, China (2006-2008); OS/2 port by Mentore Siesto (2011).
+
+2008-09-19: v1.0.0β5.
+
+Go to the [VoiX website](http://vocaleliminator.sourceforge.net/) for a screenshot and sample song.
 
 ***
 
