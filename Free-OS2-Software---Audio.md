@@ -148,6 +148,22 @@ Authors: [VideoLAN](http://www.videolan.org/) et al. (1996-2019), OS/2 port by M
 
 Go to the [VLC website](http://www.videolan.org/vlc) for downloads for other OSes, screenshots, source code, wiki and more.
 
+**WarpAMP**
+
+Author: SDG (1998).
+
+1998-03-27: v4.0β.
+
+Find wamp_b4.zip (292.7K) in the Hobbes archive: apps/mmedia/sound/players.
+
+**z!**
+
+Author: Thomas Fotherby (2000-2002).
+
+2002-09-26: v2.0β.
+
+Find z-ogg-b2.zip (196.7K) in the Hobbes archive: apps/mmedia/sound/players.
+
 ***
 
 **Interactive & Command Line Audio CD Players**
