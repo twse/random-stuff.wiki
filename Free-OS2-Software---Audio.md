@@ -118,6 +118,14 @@ Authors: Lance Norskog et al. (1991-2015); OS/2 ports by Chris Bagwell (1998-200
 
 Go to the [SoX website](http://sox.sourceforge.net/) for features, docs, mailing list and more.
 
+**TagTool — Play around with ID3 v1 Tags in .mp3s.**
+
+Author: Richard Röjfors, Sweden (1998).
+
+1998-09-20: v1.0.
+
+Find tagtoolv1.zip (10.6K) in the Hobbes archive: apps/mmedia/sound/util.
+
 **VoiX — Voice suppressor.**
 
 VoiX is an open-source vocal elimination program written in ANSI C. It can reduce the vocal track from a stereo song. This program is based on the dsp_centercut plugin.
@@ -127,6 +135,32 @@ Author: Zhichao Zhang, China (2006-2008); OS/2 port by Mentore Siesto (2011).
 2008-09-19: v1.0.0β5.
 
 Go to the [VoiX website](http://vocaleliminator.sourceforge.net/) for a screenshot and sample song.
+
+**WarpAMP Playlist Editor**
+
+"This program was written to facilitate the editing and creation of playlist files for the WarpAMP MPEG audio player program, which only uses the standard file dialog for adding files.
+
+It's not particularly fancy, but it should be easier to use than what WarpAMP itself provides."
+
+Package contains DrDialog source code.
+
+Author: Mike Ruskai (1998).
+
+1998-09-28: v0.99b.
+
+Find wpl0996b.zip (358.2K) in the Hobbes archive: apps/mmedia/sound/util.
+
+**wavmix — Simple command line 44.1khz stereo wav file mixer.**
+
+"WavMix is a small utility that I wrote to "mix" large 44.1khz stereo .wav files."
+
+Package contains source code.
+
+Author: Terry Fry (1999).
+
+1999-01-03: v1.1.
+
+Find wavmix11.zip (35.1K) in the Hobbes archive: apps/mmedia/sound/util.
 
 ***
 
