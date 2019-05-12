@@ -324,6 +324,18 @@ Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2017); [Marce
 
 See [here](http://maazl.de/project/pm123/index.html) or [here](http://www.5nets.ru/pm123.html) for download links.
 
+**PMaud**
+
+"This is PMaud. It's the world's simplest Presentation Manager program. It simply takes a command line of a file (or several files), and plays them all. No windows. No buttons. No overhead or extra mouse clicks."
+
+Package contains C source code.
+
+Author: Ryan C. Gordon (1996).
+
+1996-04-24: v1.1.
+
+Find pmaud11.zip (11.4K) in the Hobbes archive: apps/mmedia/jukebox.
+
 **SMPlayer — Audio player capable of playing videos.**
 
 "SMPlayer is a free media player for Windows and Linux with **built-in codecs** that can play virtually all video and audio formats. It doesn't need any external codecs. Just install SMPlayer and you'll be able to play all formats without the hassle to find and install codec packs.
