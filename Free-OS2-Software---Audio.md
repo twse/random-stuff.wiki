@@ -104,7 +104,7 @@ Authors: [Arkkra Enterprises](http://www.arkkra.com/) (1995-2017); OS/2 port by 
 
 Go to the [Mup website](http://www.arkkra.com/) for downloads for other OSes, documentation and more.
 
-**MyMP3 — PM App that edits ID3 Tag of preselected *.mp3 files.**
+**MyMP3 — PM App that edits ID3 Tag of preselected .mp3 files.**
 
 "The ID3 tag is the binary string, placed at the end of the mp3 file. The string contains the song title, artist, album, year of release, a comment and the genre (once you fill it in). It may be empty (just spaces recorded) or non-existant on some files.  
 
@@ -189,6 +189,18 @@ Author: Richard Röjfors, Sweden (1998).
 1998-09-20: v1.0.
 
 Find tagtoolv1.zip (10.6K) in the Hobbes archive: apps/mmedia/sound/util.
+
+**TiMidity++**
+
+"TiMidity++ is a software synthesizer. It can play MIDI files by converting them into PCM waveform data; give it a MIDI data along with digital instrument data files, then it synthesizes them in real-time, and plays. It can not only play sounds, but also can save the generated waveforms into hard disks as various audio file formats."
+
+Package contains docs in English & Japanese.
+
+Authors: originally by Tuukka Toivonen, Finland (1995); maintained by Masanao Izumo, Japan et al. (1997-2007); OS/2 port by Darwin O'Connor (2002).
+
+2004-04-26: v2.13.0. Free under GPL 2.0 license.
+
+Go to the [TiMidity++ website](http://timidity.sourceforge.net/) for downloads for other OSes, screenshots and more.
 
 **VoiX — Voice suppressor.**
 
