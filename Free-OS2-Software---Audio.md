@@ -28,6 +28,16 @@ Author: Harald Eilertsen, Norway (1997).
 
 Find agathon.zip (50.3K) in the Hobbes archive: apps/mmedia/music/midi/keyboard.
 
+**Aiff2Wav**
+
+"Aiff2Wav is an OS/2 Presentation Manager program that converts AIFF (Audio Interchange Format) files (used on macOS) to WAVE format (used on clones)."
+
+Author: Jeff Glatt (1995).
+
+1995-09-01: v1.0.
+
+Find aiff2wav.zip (32.6K) in the Hobbes archive: apps/mmedia/sound/convert.
+
 **Chord & Chordii — Printing Lyrics with Chords.**
 
 **Chord** is a program which converts an ASCII text file containing lyrics and chords for one or more songs into a PostScript file with lyrics and chords typeset in a professional style. **Chordii** is an evoluted version of Chord. It takes a text file with musical chord descriptions and outputs a Postscript file with typesetted music, chords, chord definitions. It can also transpose music and has other facilities.
@@ -164,9 +174,9 @@ Find rxshout.zip (25.1K) in the Hobbes archive: apps/mmedia/sound.
 
 "RxWav library is a set of functions that allow to manipulate RIFF wave audio files, i.e. changing volume level, applying filters, merging different files, etc."
 
-Author: Giorgio Vicario, Italy (1999-2000). Free under GPL 2.0 license.
+Author: Giorgio Vicario, Italy (1999-2000).
 
-2003-01-22: v0.11 beta.
+2003-01-22: v0.11 beta. Free under GPL 2.0 license.
 
 Downloads available in the Hobbes archive in dev/rexx
 * Library - rxwav.zip (73.1K)
@@ -206,7 +216,7 @@ Go to the [TiMidity++ website](http://timidity.sourceforge.net/) for downloads f
 
 VoiX is an open-source vocal elimination program written in ANSI C. It can reduce the vocal track from a stereo song. This program is based on the dsp_centercut plugin.
 
-Author: Zhichao Zhang, China (2006-2008); OS/2 port by Mentore Siesto (2011).
+Authors: Zhichao Zhang, China (2006-2008); OS/2 port by Mentore Siesto (2011).
 
 2008-09-19: v1.0.0β5.
 
@@ -261,6 +271,14 @@ Author: Kevin Langman, Canada (1998-2001).
 2001-08-14: v1.00.
 
 Find audc100.zip (116.7K) in the Hobbes archive: apps/media/jukebox.
+
+**LB Real Audio Player**
+
+Author: OS/2 port by Lesha Bogdanow, Russia (1999).
+
+1999-04-23: v0.02.
+
+Find lbraplay002a.zip (118.5K) in the Hobbes archive: apps/mmedia/sound/players.
 
 **mpg123 — Fast console MPEG Audio Player and decoder library**
 
