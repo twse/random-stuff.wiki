@@ -1,5 +1,15 @@
 ﻿**Audio Libraries & Utilities**
 
+**724mix**
+
+"724mix is a simple mixer with a textmode interface for YMF724-based sound cards. It also supports YMF724-compatible chips such as YMF740, YMF744 and YMF754. This mixer works in aggressive mode only - sets are constantly resent to a hardware audio codec of the sound card. You can choose the delay between sendings by changing 'Resend delay' parameter in sets of 724mix. A bigger delay provide a lower cpu usage, but may way to longer periods of a wrong sound level. The default delay is 100 msecs. 724mix can switch some AC'97 compatible features such as 'Mono to Stereo' (Simulated Stereo), 'Bass Boost' (Loudness), '3D Mode' (3D Stereo Enhancement) in case if an audio codec of the sound card supports this features. Else messages 'Not supported by the CODEC' or 'No 3D Stereo Enhancement' will be written."
+
+Author: Anton Malykh, Russia (2000-2001).
+
+2001-02-15: v0.2.
+
+Find 724mix20.zip (33.2K) in the Hobbes archive: apps/mmedia/util/mixers.
+
 **AACgain — Utility to adjust volume of mp3 and aac files.**
 
 Authors: David Lasker / Altos Design, Inc. (2004-2010); OS/2 port by Gianfilippo Cimmino, Italy (2017).
@@ -48,6 +58,14 @@ Authors: original Chord by Martin Leclerc and Mario Dorion (1992-2009); Chordii 
 
 Go to the [Chordii website](https://www.vromans.org/johan/projects/Chordii/index.html) for docs, changes from other versions and more. See also the [Project Page](https://sourceforge.net/projects/chordii) at SourceForge for downloads.
 
+**ESS Audio Mixer**
+
+Author: Oleg Deribas, Russia (1997).
+
+1997-04-10: v1.3.
+
+Find essmix13.zip (55.3K) in the Hobbes archive: apps/mmedia/util/mixers.
+
 **Flacon — Audio File Encoder.**
 
 "Flacon extracts individual tracks from one big audio file containing the entire album of music and saves them as separate audio files.
@@ -59,6 +77,16 @@ Authors: Alexander Sokolov, Russia (2012-2019); OS/2 port by Gianfilippo Cimmino
 2016-01-31: v2.0.1 - Last version for OS/2. Free under LGPL 2.1 license.
 
 Go to the [Flacon website](http://flacon.github.io/) for screenshots, downloads for other OSes and more.
+
+**Gravis Ultrasound Mixer**
+
+"This is a simple line mixer for the Gravis Ultrasound. It allows the user to enable and disable the input and output lines on their Ultrasound card. It requires OS/2 2.x (with Presentation Manager installed) to run."
+
+Author: Robert Turner, Canada (1994).
+
+1994-04-06: v1.1.
+
+Find gusmix11.zip (25.6K) in the Hobbes archive: apps/mmedia/util/mixers.
 
 **LAME — A high quality MP3 encoder.**
 
@@ -81,6 +109,14 @@ Author: Dmitry V. Zakharov, Russia (2002).
 2002-06-16: v0.0.1.
 
 Find madcast.zip (23.9K) in the Hobbes archive: apps/mmedia/sound.
+
+**Master Volume Direct Set Utility**
+
+Author: TEAM MMOS/2 TOKYO Multimedia Communications!, Japan (1996-2001).
+
+2000-06-26: v1.0.0.
+
+Find mvoldpm.zip (22.8K) in the Hobbes archive: apps/mmedia/util/mixers.
 
 **Minta — MP3 information, tagging and listing PM- utility.**
 
@@ -150,6 +186,14 @@ Authors: Xiph.org Foundation et al. (2001-2019); OS/2 ports by Gianfilippo Cimmi
 
 Go to the [Opus website](http://www.opus-codec.org/) for downloads for other OSes, source code, docs and more.
 
+**PMMixer**
+
+Author: Jeroen Hoppenbrouwers, Netherlands (1994).
+
+1994-01-30: v2.0.
+
+Find pmmixer.zip (35.4K) in the Hobbes archive: apps/mmedia/util/mixers.
+
 **PMPiano**
 
 "Piano is a Presentation Manager application (for OS/2 2.x) that turns your computer into a MIDI controller. In other words, it allows you to play notes on external MIDI sound modules from your computer via a MIDI interface. If you have a sound card with a built-in sound module that is triggered via MIDI notes (such as a Turtle Beech MultiSound or a Roland RAP-10, SCC-1, or other such cards, with appropriate OS/2 driver), then you can play those as well. Piano also allows you to generate many other types of MIDI data such as Volume, Pan, Reverb Level, Chorus Level, Pitch Wheel, Moderation Wheel, AfterTouch (Key Pressure) and Channel Pressure so that if your MIDI sound module supports these codes, you can control the module appropriately."
@@ -159,6 +203,36 @@ Author: Jeff Glatt (1994).
 1994-01-02: Unnumbered release.
 
 Find pmpiano.zip (31.9K) in the Hobbes archive: apps/mmedia/music/midi/keyboard.
+
+**PM Radio**
+
+Package contains C source code.
+
+Author: Stephen Loomis (1996).
+
+1996-10-28: v1.1. Free under GPL 2.0 license.
+
+Find pmradio.zip (192.1K) in the Hobbes archive: apps/mmedia/misc.
+
+**PMUniMix**
+
+Author: David W. Parsons, Germany (2015-2017).
+
+2017-06-13: v0.82.
+
+Find PMUniMix-bin-0_82.zip (209.4K) in the Hobbes archive: apps/mmedia/util/mixers.
+
+**rxRTCtrl**
+
+"**rxRTCtrl** ver. 2.0 - is a REXX-callable DLL providing access to the AIMS RadioTrack FM radio card for OS/2 Warp 3 and later REXX programs."
+
+Package contains sample REXX command files.
+
+Authors: Armin Schwarz and Nicky Morrow (1998).
+
+1998-12-21: v2.0.
+
+Find rxrtctrl.zip (69.4K) in the Hobbes archive: apps/mmedia/misc.
 
 **RxShout**
 
@@ -181,6 +255,16 @@ Author: Giorgio Vicario, Italy (1999-2000).
 Downloads available in the Hobbes archive in dev/rexx
 * Library - rxwav.zip (73.1K)
 * Source code - rxwavsrc.zip (40.3K)
+
+**SBPMIX**
+
+Package contains C source code & docs in Dutch.
+
+Author: Gerard Gerritsen, Netherlands (1997).
+
+1997-01-18: v0.99b.
+
+Find sbpm2099.zip (18.0K) in the Hobbes archive: apps/mmedia/util/mixers.
 
 **SoX — Sound eXchange.**
 
