@@ -224,7 +224,7 @@ Find PMUniMix-bin-0_82.zip (209.4K) in the Hobbes archive: apps/mmedia/util/mixe
 
 **rxRTCtrl**
 
-"**rxRTCtrl** ver. 2.0 - is a REXX-callable DLL providing access to the AIMS RadioTrack FM radio card for OS/2 Warp 3 and later REXX programs."
+"**rxRTCtrl** is a REXX-callable DLL providing access to the AIMS RadioTrack FM radio card for OS/2 Warp 3 and later REXX programs."
 
 Package contains sample REXX command files.
 
@@ -265,6 +265,14 @@ Author: Gerard Gerritsen, Netherlands (1997).
 1997-01-18: v0.99b.
 
 Find sbpm2099.zip (18.0K) in the Hobbes archive: apps/mmedia/util/mixers.
+
+**Sound Scheme Editor**
+
+Author: Travis Watford (1996).
+
+1997-02-08: v1.6.
+
+Find sound16.zip (64.0K) in the Hobbes archive: apps/mmedia/scheme.
 
 **SoX — Sound eXchange.**
 
