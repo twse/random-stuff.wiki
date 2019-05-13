@@ -1,6 +1,6 @@
 ﻿**Audio Libraries & Utilities**
 
-**724mix**
+**724mix — Simple mixer with text interface for YMF724 sound cards.**
 
 "724mix is a simple mixer with a textmode interface for YMF724-based sound cards. It also supports YMF724-compatible chips such as YMF740, YMF744 and YMF754. This mixer works in aggressive mode only - sets are constantly resent to a hardware audio codec of the sound card. You can choose the delay between sendings by changing 'Resend delay' parameter in sets of 724mix. A bigger delay provide a lower cpu usage, but may way to longer periods of a wrong sound level. The default delay is 100 msecs. 724mix can switch some AC'97 compatible features such as 'Mono to Stereo' (Simulated Stereo), 'Bass Boost' (Loudness), '3D Mode' (3D Stereo Enhancement) in case if an audio codec of the sound card supports this features. Else messages 'Not supported by the CODEC' or 'No 3D Stereo Enhancement' will be written."
 
@@ -100,7 +100,7 @@ Go to the [LAME website](http://lame.sourceforge.net/) for downloads for other O
 
 **MadCast**
 
-"I have mp3-station in our local network and many VBR-encoded mp3-files. I'm very lazy to re-encode it as normal CBR mp3's and this is main reason why I had to write this little program."
+"I have MP3 station in our local network and many VBR-encoded MP3 files. I'm very lazy to re-encode it as normal CBR mp3's and this is main reason why I had to write this little program."
 
 Package contains C source code.
 
