@@ -60,11 +60,11 @@ Find beediff19-os2.zip (237.5 KB) in the Hobbes archive: util/file.
 
 **cmp**
 
-"The cmp utility compares two files of any type and writes the results to the standard output."
+"The ```cmp``` utility compares two files of any type and writes the results to the standard output."
 
 Authors: The Regents of the University of California (1987-1993); OS/2 port by Yuri Baranov, Russia (2001).
 
-2001-03-13: Unnumbered release. Free under 'Modified' BSD with advertising clause and GPL 2.0 licenses.
+2001-03-13: Unnumbered release. Free under 'Original' BSD and GPL 2.0 licenses.
 
 Find cmp.zip (64.8 KB) in the Hobbes archive: util/file.
 
@@ -210,21 +210,25 @@ Find hexfindo.zip (27.3 KB) in the Hobbes archive: util/file.
 
 "This program is a kind of GREP utility. You can enjoy the world of KWIC !"
 
+Package contains docs in Japanese.
+
 Author: Takashi Hamaguchi, Japan (1997-1998).
 
 1998-10-23: v1.11.
 
-Find kkc2e111.zip (83.5 KB) with Japanese documentation in the Hobbes archive: util/file.
+Find kkc2e111.zip (83.5K) in the Hobbes archive: util/file.
 
 **Rh**
 
 "Rh makes the job of finding files easier by allowing the user to enter real C expressions. This notation is much easier to master than the notation used by the ```find(1)``` command, because most Unix users already know C. In addition to being easier to use than ```find(1)```, rh expressions can be used to select the desired files."
 
+Package contains source code.
+
 Authors: Ken Stauffer / University of Calgary, Canada; OS/2 port by Kai-Uwe Rommel, Germany (1990).
 
 1990-02-13: v2.0.
 
-Find rh2os2.zip (59.5 KB) with source code in the Hobbes archive: util/disk.
+Find rh2os2.zip (59.5K) in the Hobbes archive: util/disk.
 
 **Searchraw — Searches raw disk for character strings. Maybe of use in data recovery situations!**
 
@@ -278,7 +282,7 @@ Find whereis.zip (35.0 KB) in the Hobbes archive: util/disk.
 
 **ReplText/2**
 
-"ReplText simply replaces all occurrences of one string pattern within a file with another string pattern. It ain't grep!"
+"ReplText simply replaces all occurences of one string pattern within a file with another string pattern. It ain't grep!"
 
 Author: Robert Schroeder (1999).
 
@@ -298,11 +302,13 @@ Find rxmulch2.zip (41.7 KB) in the Hobbes archive: dev/rexx.
 
 **strrpl — Goes thru the specified files and replaces strings therein.**
 
+Package contains source code.
+
 Author: Ulrich Möller, Germany (1998).
 
 1998-12-28: v0.84. Free under GPL 2.0 license.
 
-Find strrpl004.zip (30.2 KB) with source code in the Hobbes archive: util/file.
+Find strrpl004.zip (30.2K) in the Hobbes archive: util/file.
 
 ***
 
