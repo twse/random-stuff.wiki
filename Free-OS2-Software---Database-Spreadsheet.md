@@ -8,7 +8,7 @@
 
 "'DB2Edit/2' is a kind of 'Swiss Army Knife' for DB2-databases in OS/2.
 
-'DB2Edit/2' shows table-strutures and contents. In addition you can modify table contents (columns data)."
+'DB2Edit/2' shows table-structures and contents. In addition you can modify table contents (columns data)."
 
 Package contains docs in English & German.
 
@@ -93,6 +93,20 @@ Find xbin21.zip (88.1K) with source code in the Hobbes archive: util/archiver.
 ***
 
 **General Purpose Database Programs**
+
+**REXXGDB2 — REXX API for DB2/2.**
+
+"REXXGDB2.DLL is a library of REXX functions for IBM OS/2 (WARP) that allow REXX programs to manipulate data in IBM Database 2 for OS/2 (DB2/2) database tables through SQL statements.
+
+These REXX functions are designed to perform some SQL-specific tasks, rather than as a common REXX DB2/2 API for all SQL statements like IBM's SQLEXEC (which is included with each copy of IBM DB2/2).
+
+The design allows the REXX functions to use static SQL (when they were built) and to be fine-tuned separately which make them overall faster compared to SQLEXEC."
+
+Author: Simon Husin / Global Automation Co. (1995-1997).
+
+1997-08-10: v1.30.
+
+Find rexxgdb2.zip (131.8K) in the Hobbes archive: dev/rexx.
 
 ***
 
