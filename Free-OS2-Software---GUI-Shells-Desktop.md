@@ -447,7 +447,9 @@ Authors: Daniele Vistalli, Italy (1997-1998); maintained by Gianfilippo Cimmino,
 
 1998-12-27: v1.6. Free under GPL 2.0 license.
 
-Find vclassed16.zip (44.1 KB) - program or VClassed_src_1-6.zip (45.9 KB) - source code in the Hobbes archive: util/wps.
+Downloads available in the Hobbes archive in util/wps
+* Program - vclassed16.zip (44.1K)
+* Source code - VClassed_src_1-6.zip (45.9K)
 
 **Warp Enhancer**
 
@@ -456,6 +458,18 @@ Author: Achim Hasenmüller for InnoTek Systemberatung GmbH (1996-1997).
 1997-07-25: v0.25 pre-release.
 
 Find we025.zip (144.7 KB) in the Hobbes archive: util/wps.
+
+**WarpGlobe — Add globe to your desktop.**
+
+"WARPGLOBE is a program that puts an earthglobe on the desktop, and paints the cities with some OS/2 users. It also paints in real time the light and dark zones produced by the sun. Of course, the user can select which part of the earth wants to see. The refresh interval can be selected by the user. This program is similar to another one for Linux, but this is prettier :-)"
+
+Package contains docs in English, Spanish & Galician.
+
+Author: [Sergio Costas Rodríguez](http://www.rastersoft.com/) / Raster Software, Spain (1996-1999).
+
+1999-11-19: v1.2. Free under GPL 2.0 license.
+
+Go to the WarpGlobe website, [in English](http://www.rastersoft.com/programas/globe.html) / [en Español](http://www.rastersoft.com/programas/globe_es.html) for version history, source code and download links.
 
 **WPS Class Manager**
 
