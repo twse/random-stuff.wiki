@@ -28,6 +28,36 @@ Authors: Jim Jozwiak (1996-2018); OS/2 port by Michele Della Guardia, Italy (200
 
 **Genealogy**
 
+**Fitsblink**
+
+"Fitsblink is a program for FITS image viewing, blinking, extracting of star lists and doing astrometry. It runs on Unix and OS/2 computers with X Windows graphics and was developed on HPUX (version 1.x) and Linux operating systems (version 2.x).
+
+Authors: Jure Skvarč, Slovenia (1998-1999); OS/2 port by Duncan Munro, Canada (1999).
+
+1998-12-20: v2.2.
+
+Find fblink224.zip (1.7M) in the Hobbes archive: apps/science/astro.
+
+**NOCTIS**
+
+"NOCTIS is a program for astronomical data processing. The program features an optimized FITS format images viewer with photometrical capabilities, and also allows astronomical catalogs reading for charts creation. To allow the user to gain the experience in using NOCTIS are also included into the package some images and a star catalog."
+
+Author: Andrea Di Paola, Italy (2000).
+
+2000-07-23: v1.00.
+
+Find noctis100.zip (893.9K) as a WarpIN package in the Hobbes archive: apps/science/astro.
+
+**XEphem — Astronomical ephemeris program and successor to Ephem.**
+
+"XEphem is an interactive astronomical ephemeris program for X Windows systems. It provides many graphical views as well as quantitative heliocentric, geocentric and topocentric information for Earth satellites, solar system and celestial objects."
+
+Authors: Elwood Charles Downey (1990-2015); OS/2 port by John C. Peterson (1995).
+
+2001-10-13: v3.5 - Last version for OS/2.
+
+Go to the [XEphem website](http://www.clearskyinstitute.com/xephem/xephem.html) for version history, downloads, forums, questions and more.
+
 ***
 
 **Science, Engineering, Technology**
