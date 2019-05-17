@@ -122,6 +122,16 @@ Author: Ivar E. Høsteng, Norway (1993).
 
 Find pmswitch.zip (12.8 KB) in the Hobbes archive: util/wps.
 
+**SwitchMaster — Switch list utility.**
+
+"SwitchMaster is a small utility that allows the user to control which tasks should/shouldn't be seen in the OS/2 Window List (CTRL+ESC), Jump Sequence (ALT+ESC), or both."
+
+Author: Wes Santee, Canada (1995).
+
+1995-05-23: v0.94. Emailware.
+
+Find swmst094.zip (14.1K) in the Hobbes archive: apps/misc.
+
 ***
 
 **Text-Based Shells**
