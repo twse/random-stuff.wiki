@@ -94,6 +94,16 @@ Find xbin21.zip (88.1K) with source code in the Hobbes archive: util/archiver.
 
 **General Purpose Database Programs**
 
+**CdFly — CD/DVD collection manager based on SQLite3.**
+
+"CdFly is a CD collection manager written in C++ using Qt4 and storing its data in a SQLite3 database."
+
+Authors: Massimiliano Torromeo, Italy (2005-2006); OS/2 port by Gianfilippo Cimmino, Italy (2011).
+
+2006-10-19: v0.3. Free under GPL 2.0 license.
+
+Find cdfly0_3.zip (249.3K) in the Hobbes archive: apps/database.
+
 **REXXGDB2 — REXX API for DB2/2.**
 
 "REXXGDB2.DLL is a library of REXX functions for IBM OS/2 (WARP) that allow REXX programs to manipulate data in IBM Database 2 for OS/2 (DB2/2) database tables through SQL statements.
@@ -107,6 +117,18 @@ Author: Simon Husin / Global Automation Co. (1995-1997).
 1997-08-10: v1.30.
 
 Find rexxgdb2.zip (131.8K) in the Hobbes archive: dev/rexx.
+
+**Rexx/SQL — A Rexx interface to SQL databases.**
+
+"Rexx/SQL provides Rexx programmers with a consistent, simple, yet powerful interface to SQL databases. Multiple connections to different databases from different vendors can be made in the one Rexx program. Multiple statements can be open on each database connection at the one time.
+
+Databases supported by Rexx/SQL include Oracle, DB2, MySQL, and SQLite. Rexx/SQL also supports access to ODBC datasources. This means that you can use Rexx/SQL to access databases such as SQL Server and Access, as well as other products such as Excel."
+
+Author: [Mark Hessling](http://www.rexx.org/), Australia (1995-2006).
+
+2012-10-28: v2.6 b3. Free under LGPL 2.0 license.
+
+Go to the [SourceForge project page for Rexx/SQL](https://sourceforge.net/projects/rexxsql/) for downloads for supported databases or the [Rexx/SQL website](http://rexxsql.sourceforge.net/) for docs.
 
 ***
 
