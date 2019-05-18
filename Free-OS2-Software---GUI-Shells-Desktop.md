@@ -215,7 +215,7 @@ Authors: Henk Kelder, Netherlands (1992); maintained by Andy Willis, Lewis G Ros
 
 2013-03-25: v2.1.2.
 
-Fino assoed212.zip (310.6 KB) with source code in the Hobbes archive: util/system.
+Find assoed212.zip (310.6K) with source code in the Hobbes archive: util/system.
 
 **Bubblepad**
 
@@ -247,15 +247,27 @@ Author: Matt Schellhaas (1996).
 
 Find chgct21a.zip (303.6 KB) with source code in the Hobbes archive: util/wps.
 
+**CLASSEDI**
+
+Package contains Visual REXX source code.
+
+Author: Filippo Sartori, Italy (1993).
+
+1993-10-01: v1.01.
+
+Find classedi.zip (276.5K) in the Hobbes archive: dev/rexx.
+
 **DeRegisterer — Remove WPS classes.**
 
 "DeRegisterer is the result of installing BonusPak from OS/2 Warp 3.0 on my computer. I was a bit annoyed that it is so difficult to remove the WPS classes from the system, so I wrote this program. It's very simple, it uses the ```WinDeRegisterObjectClass()``` API to do its work. It doesn't destroy any Objects derived from the deleted class or delete the corresponding dll, so you have to do it on your own."
+
+Package contains source code.
 
 Author: Jens Glathe, Germany (1995).
 
 1995-02-09: v0.4. Free under GPL 3.0 license.
 
-Find DeRegisterer_0-4.zip (289.7 KB) with source code in the Hobbes archive: util/wps.
+Find DeRegisterer_0-4.zip (289.7K) in the Hobbes archive: util/wps.
 
 **Edge Effects — Display marquee-style lights on your desktop.**
 
@@ -291,11 +303,13 @@ The Nice-OS/2 Enhancer adds new features to the OS/2 operating system. Using thi
 * hold "Num Lock" always "ON" or "OFF"
 * and more, more, more...
 
+Package contains source code.
+
 Author: [Sergey Posokhov](http://www.r-5.org/books/computers/), Russia (1997-2017).
 
 2017-02-09: v5.7.1. Free under 'Modified' BSD License.
 
-Find nice-os2-v571.zip (1.6 MB) with source code in the Hobbes archive: util/wps.
+Find nice-os2-v571.zip (1.6 MB) in the Hobbes archive: util/wps.
 
 **NPS WPS Enhancer**
 
