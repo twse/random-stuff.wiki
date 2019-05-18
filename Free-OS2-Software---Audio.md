@@ -274,7 +274,7 @@ Author: Travis Watford (1996).
 
 Find sound16.zip (64.0K) in the Hobbes archive: apps/mmedia/scheme.
 
-**SoX — Sound eXchange.**
+**SoX (Sound eXchange)**
 
 "SoX is the Swiss Army Knife of sound processing utilities. It can convert audio files to other popular audio file types and also apply sound effects and filters during the conversion."
 
@@ -291,6 +291,16 @@ Author: Richard Röjfors, Sweden (1998).
 1998-09-20: v1.0.
 
 Find tagtoolv1.zip (10.6K) in the Hobbes archive: apps/mmedia/sound/util.
+
+**The Warped Wave Editor**
+
+"This is a work-in-progress version of a new audio file editor for OS/2 and eComStation systems. It should be able to read and write the formats supported by OS/2 natively, and you should be able to make simple editation on those files."
+
+Author: Doodle, Hungary (2004-2006).
+
+2006-03-15: v0.78.
+
+Find wawe_078.zip (1.3M) in the Hobbes archive: apps/mmedia.
 
 **TiMidity++**
 
