@@ -42,6 +42,14 @@ Author: Alexander Kryzhanovsky, Russia (1998).
 
 Find dbffg04b.zip (144.3K) in the Hobbes archive: apps/database.
 
+**Deck Swabber — Software manager.**
+
+Author: Davy Jones Software Locker (1994).
+
+1994-08-12: v1.10.
+
+Find ds110.zip (88.9K) in the Hobbes archive: apps/database.
+
 ***
 
 **Data File Format Converters**
@@ -94,7 +102,7 @@ Find xbin21.zip (88.1K) with source code in the Hobbes archive: util/archiver.
 
 **General Purpose Database Programs**
 
-**CdFly — CD/DVD collection manager based on SQLite3.**
+**CdFly — SQLite3 CD/DVD collection manager.**
 
 "CdFly is a CD collection manager written in C++ using Qt4 and storing its data in a SQLite3 database."
 
@@ -128,7 +136,7 @@ Author: [Mark Hessling](http://www.rexx.org/), Australia (1995-2006).
 
 2012-10-28: v2.6 b3. Free under LGPL 2.0 license.
 
-Go to the [SourceForge project page for Rexx/SQL](https://sourceforge.net/projects/rexxsql/) for downloads for supported databases or the [Rexx/SQL website](http://rexxsql.sourceforge.net/) for docs.
+Go to the [SourceForge project page for Rexx/SQL](https://sourceforge.net/projects/rexxsql/) for downloads or the [Rexx/SQL website](http://rexxsql.sourceforge.net/) for docs. The Hobbes archive have the same downloads located in dev/rexx.
 
 ***
 
