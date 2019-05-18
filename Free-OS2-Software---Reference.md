@@ -68,6 +68,30 @@ Author: Matthew Austern (1993).
 
 Find chaos11.zip (82.7K) in the Hobbes archive: apps/math.
 
+**PMMol**
+
+"This program calculates the molecular mass and composition in percentage."
+
+Package contains docs in English & Spanish.
+
+Authors: Fernando Remiro Herrero, Marisa Soriano Maya, Spain (2000).
+
+2000-01-15: v3.0.
+
+Find pmmol3.zip (415.4K) in the Hobbes archive: apps/science/chem.
+
+**PMViewMol**
+
+PMViewMol is a program for visualization of chemical structures.
+
+Package contains docs in English & Russian.
+
+Author: Yury Vishnevsky, Russia (2005).
+
+2005-08-22: v0.2.1 beta.
+
+Find pmviewmol3d.zip (1.1M) in the Hobbes archive: apps/science/chem.
+
 **XEphem — Astronomical ephemeris program and successor to Ephem.**
 
 "XEphem is an interactive astronomical ephemeris program for X Windows systems. It provides many graphical views as well as quantitative heliocentric, geocentric and topocentric information for Earth satellites, solar system and celestial objects."
