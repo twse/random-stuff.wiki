@@ -28,6 +28,14 @@ Authors: Jim Jozwiak (1996-2018); OS/2 port by Michele Della Guardia, Italy (200
 
 **Genealogy**
 
+**Einstein Explorer — Simulates the visual effects of special relativity.**
+
+Author: Mark Hale (1998-2002).
+
+2002-04-05: v1.35.
+
+Find eesr-1_35.zip (202.8K) in the Hobbes archive: apps/science/phys.
+
 **Fitsblink**
 
 "Fitsblink is a program for FITS image viewing, blinking, extracting of star lists and doing astrometry. It runs on Unix and OS/2 computers with X Windows graphics and was developed on HPUX (version 1.x) and Linux operating systems (version 2.x).
@@ -47,6 +55,18 @@ Author: Andrea Di Paola, Italy (2000).
 2000-07-23: v1.00.
 
 Find noctis100.zip (893.9K) as a WarpIN package in the Hobbes archive: apps/science/astro.
+
+**PMChaos**
+
+PM Chaos is a program that simulates a simple chaotic system, the "standard map". This system is described by a very simple equation, but it exhibits quite complicated behavior.
+
+Package contains source code.
+
+Author: Matthew Austern (1993).
+
+1993-12-11: v1.1.
+
+Find chaos11.zip (82.7K) in the Hobbes archive: apps/math.
 
 **XEphem — Astronomical ephemeris program and successor to Ephem.**
 
