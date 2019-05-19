@@ -84,6 +84,16 @@ Find pmviewmol3d.zip (1.1M) in the Hobbes archive: apps/science/chem.
 
 **Science, Engineering, Technology**
 
+**Planets — Display whirling planet & system info.**
+
+"Planets combines the eye-pleasing graphics of a spinning planetary mass with the usefulness of a clock, day of the week/date information, and system information."
+
+Author: Everett Barnes (1994).
+
+1994-08-01: v1.2.
+
+Find plnet120.zip (308.4K) in the Hobbes archive: apps/science/astro.
+
 **PMChaos**
 
 PM Chaos is a program that simulates a simple chaotic system, the "standard map". This system is described by a very simple equation, but it exhibits quite complicated behavior.
