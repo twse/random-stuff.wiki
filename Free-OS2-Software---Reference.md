@@ -56,18 +56,6 @@ Author: Andrea Di Paola, Italy (2000).
 
 Find noctis100.zip (893.9K) as a WarpIN package in the Hobbes archive: apps/science/astro.
 
-**PMChaos**
-
-PM Chaos is a program that simulates a simple chaotic system, the "standard map". This system is described by a very simple equation, but it exhibits quite complicated behavior.
-
-Package contains source code.
-
-Author: Matthew Austern (1993).
-
-1993-12-11: v1.1.
-
-Find chaos11.zip (82.7K) in the Hobbes archive: apps/math.
-
 **PMMol**
 
 "This program calculates the molecular mass and composition in percentage."
@@ -92,6 +80,32 @@ Author: Yury Vishnevsky, Russia (2005).
 
 Find pmviewmol3d.zip (1.1M) in the Hobbes archive: apps/science/chem.
 
+***
+
+**Science, Engineering, Technology**
+
+**PMChaos**
+
+PM Chaos is a program that simulates a simple chaotic system, the "standard map". This system is described by a very simple equation, but it exhibits quite complicated behavior.
+
+Package contains source code.
+
+Author: Matthew Austern (1993).
+
+1993-12-11: v1.1.
+
+Find chaos11.zip (82.7K) in the Hobbes archive: apps/math.
+
+**StarPM — Starfield simulator.**
+
+"StarPM is an OS/2 BCC++ 32 bit multi-threading Presentation Manager demonstration program showing single or multiple starfield simulations."
+
+Author: Daniel Bruce (1995).
+
+1995-05-25: v1.0.
+
+Find starpm10.zip (14.6K) in the Hobbes archive: apps/science/astro.
+
 **XEphem — Astronomical ephemeris program and successor to Ephem.**
 
 "XEphem is an interactive astronomical ephemeris program for X Windows systems. It provides many graphical views as well as quantitative heliocentric, geocentric and topocentric information for Earth satellites, solar system and celestial objects."
@@ -101,9 +115,5 @@ Authors: Elwood Charles Downey (1990-2015); OS/2 port by John C. Peterson (1995)
 2001-10-13: v3.5 - Last version for OS/2.
 
 Go to the [XEphem website](http://www.clearskyinstitute.com/xephem/xephem.html) for version history, downloads, forums, questions and more.
-
-***
-
-**Science, Engineering, Technology**
 
 ***
