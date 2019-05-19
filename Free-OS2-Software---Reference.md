@@ -106,6 +106,16 @@ Author: Daniel Bruce (1995).
 
 Find starpm10.zip (14.6K) in the Hobbes archive: apps/science/astro.
 
+**TINKER — Molecular modeling.**
+
+From the license agreement: "TINKER is a modular program package for molecular mechanics-based potential energy calculations, molecular dynamics simulation, distance geometry and structural analysis."
+
+Authors: Washington University in Saint Louis, The University of Texas at Austin, Sorbonne Université et al. (1990-2019).
+
+2001-07: 3.9 - Last version for OS/2.
+
+Go to the [TINKER website](https://dasher.wustl.edu/) for downloads for other OSes, manual, license and more.
+
 **XEphem — Astronomical ephemeris program and successor to Ephem.**
 
 "XEphem is an interactive astronomical ephemeris program for X Windows systems. It provides many graphical views as well as quantitative heliocentric, geocentric and topocentric information for Earth satellites, solar system and celestial objects."
