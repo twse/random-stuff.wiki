@@ -48,7 +48,7 @@ Author: Bruce Henry, Canada (1996-1999).
 
 1999-10-11: v2.02.
 
-Find filef202.zip (120.1 KB) in the Hobbes archive: util/browser.
+Find filef202.zip (120.1K) in the Hobbes archive: util/browser.
 
 **File Manager**
 
@@ -76,7 +76,7 @@ Author: Myung-Hun Ko, South Korea (2014).
 
 2014-08-26: v1.10. Free under GPL 2.0 license.
 
-Find kfw110.zip (419.6 KB) in the Hobbes archive: util/file.
+Find kfw110.zip (419.6K) in the Hobbes archive: util/file.
 
 **Larsen Commander**
 
@@ -133,14 +133,16 @@ Authors: Michael Kaczmarski / IBM AdStaR Tucson (1996); maintained by Richard J.
 
 2000-01-26: v5.4d. Free under IBM EWS license.
 
-Find mrfil54d.zip (202.2 KB) in the Hobbes archive: util/browser.
+Find mrfil54d.zip (202.2K) in the Hobbes archive: util/browser.
 
 **Warp Cabinet**
 
 "Warp Cabinet is an OS/2 Warp file management utility that is easier to use than the Drives tool included with OS/2. Its interface is similar to the Windows 3.1 File Manager, but it can display multiple drives in a single window like the Windows 95 Explorer."
 
+Package contains source code.
+
 Author: Richard Dragan for PC Magazine (1996).
 
 1996-01-22: v1.0.
 
-Find warpca.zip (299.2 KB) with source code in the Hobbes archive: util/browser.
+Find warpca.zip (299.2K) in the Hobbes archive: util/browser.
