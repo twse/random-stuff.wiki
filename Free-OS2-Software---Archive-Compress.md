@@ -142,6 +142,18 @@ Author: Roberto Gainza, Spain (2003-2005).
 
 Find backrar009.zip (418.7K) in the Hobbes archive: util/backup.
 
+**fileUpdate**
+
+"This program attempts to simplify backups of files in a directory. The backup can be either another directory or a zip file. The program will not create the initial zip archive used for backup but will show the files in the archive and add to it."
+
+Package contains C source code.
+
+Author: Robert O'Brien (2000).
+
+2000-01-09: v0.1.
+
+Find fileup01.zip (112.2K) in the Hobbes archive: util/backup.
+
 **luckyBackup**
 
 Authors: Loukas Avgeriou, Greece (2007-2017); OS/2 port by Elbert Pol, Netherlands (2014).
