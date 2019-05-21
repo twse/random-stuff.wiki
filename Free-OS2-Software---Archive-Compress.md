@@ -128,6 +128,46 @@ Find ZipZap_1-27.zip (761.6K) in the Hobbes archive: util/archiver.
 
 ***
 
+**Backup**
+
+**Backrar**
+
+"This program is a PM helper to create backups with the RAR compressor. The program created a cmd file that can be ran without this program."
+
+Package contains source code and most docs in Spanish.
+
+Author: Roberto Gainza, Spain (2003-2005).
+
+2005-01-30: v0.09.
+
+Find backrar009.zip (418.7K) in the Hobbes archive: util/backup.
+
+**luckyBackup**
+
+Authors: Loukas Avgeriou, Greece (2007-2017); OS/2 port by Elbert Pol, Netherlands (2014).
+
+2014-10-27: v0.4.8 - Last version for OS/2. Free under GPL 3.0 license.
+
+Find this utility in the Netlabs FTP server.
+
+**RxBMW — Backup My Way.**
+
+"RxBMW - 'Backup My Way' is a PM frontend for your custom backup commands. Backup commands are stored in a configuration file, and through the program interface the user selected source and target drive letters are merged into the backup commands. A Rexx program is generated to perform the backup.
+
+A history of backups is generated which shows date, time, commands used, and elapsed time for the backup. File level details of a backup are available until the drive is again backed up.
+
+A separate window shows all drives on the system, with file capacities and file systems used by the drive. Both real and virtual drives are available for RxBMW to use as source and target drives."
+
+Package contains REXX source code.
+
+Author: Stan Pokorney (2003-2004).
+
+2004-03-11: v1.0.1.
+
+Find drbmw-1.0.1.zip (369.6K) in the Hobbes archive: util/backup.
+
+***
+
 **EXE Compressors, Packers, Unpackers**
 
 **LX lite — a compressor for OS/2 executables.**
