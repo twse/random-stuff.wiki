@@ -217,6 +217,18 @@ Authors: Henk Kelder, Netherlands (1992); maintained by Andy Willis, Lewis G Ros
 
 Find assoed212.zip (310.6K) with source code in the Hobbes archive: util/system.
 
+**Behold — X Eye-like program with a most realistic eyeball.**
+
+"This simple program will watch the mouse pointer, just like popular X-eye on X-Window. But it's one of the most realistic eye balls!"
+
+Package contains docs in English & Japanese.
+
+Author: [Shinji Takasugi](http://www.sf.airnet.ne.jp/~ts), Japan (1995).
+
+1995-09-15: v2.3.
+
+Find behold23.zip (67.5K) in the Hobbes archive: util/mouse.
+
 **Bubblepad**
 
 "Bubblepad is a replacement class for the launchpad of Warp3/4. This new class provides bubblehelp for all the buttons of your launchpad. With this enhancement it is possible to distinguish all the 40 folders on the launchpad, which have all the same icon. Never click a wrong button again. Further more the class reduces the size of the launchpad by reducing the distance between buttons and the size of the borders."
@@ -241,11 +253,13 @@ Find this utility in the Netlabs FTP server.
 
 **Change Controls**
 
+Package contains source code.
+
 Author: Matt Schellhaas (1996).
 
 1996-01-03: v2.1a. Donationware.
 
-Find chgct21a.zip (303.6 KB) with source code in the Hobbes archive: util/wps.
+Find chgct21a.zip (303.6K) in the Hobbes archive: util/wps.
 
 **CLASSEDI**
 
@@ -291,7 +305,7 @@ Find lnchth1b.zip (33.8 KB) in the Hobbes archive: util/system.
 
 **Nice OS/2 Enhancer — A system tool to extend PM interface.**
 
-The Nice-OS/2 Enhancer adds new features to the OS/2 operating system. Using this application you will be able:
+The Nice-OS/2 Enhancer adds new features to the OS/2 operating system. Using this application you'll be able to:
 * scroll the window content using mouse or keys,
 * change frames and controls for all windows,
 * extend your workplace by new "Rooms" around the Desktop,
@@ -351,7 +365,7 @@ Find npswp182.zip (99.0 KB) with source code in the Hobbes archive: util/wps.
 
 See also the [NPS WPS Enhancer website](http://www.sf.airnet.ne.jp/~ts/npswps/index.html) which has the same downloads but includes an LHA package and function reference.
 
-**PageMage - Virtual desktop.**
+**PageMage — Virtual desktop.**
 
 "PageMage is a virtual desktop utility for OS/2. Essentially, it allows the user to work on several desktops at once."
 
@@ -493,7 +507,7 @@ Author: [Sergio Costas Rodríguez](http://www.rastersoft.com/) / Raster Software
 
 1999-11-19: v1.2. Free under GPL 2.0 license.
 
-Go to the WarpGlobe website, [in English](http://www.rastersoft.com/programas/globe.html) / [en Español](http://www.rastersoft.com/programas/globe_es.html) for version history, source code and download links.
+Go to the WarpGlobe website, [in English](http://www.rastersoft.com/programas/globe.html) / [en Español](http://www.rastersoft.com/programas/globe_es.html) for version history, source code and download links. The download is also available in the Hobbes archive.
 
 **WPS Class Manager**
 
