@@ -164,6 +164,18 @@ Author: Richard L. Walsh (2001).
 
 Find cppal030.zip (53.7 KB) in the Hobbes archive: util/wps.
 
+**most — Browse or page through a text file.**
+
+"most is a paging program that displays one windowful at a time, the contents of a file on a terminal. It pauses after each windowful and prints on the window status line the screen the file name, current line number, and the percentage of the file so far displayed."
+
+Package contains C source code.
+
+Authors: [John E. Davis](http://www.jedsoft.org/), (1992-2017); OS/2 ports by John Burnell, New Zealand (1996), Peter Meerwald-Stadler, Austria (1997).
+
+1994-01-28: v4.23 - Last version for OS/2.
+
+Find the source code for latest releases in [here](https://www.jedsoft.org/releases/most/).
+
 ***
 
 **Search / Grep**
@@ -324,11 +336,7 @@ Find brane10.zip (40.1 KB) in the Hobbes archive: util/convert.
 
 **ConText/2**
 
-"ConText is a utility for converting text from one encoding (codepage) to another. 
-
-It does two useful things. First of all, it lets you convert text from one arbitrary codepage to another. That is, all character byte values are changed as needed to preserve the original meaning of each character under the target codepage. (Note, however, that all text is displayed using the current Presentation Manager codepage.)
-
-Second, ConText also supports the copy and paste of Unicode text (such as may be copied using one of the Mozilla products) to and from the clipboard."
+"ConText is a utility for converting text from one encoding (codepage) to another. It does two useful things. First of all, it lets you convert text from one arbitrary codepage to another. That is, all character byte values are changed as needed to preserve the original meaning of each character under the target codepage. (Note, however, that all text is displayed using the current Presentation Manager codepage.) Second, ConText also supports the copy and paste of Unicode text (such as may be copied using one of the Mozilla products) to and from the clipboard."
 
 Package includes source code.
 

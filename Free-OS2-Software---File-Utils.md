@@ -222,11 +222,13 @@ Find osfindr.zip (18.9K) with source code in the Hobbes archive: util/disk.
 
 **SOS Utilities — File finder and directory tree printer.**
 
+Package contains source code.
+
 Author: Tommi Nieminen, Finland (1993).
 
 1993-10-20: v1.2. Free under GPL 2.0 license.
 
-Find sosutl12.zip (102.2K) with source code in the Hobbes archive: util/disk.
+Find sosutl12.zip (102.2K) in the Hobbes archive: util/disk.
 
 ***
 
@@ -246,21 +248,23 @@ Find fcopy413.zip (11.0K) in the Hobbes archive: util/disk.
 
 "KCopy/2 supports file copying between VFAT and other partition, conserving long filename."
 
-Package contains docs in English & Korean.
+Package contains source code and docs in English & Korean.
 
 Author: Myung-Hun Ko, South Korea (1999).
 
 1999-11-26: v0.3.0.
 
-Find kc030.zip (113.0K) with source code in the Hobbes archive: util/file.
+Find kc030.zip (113.0K) in the Hobbes archive: util/file.
 
 **RCopy — XCopy replacement.**
+
+Package contains source code.
 
 Author: Vitus Jensen, Germany (1997).
 
 1997-09-28: v0.1.
 
-Find rcopy01.zip (13.1K) with source code in the Hobbes archive: util/file.
+Find rcopy01.zip (13.1K) in the Hobbes archive: util/file.
 
 ***
 
@@ -268,11 +272,13 @@ Find rcopy01.zip (13.1K) with source code in the Hobbes archive: util/file.
 
 **dhrename — Dirty hack rename.**
 
+Package contains source code.
+
 Author: Fritz Schori, Switzerland (2010).
 
 2010-05-14: Unnumbered release.
 
-Find dhrename.zip (26.7K) with source code in the Hobbes archive: util/file.
+Find dhrename.zip (26.7K) in the Hobbes archive: util/file.
 
 **Massive File Renamer/2**
 
@@ -286,11 +292,13 @@ Find mfr2_101.zip (57.6K) in the Hobbes archive: util/file.
 
 This utility renames all files to non-blanked files and removes brackets in the names.
 
+Package contains source code and docs in German.
+
 Author: Ingmar Hensler, Germany (2002).
 
 2002-03-29: Unnumbered release.
 
-Find ren_blank.zip (34.3K) with German docs and source code in the Hobbes archive: util/file.
+Find ren_blank.zip (34.3K) in the Hobbes archive: util/file.
 
 **RENEX — Utility for batch-renaming files using regular expressions.**
 
@@ -306,7 +314,9 @@ Find renex_094.zip (4.0K) in the Hobbes archive: util/file.
 
 "RenHTML is a little program for renaming HTML files to their titles."
 
-Author: Rossen Assenov (1996-1998).
+Author: Rossen Assenov, Germany (1996-1998).
+
+Package contains source code.
 
 1997-05-23: v1.0.
 
@@ -388,7 +398,7 @@ Find spacca.zip (25.3K) in the Hobbes archive: util/disk.
 
 ***
 
-**Synchronize Directories**
+**Synchronize Directories/Files**
 
 **dSync/2 — File sync utility.**
 
@@ -404,17 +414,25 @@ Find dsync014.zip (29.2K) in the Hobbes archive: util/backup.
 
 **EQTREE — Directory tree synchronizer.**
 
-"The program was written to synchronize two MS LAN Manager servers every night. Then we have a 24 hours backup.
+"The program was written to synchronize two MS LAN Manager servers every night. Then we have a 24 hours backup. Secondly it is possible to setup the minimum age of a file before it is deleted on the destination server when it is deleted on the source server. The program depends on the date and time of the files."
 
-Secondly it is possible to setup the minimum age of a file before it is deleted on the destination server when it is deleted on the source server.
-
-The program depends on the date and time of the files."
+Package contains source code.
 
 Author: Stephan Gerle, Germany (1994).
 
 1994-04-08: Unnumbered release.
 
-Find eqtree.zip (23.8K) with source code in the Hobbes archive: util/disk.
+Find eqtree.zip (23.8K) in the Hobbes archive: util/disk.
+
+**FSync — Keeps files synchronized between systems.**
+
+"FSync is designed to keep specific files on multiple computers in sync via removable media."
+
+Author: David Azarewicz (1999-2010).
+
+2010-04-12: v1.3.
+
+Find sync13.zip (26.3K) in the Hobbes archive: util/file.
 
 **SyncDir**
 
