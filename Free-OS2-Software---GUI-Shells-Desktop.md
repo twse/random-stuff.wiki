@@ -293,6 +293,20 @@ Author: SLY Industries Inc., Canada (1992).
 
 Find edgefx.zip (37.9 KB) in the Hobbes archive: util/wps.
 
+**HB Object Inspector**
+
+"This is a free clone of Object Inspector, one of the most appreciated parts of Stardock's Object Desktop. "
+
+Package contains REXX source code.
+
+Author: Herwig Bauernfeind, Austria (2002-2003).
+
+2003-08-18: v0.5.0c.
+
+Free under GPL 2.0 license.
+
+Find hbinspect050c.zip (46.5K) in the Hobbes archive: util/wps.
+
 **Launch Thing**
 
 "Launch Thing is a menu program that replaces the launchpanel that comes with OS/2 3.0 (Warp). It is not nearly as flexible (you cannot drag&drop anything with it), but it is small and easy to use. Furthermore, you can make it pop up whenever your mousecursor hits the bottom or the top of the screen. On top of that you can make sub menus in sub menus and install Launch Thing to replace the Workplace Shell."
