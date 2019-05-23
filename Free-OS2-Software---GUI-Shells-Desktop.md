@@ -301,11 +301,19 @@ Package contains REXX source code.
 
 Author: Herwig Bauernfeind, Austria (2002-2003).
 
-2003-08-18: v0.5.0c.
-
-Free under GPL 2.0 license.
+2003-08-18: v0.5.0c. Free under GPL 2.0 license.
 
 Find hbinspect050c.zip (46.5K) in the Hobbes archive: util/wps.
+
+**INI Assistant**
+
+Package contains REXX source code.
+
+Author: Herwig Bauernfeind, Austria (1999-2001).
+
+2001-03-10: v0.0.7. Free under GPL 2.0 license.
+
+Find inias007.zip (29.6K) in the Hobbes archive: util/wps.
 
 **Launch Thing**
 
