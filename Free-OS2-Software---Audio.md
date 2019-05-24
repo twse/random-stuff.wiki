@@ -26,9 +26,7 @@ This is the second beta of Agathon, and adds multichannel record and playback, a
 
 The user interface is still very crude, this will hopefully be adressed by the next release. First it will only look right in 1024×768. The program is "usable" in lower resolutions as well, but it won't be a pretty sight.
 
-Usage should be fairly self explanatory, play music using your keyboard, press record to record as you play, press play to play back what you've recorded. You can record up to 16 channels, each with their own instruments.
-
-If ever a sound gets "stuck" press "Stop" to stop all sounds."
+Usage should be fairly self explanatory, play music using your keyboard, press record to record as you play, press play to play back what you've recorded. You can record up to 16 channels, each with their own instruments."
 
 Package includes sample files.
 
@@ -294,7 +292,7 @@ Find tagtoolv1.zip (10.6K) in the Hobbes archive: apps/mmedia/sound/util.
 
 **The Warped Wave Editor**
 
-"This is a work-in-progress version of a new audio file editor for OS/2 and eComStation systems. It should be able to read and write the formats supported by OS/2 natively, and you should be able to make simple editation on those files."
+"This is a work-in-progress version of a new audio file editor for OS/2. It should be able to read and write the formats supported by OS/2 natively, and you should be able to make simple editing on those files."
 
 Author: Doodle, Hungary (2004-2006).
 
@@ -388,7 +386,7 @@ Find lbraplay002a.zip (118.5K) in the Hobbes archive: apps/mmedia/sound/players.
 
 Mpg123 can play MPEG1.0/2.0/2.5 layer I, II, III (1, 2, 3) files and VBR and can also produce output on a number of different ways.
 
-Authors: Michael Hipp et al. (1997-2018); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
+Authors: Michael Hipp et al. (1997-2018); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
 
 2016-01-31: v1.23.0 - Last version for OS/2. Free under LGPL 2.1 license.
 
@@ -420,7 +418,7 @@ Find playlist.zip (408.3K) in the Hobbes archive: apps/mmedia/jukebox.
 
 PM123 is a high-quality digital audio player for OS/2.
 
-Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2017); [Marcel Müller](http://maazl.de/), Germany (2005-2017); originally by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada; Taneli Leppä, Finland (1997-2003).
+Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2017); [Marcel Müller](http://maazl.de/), Germany (2005-2017); originally by [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada; Taneli Leppä, Finland (1997-2003).
 
 2017-10-11: v1.41. Free under 'Modified' BSD License.
 
@@ -543,6 +541,30 @@ Authors: Philipp Ruppel, Germany (2010-2011); OS/2 port by Salvador Parra Camach
 2011-02-08: v0.1.0.
 
 Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceForge for reviews and more.
+
+***
+
+**Speech**
+
+**BackTalk**
+
+Package includes REXX programs to read EMail messages, IRC, date/time and timer.
+
+Authors: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada (1996-1997); originally by Jim Little (1996).
+
+1997-12-22: v2.01.
+
+Find btalk201.zip (238.2K) in the Hobbes archive: apps/speech or download it in the author's website.
+
+**Festival**
+
+"Festival offers a general framework for building speech synthesis systems as well as including examples of various modules. As a whole it offers full text to speech through a number APIs: from shell level, though a Scheme command interpreter, as a C++ library, and an Emacs interface."
+
+Authors: University of Edinburgh et al. (1997-2017); OS/2 port by [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada (2000).
+
+1999-11-21: v1.4.1 - Last version for OS/2.
+
+Go to the [British](http://www.cstr.ed.ac.uk/projects/festival/) or [American](http://festvox.org/festival/) sites for downloads for other OSes, mailing lists, manual and more.
 
 ***
 
