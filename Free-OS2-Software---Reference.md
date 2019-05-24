@@ -1,4 +1,4 @@
-**Bibliographic Tools**
+﻿**Bibliographic Tools**
 
 ***
 
@@ -83,6 +83,24 @@ Find pmviewmol3d.zip (1.1M) in the Hobbes archive: apps/science/chem.
 ***
 
 **Science, Engineering, Technology**
+
+**LVB — Phylogenetics program.**
+
+"**lvb** seeks parsimonious trees from an aligned nucleotide data matrix. It uses a simulated annealing heuristic search. In contrast to the more usual heuristic searches (stepwise addition and/or hill-climbing), simulated annealing can 'jump out' of local optima. Especially with large, complex data matrices, the simulated annealing heuristic may run faster and/or find a shorter tree."
+
+Authors: Daniel Barker, Joseph Guscott / University of Edinburgh et al. (1997-2019); OS/2 port by Mentore Siesto, Italy (2011).
+
+2006-02-06: v2.2 - Last version for OS/2.
+
+Go to the [LVB website](http://lvb.bio.ed.ac.uk/) for downloads for other OSes, tutorials and more.
+
+**ngSpice — Electric circuit simulator.**
+
+Authors: The Regents of the University of California et al. (1985-2019); OS/2 port by Mentore Siesto, Italy (2011-2015).
+
+2013-01-03: Release 25 - Last version for OS/2. Free under 'Modified' BSD License.
+
+Go to the [ngSpice website](http://ngspice.sourceforge.net/) for downloads for other OSes, source code, manual, changes in other versions and more.
 
 **Planets — Display whirling planet & system info.**
 
