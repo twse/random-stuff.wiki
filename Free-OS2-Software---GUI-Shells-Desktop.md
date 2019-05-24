@@ -70,6 +70,18 @@ Author: Anssi Blomqvist, Finland (1997).
 
 Find prcr.zip (11.5K) in the Hobbes archive: util/wps.
 
+**Run — Simple PM program launcher similar to the Windows run dialog.**
+
+"Run is a simple program launcher simliar to the Windows run dialog. It will store the last 10 commands you ran. It is set up to open a file with the default association or to run a program if a program is passed. If the browsers are entered, it will also launch your browser and try to connect to a URL if HTTP, WWW or FTP are the first four characters entered."
+
+Package contains REXX source code.
+
+Author: John Pedone (2000).
+
+2000-03-28: Unnumbered release. Free under GPL 2.0 license.
+
+Find run.zip (95.3K) in the Hobbes archive: util/wps.
+
 **RUN! — Start apps without scripts or ```config.sys``` entries.**
 
 "RUN! can eliminate scripts and ```config.sys``` entries needed to start many programs - particularly those started as 'helper-apps' by other programs. It sets the current drive, directory, and BeginLibPath to the directory containing the .exe, sets any options you've chosen, then starts the program."
@@ -474,6 +486,18 @@ Author: Roman Stangl, Austria (1996-2000).
 2000-12-01: v2.20.
 
 Find pc2v220.zip (1.5 MB) in the Hobbes archive: util/wps.
+
+**REXX Autostart — Fix startup hang on certain OS/2 versions and fixpacks.**
+
+"REXX Autostart is designed to provide a workaround for timing problems that may lead to a WPS hang on startup on certain OS/2 versions and fixlevels."
+
+Package contains REXX source code.
+
+Author: Herwig Bauernfeind, Austria (2000-2004).
+
+2004-04-03: v1.91.1. Free under GPL 2.0 license.
+
+Find rxast1911.exe as an executable file in the Hobbes archive: util/wps.
 
 **RoboSave — A Utility for Saving the OS/2 Desktop.**
 
