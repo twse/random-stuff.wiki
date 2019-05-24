@@ -380,6 +380,16 @@ Author: OS/2 port by Lesha Bogdanow, Russia (1999).
 
 Find lbraplay002a.zip (118.5K) in the Hobbes archive: apps/mmedia/sound/players.
 
+**MooSick**
+
+Free mplayer-based Music Player with a built-in Song Database, Websearch, Streaming and Download Tools and several Audio Effects including Speed Control, Pitch Change, Dynamics Processing, "Live"-, Headphone- and Karaoke Filters and Distortion ...
+
+Authors: Philipp Ruppel, Germany (2010-2011); OS/2 port by Salvador Parra Camacho, Spain (2011).
+
+2011-02-08: v0.1.0.
+
+Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceForge for reviews and more.
+
 **mpg123 — Fast console MPEG Audio Player and decoder library**
 
 **Mpg123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and It is considered one of the fastest and best mp3 players!
@@ -527,20 +537,6 @@ Author: Sander van Leeuwen, Netherlands (1995-1996).
 1996-10-01: v1.5.
 
 Find ultra120.zip (337.5K) in the Hobbes archive: apps/mmedia/music/mod/players.
-
-***
-
-**Sound File Players**
-
-**MooSick**
-
-Free mplayer-based Music Player with a built-in Song Database, Websearch, Streaming and Download Tools and several Audio Effects including Speed Control, Pitch Change, Dynamics Processing, "Live"-, Headphone- and Karaoke Filters and Distortion ...
-
-Authors: Philipp Ruppel, Germany (2010-2011); OS/2 port by Salvador Parra Camacho, Spain (2011).
-
-2011-02-08: v0.1.0.
-
-Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceForge for reviews and more.
 
 ***
 
