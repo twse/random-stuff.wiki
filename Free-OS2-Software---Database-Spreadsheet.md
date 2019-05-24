@@ -50,6 +50,26 @@ Author: Davy Jones Software Locker (1994).
 
 Find ds110.zip (88.9K) in the Hobbes archive: apps/database.
 
+**DirScanner**
+
+"The Program for indexing the greater file archives in the base MySQL. For functioning (working) the program necessary in each indexable directory to create the text file scantype.txt, in first line which must be specified platform (OS), corresponding to applications in given directory, but in the second - type of this application. All types and os are enumerated in SQL-file createfilestable.sql. Necessary presence of file of list of scanned ways: scanurl.lst, in which after scanned way is indicated its virtual FTP or HTTP address."
+
+Package contains docs in English & russian.
+
+Author: Dmitry Yakubovich, Russia (2000).
+
+2000-06-12: v0.0.1a.
+
+Find dirscanner_v0.0.1a.zip (39.7K) in the Hobbes archive: apps/database.
+
+**mum — MySQL User Manager.**
+
+Author: Timo Maier, Germany (2001).
+
+2001-04-04: v0.3.
+
+Find mum03.zip (115.7K) in the Hobbes archive: apps/database.
+
 ***
 
 **Data File Format Converters**
