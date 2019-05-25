@@ -434,11 +434,11 @@ Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for d
 
 "This PUBLIC DOMAIN program helps you maintain the amount of free space in the specified drive to under 2G-512 Bytes. (Because HPFS allocates space in 512 byte units.) Thus stopping programs using 32-bit signed integer math from seeing space above 2G-512 bytes as negative.
 
-If it can't find the \\SPACEHOG directory in the specified partition, it behaves like a run-of-the-mill freespace reporting utility, albeit it can handle disk partitions up to 999,999,999,999 bytes in size. (see Split000()) It reports the file system type and in the case of LAN drive, the NETBIOS alias name.
+If it can't find the ```\SPACEHOG``` directory in the specified partition, it behaves like a run-of-the-mill freespace reporting utility, albeit it can handle disk partitions up to 999,999,999,999 bytes in size. It reports the file system type and in the case of LAN drive, the NETBIOS alias name.
 
-If it sees the \\SPACEHOG directory, which you have to create explicitly, it will create dummy files there as needed to maintain the 2G-512 byte freespace ceiling for that disk partition (you may have to run this twice). The dummy files are named with simple integers, from 0 thru 99999999...
+If it sees the ```\SPACEHOG``` directory, which you have to create explicitly, it will create dummy files there as needed to maintain the 2G-512 byte freespace ceiling for that disk partition (you may have to run this twice). The dummy files are named with simple integers, from 0 thru 99999999...
 
-If the amount of reserved space needed is less than 2G-512 bytes, it will shrink or expand the size of the \\SPACEHOG\\0 file instead."
+If the amount of reserved space needed is less than 2G-512 bytes, it will shrink or expand the size of the ```\SPACEHOG\\0``` file instead."
 
 Package contains C source code.
 
