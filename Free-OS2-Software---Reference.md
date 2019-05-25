@@ -102,6 +102,16 @@ Authors: The Regents of the University of California et al. (1985-2019); OS/2 po
 
 Go to the [ngSpice website](http://ngspice.sourceforge.net/) for downloads for other OSes, source code, manual, changes in other versions and more.
 
+**Night Vision — Planetarium program.**
+
+"Night Vision is a "planetarium" program for OS/2, and will display the heavens from any location on earth. Viewing options allow the user to control which sky objects to display, which font to use, and manipulation of various star parameters. Time may be set to run at multiple speeds, including backwards. Star charts may be printed."
+
+Author: Brian Simpson (1994-2015).
+
+2006-06-26: v2.6. Free for private non-commercial use.
+
+Go to the [Night Vision website](http://www.nvastro.com/nvsn.html) for download links as a WarpIN installer or a zipped archive.
+
 **Planets — Display whirling planet & system info.**
 
 "Planets combines the eye-pleasing graphics of a spinning planetary mass with the usefulness of a clock, day of the week/date information, and system information."
