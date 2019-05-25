@@ -375,9 +375,17 @@ Author: Herwig Bauernfeind, Austria (1999-2001).
 
 Find inias007.zip (29.6K) in the Hobbes archive: util/wps.
 
+**Iris — a script to backup the eCS or OS/2 bootdrive.**
+
+Author: Dimitrios Bogiatzoules, Germany (2003-2018).
+
+2018-12-05: v0.3. Free under GPL 2.0 license.
+
+Find iris_03.zip (14.8K) in the Hobbes archive: util/backup.
+
 **Launch Thing**
 
-"Launch Thing is a menu program that replaces the launchpanel that comes with OS/2 3.0 (Warp). It is not nearly as flexible (you cannot drag&drop anything with it), but it is small and easy to use. Furthermore, you can make it pop up whenever your mousecursor hits the bottom or the top of the screen. On top of that you can make sub menus in sub menus and install Launch Thing to replace the Workplace Shell."
+"Launch Thing is a menu program that replaces the launchpanel that comes with OS/2 3.0 (Warp). It is not nearly as flexible (you cannot drag and drop anything with it), but it is small and easy to use. Furthermore, you can make it pop up whenever your mouse cursor hits the bottom or the top of the screen. On top of that you can make sub menus in sub menus and install Launch Thing to replace the Workplace Shell."
 
 Author: Gerard J. Piek, Netherlands (1995).
 
