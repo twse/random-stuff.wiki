@@ -241,6 +241,24 @@ Author: [Shinji Takasugi](http://www.sf.airnet.ne.jp/~ts), Japan (1995).
 
 Find behold23.zip (67.5K) in the Hobbes archive: util/mouse.
 
+**Blackhole — Tool that will create a delete icon called blackhole but its more dangerous than shredder.**
+
+"Now YOU are the master of your desktop's universe. Till yesterday you could create anything on your desktop. But sometimes it showed some bad habits and didn't let you remove what you created... Today, you can do ANYTHING !
+
+You can send any object you don't like to the other side of the desktop's universe. Just drop it on the Black Hole and it will disappear forever - and never come back again.
+
+Just kidding... But the truth is, you can delete ANYTHING. Unzip the file and run BLACKHOLE.CMD. It will create an object on your desktop. This is it !
+
+And don't try to delete your Desktop..."
+
+Package includes source code.
+
+Authors: Gregory Czaja, Ghassan Salem (1992-1993).
+
+1993-01-18: v3.0.
+
+Find blckh3.zip (34.6K) in the Hobbes archive: util/wps.
+
 **Bubblepad**
 
 "Bubblepad is a replacement class for the launchpad of Warp3/4. This new class provides bubblehelp for all the buttons of your launchpad. With this enhancement it is possible to distinguish all the 40 folders on the launchpad, which have all the same icon. Never click a wrong button again. Further more the class reduces the size of the launchpad by reducing the distance between buttons and the size of the borders."
@@ -316,6 +334,38 @@ Author: Herwig Bauernfeind, Austria (2002-2003).
 2003-08-18: v0.5.0c. Free under GPL 2.0 license.
 
 Find hbinspect050c.zip (46.5K) in the Hobbes archive: util/wps.
+
+**Iconomize — A unique tool to reduce the bloat in ```os2.ini```.**
+
+"Iconomize is a unique ini-maintenance tool that lets you eliminate the single largest source of bloat in ```os2.ini```: duplicate icon data. Running Iconomize just once can reduce the size of your os2.ini anywhere from 10% to 25%.
+
+One of the nicest features of the WPS is the ease with which you can assign a customized icon to an object. For program objects and the like, that icon is stored in os2.ini. Unfortunately, many of these "custom" icons are totally unnecessary because they're exact copies the object's default icon. Each one of these duplicated icons adds 4-12K of useless bloat to os2.ini. Iconomize lets you delete the duplicates and reduce the bloat.
+
+Iconomize was created to demonstrate the features of Remote Workplace Server ("RWS"). RWS enables stand-alone programs to interact with the WPS as though they were part of it. Programs can manipulate WPS objects in ways that were not available previously: query their titles, paths, icons, etc.; popup their menus; and more.
+
+Author: Richard L. Walsh (2007).
+
+2007-07-12: v0.81. Free under Mozilla Public License.
+
+Find iconomize081.zip (86.4K) in the Hobbes archive: util/wps.
+
+**ICONTALK — An OS/2 utility that allows .CMD files to display messages on the title bar or icon text.**
+
+"This program is for OS/2 only (it does not work in DOS sessions). Use it to enhance your .CMD files, so they "talk" through the OS/2 icon text and title bars of windowed sessions. For example, if you have a .CMD file that periodically needs user input, ICONTALK can display an appropriate message, which can be seen even if you have minimized the session running the .CMD file."
+
+Author: Doug Azzarito (1992).
+
+1992-01-31: Unnumbered release.
+
+Find icontalk.zip (3.6K) in the Hobbes archive: util/wps.
+
+**Icontool — Manipulate objects and query objects setupstrings.**
+
+Author: Henk Kelder, Netherlands (1998).
+
+1998-08-30: v1.90.
+
+Find icon_190.zip (154.3K) in the Hobbes archive: util/wps.
 
 **INI Assistant**
 
@@ -408,6 +458,16 @@ Author: Carlos Ugarte (1995).
 1995-07-22: v0.36.
 
 Find pgmg036.zip (59.3 KB) in the Hobbes archive: util/wps.
+
+**PM Open — File Open/Save Dialog replacement.**
+
+"The program is designed to add a functionabillity to OS/2 that was not previously there, or at least not from a WPS session. Personally, I don't feel that there is a need for it, but some one asked me about such a utillity in the EFNet IRC channel #OS/2 one day, so I decided to write this. Basically, the program allows a user to enter in a file name or directory and to open the DEFAULT view for it. Thus, entering "```C:\00INDEX.TXT```" will open that file in the default text editor (```E.EXE```), and typing in ```"C:\OS2```" will open the folder ```C:\OS2\``` as a folder object on the desktop. It is analogous to the File-Run abillity in Program Manager, and the Run feature in Windows. As I said, this is not a feature which is in dire need do to the start button in OS/2 WARP V4, but if you want, here it is. This program uses the true object association that is an integral part of OS/2 WARP and the WorkPlace Shell, so File extensions are irrelevent."
+
+Author: Daniel M. Pomerantz (1997).
+
+1997-02-09: Unnumbered release.
+
+Find pmopen.zip (10.0K) in the Hobbes archive: util/wps.
 
 **PMPause — Typing monitor, OOS micropause hints.**
 
@@ -564,6 +624,16 @@ Author: Alessandro Cantatore, Italy (2003).
 2003-08-20: v0.1.
 
 Find classmgr01.zip (19.7 KB) or WPSClassMgr_0-1.zip (109.6 KB) in the Hobbes archive: util/wps.
+
+**wpsCreate — Create Workplace Shell desktop objects based on the object classes.**
+
+"wpsCreate creates objects on the desktop. All you have to do it is enter the name of the object class. What if you don't know the object class? Well, just run ```Classes.cmd``` (or make a file). It's a list of all the object classes on your system."
+
+Author: Vance Palodichuk (1996).
+
+1996-01-01: v1.5.
+
+Find wpscre15.zip (17.6K) in the Hobbes archive: util/wps.
 
 **WPS-Wizard — Workplace Shell classes.**
 
