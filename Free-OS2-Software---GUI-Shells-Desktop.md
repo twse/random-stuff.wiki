@@ -215,19 +215,17 @@ Find addico11.zip (51.K) in the Hobbes archive: util/wps.
 
 **ASSOEDIT — WPS association editor.**
 
-"The association editor (*ASSOEDIT.EXE*) is a tool that allows you to inspect and, optionally change associations set for file types and file filters.
+"The association editor (*ASSOEDIT.EXE*) is a tool that allows you to inspect and, optionally change associations set for file types and file filters. The Workplace shell uses these associations to determine the action it should take when a user clicks on a file object that shows in a folder. Associations can be made based on file types and on file filters."
 
-The Workplace shell uses these associations to determine the action it should take when a user clicks on a file object that it show in a folder.
+Package contains source code.
 
-Associations can be made basd on file types and on file filters."
-
-Notes: In the source code (source.zip) it includes a file called ```assoedit.err``` for errors used when compiling with the Open Watcom C32 compiler.
+Notes: In the source code it includes a file called ```assoedit.err``` for errors used when compiling with the Open Watcom C32 compiler.
 
 Authors: Henk Kelder, Netherlands (1992); maintained by Andy Willis, Lewis G Rosenthal (2013).
 
 2013-03-25: v2.1.2.
 
-Find assoed212.zip (310.6K) with source code in the Hobbes archive: util/system.
+Find assoed212.zip (310.6K) in the Hobbes archive: util/system.
 
 **Behold — X Eye-like program with a most realistic eyeball.**
 
