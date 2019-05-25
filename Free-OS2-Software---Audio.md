@@ -390,17 +390,15 @@ Authors: Philipp Ruppel, Germany (2010-2011); OS/2 port by Salvador Parra Camach
 
 Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceForge for reviews and more.
 
-**mpg123 — Fast console MPEG Audio Player and decoder library**
+**MPG123 — Fast console MPEG Audio Player and decoder library**
 
-**Mpg123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and It is considered one of the fastest and best mp3 players!
+**MPG123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and It is considered one of the fastest and best mp3 players!
 
-Mpg123 can play MPEG1.0/2.0/2.5 layer I, II, III (1, 2, 3) files and VBR and can also produce output on a number of different ways.
-
-Authors: Michael Hipp et al. (1997-2018); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
+Authors: Michael Hipp, Thomas Orgis et al. (1997-2019); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
 
 2016-01-31: v1.23.0 - Last version for OS/2. Free under LGPL 2.1 license.
 
-Go to the [mpg123 website](http://www.mpg123.org/) for downloads for recent releases, version changes and more.
+Go to the [mpg123 website](http://www.mpg123.org/) for downloads for recent releases, version changes and more. The .de variant is also accessible.
 
 **MPlayer — Audio and video player.**
 
