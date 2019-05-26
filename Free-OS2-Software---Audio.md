@@ -212,6 +212,18 @@ Author: Stephen Loomis (1996).
 
 Find pmradio.zip (192.1K) in the Hobbes archive: apps/mmedia/misc.
 
+**PM Radio — Application for PC Radio Cards.**
+
+"This program is designed for use with the Reveal RA300 FM Radio Card and also both the old and the new versions of the RadioTrack card manufactured by AIMS Labs."
+
+Package contains English, German (incomplete), Italian & Spanish (incomplete) versions.
+
+Author: [Paul Ratcliffe](http://home.clara.net/orac/), UK (1999).
+
+1999-11-03: v1.4.
+
+Go to the author's website to download this utility. The Hobbes archive has the same download.
+
 **PMUniMix**
 
 Author: David W. Parsons, Germany (2015-2017).
@@ -335,6 +347,14 @@ Author: Mike Ruskai (1998).
 1998-09-28: v0.99b.
 
 Find wpl0996b.zip (358.2K) in the Hobbes archive: apps/mmedia/sound/util.
+
+**WarpRadio — Control RadioActive FM Radio card.**
+
+Author: Armin Schwarz / Lone Peak Automation, LLC (1997).
+
+1997-08-08: v1.0.
+
+Find wrpradio.zip (158.5K) in the Hobbes archive: apps/mmedia/misc.
 
 **WAVECHK — Checks files for AIFF or WAVE information.**
 
