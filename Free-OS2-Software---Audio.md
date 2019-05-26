@@ -276,6 +276,16 @@ Author: Gerard Gerritsen, Netherlands (1997).
 
 Find sbpm2099.zip (18.0K) in the Hobbes archive: apps/mmedia/util/mixers.
 
+**SetRegPM — User interface for ```SETREG.EXE```.**
+
+"SETREGPM is a simple frontend utility that operates the ```SETREG.EXE``` program provided by Vit Timchishin. If this doesn't tell you anything, then SETREGPM is possibly not of any use for you."
+
+Author: [Carsten Arnold](http://www.www.ca-arnold.de/e/index.html), Germany (2002).
+
+2002-12-09: v0.90.
+
+Find setregpm090.zip (83.2K) in the Hobbes archive: apps/mmedia/util.
+
 **Sound Scheme Editor**
 
 Author: Travis Watford (1996).
@@ -293,6 +303,18 @@ Authors: Lance Norskog et al. (1991-2015); OS/2 ports by Chris Bagwell (1998-200
 2008-11-09: v14.2.0 - Last version for OS/2. Free under GPL 2.0 and LGPL 2.1 licenses.
 
 Go to the [SoX website](http://sox.sourceforge.net/) for features, docs, mailing list and more.
+
+**Subtitler**
+
+"This is an application that shows subtitles for AVI files (usually SUB files) while they are being played with WarpMedia or WarpVision CLI/GUI. It knows three kind of subtitle files currently, if you are lucky, yours is also supported."
+
+Package contains Pascal source code.
+
+Author: "Doodle", Hungary (2002).
+
+2002-06-04: v1.2.
+
+Find subtitler12.zip (73.7K) in the Hobbes archive: apps/mmedia/util.
 
 **TagTool — Play around with ID3 v1 Tags in .mp3s.**
 
