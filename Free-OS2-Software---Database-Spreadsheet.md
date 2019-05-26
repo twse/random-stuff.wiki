@@ -132,6 +132,14 @@ Authors: Massimiliano Torromeo, Italy (2005-2006); OS/2 port by Gianfilippo Cimm
 
 Find cdfly0_3.zip (249.3K) in the Hobbes archive: apps/database.
 
+**Dattyp — Data entry.**
+
+Author: Konstantinos Kafetzidis, Greece (2012).
+
+2012-11-25: v1.0.
+
+Find Dattyp10.zip (839.5K) in the Hobbes archive: util/file.
+
 **REXXGDB2 — REXX API for DB2/2.**
 
 "REXXGDB2.DLL is a library of REXX functions for IBM OS/2 (WARP) that allow REXX programs to manipulate data in IBM Database 2 for OS/2 (DB2/2) database tables through SQL statements.
