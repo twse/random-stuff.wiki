@@ -299,7 +299,6 @@ Author: Filippo Sartori, Italy (1993).
 
 Find classedi.zip (276.5K) in the Hobbes archive: dev/rexx.
 
-
 **DefGen/MakeDesk - Save/restore Workplace Shell desktop.**
 
 "Welcome to DefGen. This program will turn a ```.RC``` file from OS/2 and create a ```.DEF``` file from it. This allows you to easily re-create the stock objects created during installation of OS/2.
@@ -337,6 +336,14 @@ Author: Jens Glathe, Germany (1995).
 1995-02-09: v0.4. Free under GPL 3.0 license.
 
 Find DeRegisterer_0-4.zip (289.7K) in the Hobbes archive: util/wps.
+
+**Disk Explorer — Tool for fast navigation and open objects.**
+
+Author: Dmitry Tarakanov, Russia (2001).
+
+2001-08-24: Unnumbered release.
+
+Find de.zip (10.8K) in the Hobbes archive: util/wps.
 
 **Edge Effects — Display marquee-style lights on your desktop.**
 
@@ -677,6 +684,38 @@ Authors: Alessandro Cantatore, Italy (1998-2004); maintained by [Alexander Taylo
 2017-03-08: StylerLite v1.1.200. Free under GPL 3.0 license.
 
 Find stlr175.zip (114.4 KB) in the Hobbes archive: util/wps.
+
+**UDesktop — Command line window manipulator.**
+
+"Are you tired about arranging your windows, especially the text windows, manually, again and again, after EVERY boot, because OS/2 always places them where you do not want them, in sizes not very useful, but does not offer commands for automatic re-arranging?
+
+Then you are in need of 'UDesktop', the "automatic mouse".
+
+'UDesktop' is a small utility ("U" stands for "utility") to manage your desktop from the command line. It can automatically move, size, maximize and minimize windows. With the help of 'UDesktop' you can write batchfiles that arrange text windows the way you like it, without the need to ever touch the mouse. It works with virtually all versions of OS/2, from 1.1 up to 2.0."
+
+Author: André Rohr / Megos AG, Switzerland (1992).
+
+1992-07-01: v2.0.
+
+Find udesktop.zip (30.0K) in the Hobbes archive: util/wps.
+
+**Ultimate — Restore Welcome folder and some icons.**
+
+"The purpose of this utility is to allow the user to recreate the necessary icons or folders without having to recreate the desktop. Unlike makeini or ALT-F1, customized icons will not be erased from the desktop while the lost icons are recreated. The F1 key on icons is implemented, so the help text is available for the OS/2 Icons.
+
+Ultimate will not create duplicates of icons or folders. Attempts at creating duplicates will result in an error message that tells the user that the icon already exists. Duplicates can be created within OS/2 by using the Ctrl-Rt. Mouse Button to drag the duplicate to the desktop.
+
+If an icon within a folder is being created and the folder currently exists on the desktop, ignore the error message that it was already created and continue until you get to the icon to be installed. As long as the icon to be installed does not exist, it will still be created in its respected folder.
+
+Ultimate will ask you where the .ico files are located. These files are necessary to create the proper icons and folders. Locate these files in the correct directory before running Ultimate. If the proper directory is not given for the .ico files, Ultimate will create the icons, though they may not appear like the correct icons (i.e. a folder could be created for the OS/2 System Icon). You may correct this problem by running Ultimate again with the appropriate Ico Directory to get the correct icons. After the directory is entered, some files will be copied to your root directory. Ignore this process since they are removed during completion of the utility.
+
+Ultimate is written as a menu driven utility which recreates icons and folders of your choice. Make note of the icons which Ultimate attempts to create that you do not actually want on the desktop (or within their respected folders). A confirmation is requested before the utility recreates nondeletable icons."
+
+Author: Shawn McAlhany (1992).
+
+1992-12-21: Unnumbered release.
+
+Find ultimate.zip (30.0K) in the Hobbes archive: util/wps.
 
 **VClassed — WPS class editor.**
 
