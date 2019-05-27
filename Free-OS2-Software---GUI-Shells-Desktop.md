@@ -299,6 +299,33 @@ Author: Filippo Sartori, Italy (1993).
 
 Find classedi.zip (276.5K) in the Hobbes archive: dev/rexx.
 
+
+**DefGen/MakeDesk - Save/restore Workplace Shell desktop.**
+
+"Welcome to DefGen. This program will turn a ```.RC``` file from OS/2 and create a ```.DEF``` file from it. This allows you to easily re-create the stock objects created during installation of OS/2.
+
+Using the resulting ```.DEF``` file you can update objects after fine tuning, or you can rebuild damaged objects. Additionally you can learn about the objects that OS/2 uses and either modify, improve, or get ideas from the ones IBM uses. Most of the settings are documented in the ```CrtObj.txt``` file. Convert your INI.RC file and look at the resulting ```.DEF``` file before you figure you know enough to create your own ```.DEF``` files by hand. There is a lot to be learned by studying that file because OS/2 uses it as the main desktop for the Workplace Shell."
+
+"Welcome to MakeDesk. This product grew out of the need to provide a means to consistently create desktop configurations.
+
+After making several OS/2 installations, each desktop was just a little bit different. It wasn't worth the hassle to make them all identical by changing the settings of each object. Questions ran through my mind. What happens when we have 100 OS/2 machines and each configuration is just a little bit different? What happens when we realize we need to make a change to the settings for Paradox 4.0 on every machine that runs it? Who's going to run around and change them? Who will accurately adjust the settings for objects on a new OS/2 installation? Have fun pulling your hair out as you play a lot of sneaker net or just say "forget it" altogether.
+
+If you are using a machine at home those questions might not bother you. But what happens when technical support tells you to do a Ctrl-Alt-F1 to "restore" your default ```CONFIG.SYS```, ```OS2.INI```, ```OS2SYS.INI```? You lose all of your customizations made to your desktop since installation. What happens if your system bombs so bad you have to reinstall? What happens if you are running a beta copy of OS/2 and have to reformat to apply the beta? Have fun recreating your desktop each time.
+
+MakeDesk allows you to easily manipulate desktop objects through the use of object definition (```.DEF```) files. This includes creating, replacing and updating objects such as programs, folders, shadows, etc. With MakeDesk you can easily associate the correct icons with your program objects every time and adjust DOS Settings for each DOS box using simple SET commands. You can also consistently create object definitions for all major applications used throughout your corporation. Additionally, you'll save yourself hours of fiddling with settings each time you lose your desktop.
+
+As much as I like the Workplace Shell, it's not perfect. If I install OS/2 and spend a fair amount of time customizing it, what guarantee do I have that it will not get corrupted? Unfortunately, I have none. After losing too many customizations, I wrote MakeDesk.
+
+MakeDesk is a powerful REXX script that provides a simple definition language for creating objects for the Workplace Shell. The REXX component of OS/2 2.0 must be installed for this script to operate.
+
+Create a ```.DEF``` file with the object definitions you require. Then run MakeDesk, passing your ```.DEF``` file as a parameter.
+
+Author: Matthew Palcic (1993).
+
+1993-02-05: DefGen v1.20 and MakeDesk v1.30.
+
+Find mdsk14.zip (33.0K) in the Hobbes archive: util/wps.
+
 **DeRegisterer — Remove WPS classes.**
 
 "DeRegisterer is the result of installing BonusPak from OS/2 Warp 3.0 on my computer. I was a bit annoyed that it is so difficult to remove the WPS classes from the system, so I wrote this program. It's very simple, it uses the ```WinDeRegisterObjectClass()``` API to do its work. It doesn't destroy any Objects derived from the deleted class or delete the corresponding dll, so you have to do it on your own."
@@ -554,6 +581,18 @@ Author: Eugen Kuleshov, Russia (1999).
 1999-05-03: v1.04.
 
 Find popup104.zip (27.7K) in the Hobbes archive: util/wps.
+
+**ProgAdd**
+
+"With this utility you can create a database of programs and add programs to it as you go along.
+
+Such a database is actually shiped with Warp and is located in ```\os2\install``` as ```database.txt``` the text version and ```database.dat``` the binary version. These got bigger after every new release of OS/2, but you wouldn't find any not as well known utilities or programs in there, so at least I always had to create all the other program objects again, after a new release of OS/2 or after some experimenting! But now you only have to enter the title of the program object only once or not even that, despite any new installations of this wonderful OS ..."
+
+Author: Diarmuid Albers, Germany (1996).
+
+1996-09-12: v1.0.
+
+Find progadd10.zip (24.5K) in the Hobbes archive: util/system.
 
 **Program Commander/2**
 
