@@ -375,6 +375,22 @@ Author: Herwig Bauernfeind, Austria (1999-2001).
 
 Find inias007.zip (29.6K) in the Hobbes archive: util/wps.
 
+**INTERCPT — Utility to Intercept Arrange and Lockup.**
+
+How many times have you tried to bring up the OS/2 Desktop menu and been just a little too quick with the mouse button and ended up hitting Arrange by accident? If you have painstakingly placed your icons, you probably followed this by yelling "AARRRGGHHH!!!"
+
+This program can intercept and optionally "disable" the icon ARRANGE function and/or the Desktop LOCKUP function when they are chosen from the pop-up menu.
+
+The ARRANGE, function can be intercepted for all folders, or just for the desktop.
+
+Disabling LOCKUP may be useful if you manage many generic PC's and you do not want the users setting their own Lockup passwords, or if the PC's will be used temporarily by people who won't be around afterwards to let you know what they set the password to. INTERCPT only intercepts the Lockup function when it is manually chosen from the pop-up menu. It does not intercept the automatic timeout invocation of Lockup. I find it helpful to have an "are you sure" prompt on the manual Lockup function since I usually hit it by mistake when trying to invoke Shutdown from the OS/2 Desktop Menu.
+
+Author: Donna Campanella (1993).
+
+1993-02-28: v1.0.
+
+Find interc.zip (24.1K) in the Hobbes archive: util/wps.
+
 **Iris — a script to backup the eCS or OS/2 bootdrive.**
 
 Author: Dimitrios Bogiatzoules, Germany (2003-2018).
@@ -577,6 +593,40 @@ Authors: Richard R. Kurtz and Jeffrey G. Knauth for IBM (1993).
 
 Find robosave.zip (100.7 KB) in the Hobbes archive: util/wps.
 
+**SCMouse — Easy access to WarpCenter by mouse moving.**
+
+"SCMouse provides the easy access to WarpCenter when it is overlapped by other windows (```VIEW.EXE``` for example). After starting, it's possible to make WarpCenter visible by moving the mouse pointer to the edge of screen where WarpCenter is placed. To stop SCMouse activity, run the program once more."
+
+Package contains C source code.
+
+Author: Alexey Leko, Russia (1999).
+
+1999-04-23: Unnumbered release.
+
+Find scmouse.zip (12.7K) in the Hobbes archive: util/wps.
+
+**Security/2 — Multi-user system.**
+
+"Security/2 is a multi-user system for OS/2. It provides controlled access to files, drives, drivers and other stuff based on access control list for each user.
+
+Security/2 has modular structure and can be easily (I hope ;)) extended and provides an API for developers to enable their applications to be multi-user."
+
+Author: Nikolay Kolosov, Russia (2002-2007).
+
+2007-05-29: v0.4.5. Free for non-commercial use.
+
+Find sses-0.4.5.zip (615.9K) in the Hobbes archive: system.
+
+**setptr/PM — Modify pointers and icons after shutdown.**
+
+"This program changes the OS/2 default system pointers and icons after a shutdown."
+
+Author: Archimedes L. Trajano / Creative Systems Software, Canada (1994).
+
+1994-05-28: v0.04.
+
+Find sppm_004.zip (396.6K) in the Hobbes archive: util/mouse.
+
 **Styler/2**
 
 "Styler/2 is a user interface enhancer for OS/2. Both the aesthetics and the behavior of various OS/2 Presentation Manager windows and controls can be easily modified to meet your needs.
@@ -631,7 +681,7 @@ Author: Alessandro Cantatore, Italy (2003).
 
 Find classmgr01.zip (19.7 KB) or WPSClassMgr_0-1.zip (109.6 KB) in the Hobbes archive: util/wps.
 
-**wpsCreate — Create Workplace Shell desktop objects based on the object classes.**
+**wpsCreate — Create Workplace Shell desktop objects based on object classes.**
 
 "wpsCreate creates objects on the desktop. All you have to do it is enter the name of the object class. What if you don't know the object class? Well, just run ```Classes.cmd``` (or make a file). It's a list of all the object classes on your system."
 
@@ -640,6 +690,16 @@ Author: Vance Palodichuk (1996).
 1996-01-01: v1.5.
 
 Find wpscre15.zip (17.6K) in the Hobbes archive: util/wps.
+
+**WPSDump — A backup tool for your WPS desktop.**
+
+Package includes WPSRestore, a program to restore the Workplace Shell.
+
+Author: Yuri Dario, Italy (2005).
+
+2005-10-19: v0.1. Free under GPL 2.0 license.
+
+Find wpsdump-0.1.zip (82.7K) in the Hobbes archive: util/wps.
 
 **WPS-Wizard — Workplace Shell classes.**
 
