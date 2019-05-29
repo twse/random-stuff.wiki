@@ -336,13 +336,15 @@ Find sfn10.zip (2.7K) in the Hobbes archive: util/disk.
 
 **SmartRename**
 
-"SmartRename is a small utility that was written for backup purposes. One of the customers is running a software which should be back up every day. As the compressed archive file is generated with always the same name (for example: archive.zip), I have written a small and simple utility which adds a datetime string to the filename. Renaming helps keeping everyday archives from being overwritten without sophisticated backup software. You can, of course, write a batch file based on system commands, but it is just another way of doing a job done. If you find it useful for you, just enjoy!"
+"SmartRename is a small utility that was written for backup purposes. One of the customers is running a software which should be back up every day. As the compressed archive file is generated with always the same name (for example: ```archive.zip```), I have written a small and simple utility which adds a datetime string to the filename. Renaming helps keeping everyday archives from being overwritten without sophisticated backup software. You can, of course, write a batch file based on system commands, but it is just another way of doing a job done. If you find it useful for you, just enjoy!"
+
+Package contains test files.
 
 Author: Jan Waliszewski, Poland (2009-2010).
 
 2010-07-29: v0.2.
 
-Find SmartRen09os2.zip (44.2K) with test files in the Hobbes archive: util/file.
+Find SmartRen09os2.zip (44.2K) in the Hobbes archive: util/file.
 
 **ToLower — Converts all filenames in current directory to lowercase.**
 

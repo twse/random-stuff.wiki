@@ -463,7 +463,7 @@ Author: [Sergey Posokhov](http://www.r-5.org/books/computers/), Russia (1997-201
 
 2017-02-09: v5.7.1. Free under 'Modified' BSD License.
 
-Find nice-os2-v571.zip (1.6 MB) in the Hobbes archive: util/wps.
+Find nice-os2-v571.zip (1.6M) in the Hobbes archive: util/wps.
 
 **NPS WPS Enhancer**
 
@@ -613,7 +613,7 @@ Author: Roman Stangl, Austria (1996-2000).
 
 2000-12-01: v2.20.
 
-Find pc2v220.zip (1.5 MB) in the Hobbes archive: util/wps.
+Find pc2v220.zip (1.5M) in the Hobbes archive: util/wps.
 
 **REXX Autostart — Fix startup hang on certain OS/2 versions and fixpacks.**
 
@@ -653,9 +653,7 @@ Find scmouse.zip (12.7K) in the Hobbes archive: util/wps.
 
 **Security/2 — Multi-user system.**
 
-"Security/2 is a multi-user system for OS/2. It provides controlled access to files, drives, drivers and other stuff based on access control list for each user.
-
-Security/2 has modular structure and can be easily (I hope ;)) extended and provides an API for developers to enable their applications to be multi-user."
+"Security/2 is a multi-user system for OS/2. It provides controlled access to files, drives, drivers and other stuff based on access control list for each user. Security/2 has modular structure and can be easily (I hope ;)) extended and provides an API for developers to enable their applications to be multi-user."
 
 Author: Nikolay Kolosov, Russia (2002-2007).
 
@@ -675,9 +673,7 @@ Find sppm_004.zip (396.6K) in the Hobbes archive: util/mouse.
 
 **Styler/2**
 
-"Styler/2 is a user interface enhancer for OS/2. Both the aesthetics and the behavior of various OS/2 Presentation Manager windows and controls can be easily modified to meet your needs.
-
-You will be able to use bitmaps and shades as titlebar backgrounds, choose any bitmap (of appropriate size) for the window buttons and enable all dialog windows to use your favorite font."
+"Styler/2 is a user interface enhancer for OS/2. Both the aesthetics and the behavior of various OS/2 Presentation Manager windows and controls can be easily modified to meet your needs. You will be able to use bitmaps and shades as titlebar backgrounds, choose any bitmap (of appropriate size) for the window buttons and enable all dialog windows to use your favorite font."
 
 Authors: Alessandro Cantatore, Italy (1998-2004); maintained by [Alexander Taylor](http://www.altsan.org/) (2008-2018).
 
@@ -701,7 +697,7 @@ Find udesktop.zip (30.0K) in the Hobbes archive: util/wps.
 
 **Ultimate — Restore Welcome folder and some icons.**
 
-"The purpose of this utility is to allow the user to recreate the necessary icons or folders without having to recreate the desktop. Unlike makeini or ALT-F1, customized icons will not be erased from the desktop while the lost icons are recreated. The F1 key on icons is implemented, so the help text is available for the OS/2 Icons.
+"The purpose of this utility is to allow the user to recreate the necessary icons or folders without having to recreate the desktop. Unlike ```makeini``` or ALT-F1, customized icons will not be erased from the desktop while the lost icons are recreated. The F1 key on icons is implemented, so the help text is available for the OS/2 Icons.
 
 Ultimate will not create duplicates of icons or folders. Attempts at creating duplicates will result in an error message that tells the user that the icon already exists. Duplicates can be created within OS/2 by using the Ctrl-Rt. Mouse Button to drag the duplicate to the desktop.
 
@@ -716,6 +712,16 @@ Author: Shawn McAlhany (1992).
 1992-12-21: Unnumbered release.
 
 Find ultimate.zip (30.0K) in the Hobbes archive: util/wps.
+
+**UniMaint — Workplace Shell maintenance and application uninstaller.**
+
+"UniMaint is a Presentation Manager-based application which is a utility for the maintenance of the various OS/2 INI Files, a maintenance program for Extended Attributes, a Desktop Save and Restore utility, will allow for the display and setting of all WPS Settings and will Uninstall any OS/2 Application."
+
+Author: [Jim Read](http://www.jaread.net/) (1995-2011).
+
+2011-05-06: v5.10.32.
+
+Download this utility in the author's website.
 
 **VClassed — WPS class editor.**
 
@@ -819,8 +825,8 @@ Authors: Ulrich Möller et al. (1997-2018).
 2018-07-31: v1.0.12. Free under GPL 2.0 license.
 
 Downloads available as WarpIN installers in the Hobbes archive in apps/wps/xworkplace
-* In English - xwp-1-0-12-full-en.exe (2.5 MB) or xwp-1-0-12-lite-en.exe (2.2 MB)
-* In Italiano - xwp-1-0-12-full-it.exe (2.6 MB) or xwp-1-0-12-lite-it.exe (2.3 MB)
-* Auf Deutsch - xwp-1-0-12-full-de.exe (2.6 MB) or xwp-1-0-12-lite-de.exe (2.3 MB)
-* In Nederlands - xwp-1-0-12-full-nl.exe (2.6 MB) or xwp-1-0-12-lite-nl.exe (2.2 MB)
-* 日本語 - xwp-1-0-12-full-ja.exe (2.5 MB) or xwp-1-0-12-lite-ja.exe (2.2 MB)
+* In English - xwp-1-0-12-full-en.exe (2.5M) or xwp-1-0-12-lite-en.exe (2.2M)
+* In Italiano - xwp-1-0-12-full-it.exe (2.6M) or xwp-1-0-12-lite-it.exe (2.3M)
+* Auf Deutsch - xwp-1-0-12-full-de.exe (2.6M) or xwp-1-0-12-lite-de.exe (2.3M)
+* In Nederlands - xwp-1-0-12-full-nl.exe (2.6M) or xwp-1-0-12-lite-nl.exe (2.2M)
+* 日本語 - xwp-1-0-12-full-ja.exe (2.5M) or xwp-1-0-12-lite-ja.exe (2.2M)

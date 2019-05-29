@@ -1,4 +1,4 @@
-﻿**ASCII Charts**
+**ASCII Charts**
 
 **ASCII Table**
 
@@ -24,6 +24,14 @@ Author: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (1997-2013). Free un
 
 Download this utility as a WarpIN installer from the author's site. Use the original author's BitBucket repository to report bugs or suggest new features. The GitHub repository at OS/2 World is not a mirror.
 
+**Clipchar — Character map with clipboard copy.**
+
+Author: Peter Wansch, Austria (1994).
+
+1994-06-30: v1.0.
+
+Find clipchar.zip (17.3K) in the Hobbes archive: util/font.
+
 **Extended Character Map**
 
 "Extended Character Map for OS/2 is a character map program that is designed to support characters from both single- and multi-byte encodings. It supports both Unicode (Plane 0) text, plus a number of specific East Asian codepages, in addition to the current system codepage."
@@ -33,6 +41,16 @@ Author: [Alexander Taylor](http://www.altsan.org) (2005-2018).
 2018-04-06: v1.6. Free under GPL 2.0 license.
 
 Find dbcsmap-1_6.zip (74.3 KB) in the Hobbes archive: util/clipbrd.
+
+**PMASC — ASCII and EBCDIC Table.**
+
+Package contains source code.
+
+Author: [Charles Petzold](http://www.charlespetzold.com/) for PC Magazine (1989).
+
+1989-04-17: Unnumbered release.
+
+Find pmasc.zip (5.5K) in the Hobbes archive: util/misc.
 
 **Table — ASCII character code chart and conversion tool.**
 
@@ -176,6 +194,16 @@ Authors: [John E. Davis](http://www.jedsoft.org/), (1992-2017); OS/2 ports by Jo
 
 Find the source code for latest releases in [here](https://www.jedsoft.org/releases/most/).
 
+**PMBROWSE — PM-based 'more' util.**
+
+"PMBROWSE allows you to view the output of an OS/2 command line program within a PM window. The advantage over MORE is the ability to scroll back up."
+
+Author: Alec Smecher, Canada (1997).
+
+1997-05-01: Unnumbered release.
+
+Find pmbrowse.zip (13.7K) in the Hobbes archive: util/misc.
+
 ***
 
 **Search / Grep**
@@ -252,7 +280,7 @@ Find srchraw11.zip (44.5 KB) in the Hobbes archive: util/disk.
 
 **Strings — Print text strings found in binary/ASCII files.**
 
-"This program will search through specified files and print out the strings contained in those files.  Specifically, this program is useful for finding the printable strings in binary files, although there's nothing stopping you if you want to use it on any sort of text files (for whatever reasons you might have to do that)."
+"This program will search through specified files and print out the strings contained in those files. Specifically, this program is useful for finding the printable strings in binary files, although there's nothing stopping you if you want to use it on any sort of text files (for whatever reasons you might have to do that)."
 
 Author: Panagiotis Takis Skagos, Canada (1992-1993).
 

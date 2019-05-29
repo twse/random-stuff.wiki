@@ -1,4 +1,4 @@
-﻿**CD and DVD Utils**
+**CD and DVD Utils**
 
 **Audio-CD-Creator / Data-CD-Creator**
 
@@ -230,7 +230,7 @@ Find hpfsut02.zip (57.8K) in the Hobbes archive: util/disk.
 
 "KORT_IMG converts a large disk image into a smaller one. The program shrinks the length of a bootable image to the total length of all files as mentioned in the directory of the diskette. So it is of vital importance to align the files on the diskette before the disk is converted into an image (VMDISK). No unoccupied clusters must be present between files. It will ruin your image.
 
-The original disk image is not changed. A new image is produced, named KORT.IMG. If you fill in KORT.IMG in the settings of a "DOS from Drive A:" icon, you will have a plain DOS session, occupying minimal memory."
+The original disk image is not changed. A new image is produced, named ```KORT.IMG```. If you fill in ```KORT.IMG``` in the settings of a "DOS from Drive A:" icon, you will have a plain DOS session, occupying minimal memory."
 
 Package contains versions in English & Dutch.
 
@@ -269,6 +269,18 @@ Author: Roland Mayer, Germany (1994).
 1994-10-12: v1.03.
 
 Find pmdup13.zip (34.6K) in the Hobbes archive: util/disk.
+
+**PMFloppy — Read/write floppy disk images.**
+
+"PMFloppy is a generic floppy disk utility. It can copy and compare disks, and save their "images" into a file on a hard drive. It is a multi-threaded application, using background threads to prevent slowing down Presentation Manager. It allows up to 20 disks to be read into memory at the same time. It does not require any disk swapping."
+
+Package contains C source code.
+
+Authors: Greg Bryant, Brady Flowers (1990-1997).
+
+1997-01-05: v2.02. Public Domain.
+
+Find pmflp301.zip (132.1K) in the Hobbes archive: util/disk.
 
 **PMFORMAT**
 

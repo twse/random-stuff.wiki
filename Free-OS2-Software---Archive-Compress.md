@@ -162,7 +162,7 @@ Authors: Loukas Avgeriou, Greece (2007-2017); OS/2 port by Elbert Pol, Netherlan
 
 Find this utility in the Netlabs FTP server.
 
-**RxBMW — Backup My Way.**
+**RxBMW (REXX Backup My Way)**
 
 "RxBMW - 'Backup My Way' is a PM frontend for your custom backup commands. Backup commands are stored in a configuration file, and through the program interface the user selected source and target drive letters are merged into the backup commands. A Rexx program is generated to perform the backup.
 
@@ -182,6 +182,14 @@ Find drbmw-1.0.1.zip (369.6K) in the Hobbes archive: util/backup.
 
 **EXE Compressors, Packers, Unpackers**
 
+**E_WISE — Unpack files from Wise Installshield installers.**
+
+Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2002).
+
+2002-07-01: Unnumbered release.
+
+Find e_wise.zip (106.4K) in the Hobbes archive: util/archiver.
+
 **LX lite — a compressor for OS/2 executables.**
 
 This is a fantastic program to pack OS/2 executables in Linear Executable (LX) format. OS/2 uses the LX format for .EXE, .DLL, .PDR, .QPR, .DRV, .FON and .SYS files. Virtual Device Drivers (VDDs) for DOS sessions are also in LX format. You can even compress the OS/2 kernel (```os2krnl```)!
@@ -191,6 +199,14 @@ LX compresses the files in the same way as LINK386 does. The decompression algor
 Authors: originally by Andrew Zabolotny, Russia (1996-1997); maintained by Max Alekseyev, Russia (2001-2015), Silvan Scherrer / bitwise works GmbH, Switzerland (2017).
 
 2017-09-26: v1.3.9. Free under GPL 2.0 license. Available in the bitwise works GmbH GitHub repository.
+
+**STIX — Unpack files from Stirling Technologies installers.**
+
+Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2001).
+
+2001-06-13: Unnumbered release.
+
+Find stix.zip (48.6K) in the Hobbes archive: util/archiver.
 
 ***
 
@@ -234,15 +250,15 @@ Author: Gunner Prießnitz, Canada (2007).
 
 Find pmunzip.zip (70.6K) in the Hobbes archive: util/archiver.
 
-**XDSKF — Self-extract DSK files.**
+**NELite — Experimental NE file repacker.**
 
-"The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with ```SAVEDSKF``` or EMT Suite). For the task of extracting the image to a diskette using this extension, the ```LOADDSKF``` program is being embedded in self-extracting diskette image executables."
+"NELite packs programs, libraries and drivers that are stored in segmented NE (New Executable) format. Actually, you could use LX lite to convert them to paged LX (Linear eXecutables) since the LX format does not have the simple ```/Exepack:1``` "compression", but also the much better ```/Exepack:2```. But the NE format has a small header and ancillary expenses. And ```/Exepack:2``` compressed files do not compress as good as ```Exepack:1``` or no compression and then using a usual ZIP/ARJ/RAR file compressor."
 
-Author: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2004).
+Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2002-2004).
 
-2004-03-10: v1.00.
+2004-06-30: Unnumbered release.
 
-Find xdskf100.zip (96.8K) in the Hobbes archive: util/system.
+Find nelite.zip (101.3K) in the Hobbes archive: util/archiver.
 
 **rxGZlib — GZIP compression procedures for OS/2 REXX.**
 
@@ -255,6 +271,16 @@ Author: Daniel Hellerstein (1999).
 1999-12-21: v1.01.
 
 Find rxgzlib.zip (133.4K) in the Hobbes archive: dev/rexx.
+
+**XDSKF — Self-extract DSK files.**
+
+"The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with ```SAVEDSKF``` or EMT Suite). For the task of extracting the image to a diskette using this extension, the ```LOADDSKF``` program is being embedded in self-extracting diskette image executables."
+
+Author: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2004).
+
+2004-03-10: v1.00.
+
+Find xdskf100.zip (96.8K) in the Hobbes archive: util/system.
 
 **zlib — Data compression library.**
 
