@@ -208,6 +208,19 @@ Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2001).
 
 Find stix.zip (48.6K) in the Hobbes archive: util/archiver.
 
+**Typ — File type recognizer and archive lister.**
+
+Examination of files and bootsectors
+* determine archiver, crypter, viruses, compiler, music, images data files, BIOS-chipsets, ...
+* userfriendly background search
+* configuration program
+
+Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004).
+
+2004-08-13: Unnumbered release.
+
+Find typ_os2.zip (531.0K) in the Hobbes archive: util/archiver.
+
 ***
 
 **File Archivers, Compressors, Extracters**
