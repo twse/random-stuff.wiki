@@ -84,6 +84,18 @@ Find vfatmon12.zip (146.6K) in the Hobbes archive: util/disk.
 
 **Delete Utils**
 
+**ClearTMP — Remove temporary directories on system startup.**
+
+"ClearTMP is a tool for cleaning temporary directories on system startup. I do not use a Rexx script because it cannot remove directories."
+
+Package contains C source code and docs in English & Russian.
+
+Author: Sergey Posokhov, Russia (1998).
+
+1998-12-28: v1.1.
+
+Find cleartmp.zip (23.3K) in the Hobbes archive: util/disk.
+
 **Clone Killer — Duplicate file finder.**
 
 Package includes source code.
