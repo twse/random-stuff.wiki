@@ -826,6 +826,16 @@ Author: Yuri Dario, Italy (2005).
 
 Find wpsdump-0.1.zip (82.7K) in the Hobbes archive: util/wps.
 
+**WPSsafe**
+
+"WPSsafe is the easiest way to backup your current WorkPlace Shell desktop, user, and system INI files."
+
+Author: Kari Mattsson, Finland (1994).
+
+1994-01-29: v1.0.
+
+Find wpssafe1.zip (101.2K) in the Hobbes archive: util/wps.
+
 **WPS-Wizard — Workplace Shell classes.**
 
 "WPS-Wizard V0.6.0 adds an icon engine to the WPS so colorful PNG images can be used as icons. A preview for image files and thumbnails created by the Lucide application is added to the info area. Some of the features are:
