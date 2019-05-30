@@ -355,6 +355,23 @@ Author: SLY Industries Inc., Canada (1992).
 
 Find edgefx.zip (37.9 KB) in the Hobbes archive: util/wps.
 
+**EXTDESK (Extended Desktop)**
+
+EXTDESK is a WPS Class DLL for the "ExtendedDesktop" object class, which is a subclass of the "WPDesktop" object class. Its purpose is to extend the functions of the OS/2 2.x Desktop object.
+
+ExtendedDesktop extends the OS/2 2.x WPS Desktop to:
+1. Optionally remove Arrange & Sort from the Desktop context menu.
+2. Align groups of icons on the Desktop vertically or horizontally.
+3. Snap-to-Grid with user defined Grid Spacing.
+4. Precisely position individual icons on the Desktop from the Settings Notebook.
+5. Precisely position individual icons on the Desktop from C or REXX.
+
+Author: Dan Campbell for IBM (1993).
+
+1993-06-23: v1.4. Free under IBM EWS license.
+
+Find this utility in the IBM FTP server.
+
 **HB Object Inspector**
 
 "This is a free clone of Object Inspector, one of the most appreciated parts of Stardock's Object Desktop. "
@@ -442,6 +459,30 @@ Author: Gerard J. Piek, Netherlands (1995).
 1995-10-29: v1.0.
 
 Find lnchth1b.zip (33.8 KB) in the Hobbes archive: util/system.
+
+**Megadesk — Desktop expander.**
+
+"Megadesk expands your desktop to increase the height and width of your screen. It allows movement to each screen-sized "room" with a single mouse-click on the desired room's "picture" in Megadesk's main window.
+
+The Megadesk picture is drawn with the pull-down in the "Options" menuitem "Redraw all Screens". When windows move within a room, Megadesk's picture of the room can be updated with a right-mouse double-click on the picture. If you want a window to appear in all rooms, select it in the "Locks" menuitem pull-down and it will stay on the screen as you move to all your new rooms (Megadesk itself is automatically locked).
+
+Authors: Brent Gross; originally written by Chris Meadowcroft for IBM (1990-1993).
+
+1993-07-07: v2.24. Free under IBM EWS license.
+
+Find this utility in the IBM FTP server.
+
+**Minall — Minimize all windows on the desktop.**
+
+"Minimize all windows. Works best when run from the LaunchPad or an icon. Sometimes, the Desktop minimizes and sometimes it doesn't. Go figure."
+
+Package contains source code.
+
+Author: Ralph Yozzo (1996).
+
+1996-01-17: Unnumbered release.
+
+Find minall.zip (13.7K) in the Hobbes archive: util/wps.
 
 **Nice OS/2 Enhancer — A system tool to extend PM interface.**
 
@@ -809,6 +850,16 @@ Author: Chris Wohlgemuth, Germany (2001-2008).
 2008-03-24: v0.6.1 a3. Free under GPL 2.0 license.
 
 Find this utility in the Netlabs FTP server.
+
+**WPTOOLS — Tool to repair the OS/2 INI files.**
+
+"WPTOOLS.DLL is a Dynamic Link Library that contains code to query the settings for workplace shell objects. This DLL is used by WPSBKP.EXE but can also be used from within a REXX program."
+
+Authors: Henk Kelder, Netherlands (1993-2000); maintained by Daniel Jorge Caetano, Brazil (2012).
+
+2012-01-20: v3.3.
+
+Find this utility in the OS/2 Supersite.
 
 **XWorkplace**
 
