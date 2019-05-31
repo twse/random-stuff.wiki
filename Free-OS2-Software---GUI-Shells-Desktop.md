@@ -828,6 +828,18 @@ Author: Alessandro Cantatore, Italy (2003).
 
 Find classmgr01.zip (19.7 KB) or WPSClassMgr_0-1.zip (109.6 KB) in the Hobbes archive: util/wps.
 
+**WPSClean — Remove unwanted classes in the Workplace Shell.**
+
+"WPSClean is a utility that will help keep the OS/2 system free of unwanted Workplace Shell classes. Unlike other utilities, this program works without the user having to understand the complexities of INI files, object class registration, and object class replacement.
+
+This program is not intended to remove inconsistencies and invalid data in the Workplace Shell, like MultiMaint does. Instead, it serves another purpose entirely."
+
+Author: Les Novell (1995).
+
+1995-10-05: v1.0.
+
+Find wpsclean.zip (24.3K) in the Hobbes archive: util/system.
+
 **wpsCreate — Create Workplace Shell desktop objects based on object classes.**
 
 "wpsCreate creates objects on the desktop. All you have to do it is enter the name of the object class. What if you don't know the object class? Well, just run ```Classes.cmd``` (or make a file). It's a list of all the object classes on your system."
