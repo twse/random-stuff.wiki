@@ -412,6 +412,26 @@ Author: Alexander Kragel, Bulgaria (2002).
 
 Find rt.zip (19.4 KB) in the Hobbes archive: util/convert.
 
+**RXULS (REXX Universal Language Support API)**
+
+"REXX Universal Language Support (RxULS) provides a REXX interface to selected parts of the OS/2 Universal Language Support API (ULS).
+
+ULS was designed to facilitate the development of internationalized programs in conjunction with the Unicode standard. For this reason, ULS is sometimes referred to as the OS/2 Unicode API.
+
+RxULS allows REXX programs to:
+* Search or transform text strings according to locale-specific rules.
+* Query locale information.
+* Convert text strings from one codepage to another, including to or from Unicode encodings such as UTF-8 and UCS-2.
+* Access Unicode-formatted clipboard text."
+
+Package contains source code.
+
+Author: [Alexander Taylor](http://www.altsan.org/) (2008).
+
+2008-03-10: v0.5.2. Free under 'Modified' BSD License.
+
+Find rxuls_052.zip (69.1K) in the Hobbes archive: dev/rexx.
+
 **Texinfo converting tools**
 
 Package contains source code and compiled binaries for Linux and OS/2.
