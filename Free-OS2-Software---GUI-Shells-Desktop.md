@@ -702,6 +702,26 @@ Author: Richard L. Walsh (1998).
 
 Find rwx10.zip (35.7K) in the Hobbes archive: util/wps.
 
+**RxLogin — Really simple REXX login program.**
+
+"RxLogin is a really simple way of securing your OS/2 machine - the program is designed to simply keep prompting for a password until the correct one is entered."
+
+Authors: Darkpoet Productions, Inc. (1997); originally written by Digital Productions.
+
+1997-01-07: v1.0β3.
+
+Find rxlogin1_0b3.zip (4.0K) in the Hobbes archive: dev/rexx.
+
+**RxNumLock — Enable NumLock switch in REXX.**
+
+This DLL only exports a function to turn NumLock to on.
+
+Author: [André Doff](http://home.uni-one.nl/m1), Netherlands (2002).
+
+2002-06-29: Unnumbered release.
+
+Find rxnumlock.zip (22.2K) in the Hobbes archive: dev/rexx.
+
 **SCMouse — Easy access to WarpCenter by mouse moving.**
 
 "SCMouse provides the easy access to WarpCenter when it is overlapped by other windows (```VIEW.EXE``` for example). After starting, it's possible to make WarpCenter visible by moving the mouse pointer to the edge of screen where WarpCenter is placed. To stop SCMouse activity, run the program once more."
