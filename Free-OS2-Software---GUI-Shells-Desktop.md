@@ -546,6 +546,16 @@ Find npswp182.zip (99.0 KB) with source code in the Hobbes archive: util/wps.
 
 See also the [NPS WPS Enhancer website](http://www.sf.airnet.ne.jp/~ts/npswps/index.html) which has the same downloads but includes an LHA package and function reference.
 
+**oo — Work with any WPS object from a prompt or script.**
+
+"oo is a text-mode utility for working with the WPS. You can use it at the commandline or in scripts to: open, locate, and list objects, get info about them, assign setup strings to them, and more."
+
+Author: Richard L. Walsh (2007).
+
+2007-07-03: v1.10. Free under Mozilla Public License.
+
+Find oo110.zip (76.1K) in the Hobbes archive: util/wps.
+
 **PageMage — Virtual desktop.**
 
 "PageMage is a virtual desktop utility for OS/2. Essentially, it allows the user to work on several desktops at once."
@@ -679,6 +689,18 @@ Authors: Richard R. Kurtz and Jeffrey G. Knauth for IBM (1993).
 1993-11-09: v3.04. Free under IBM EWS license.
 
 Find robosave.zip (100.7 KB) in the Hobbes archive: util/wps.
+
+**Rwx — A SOM Class Explorer.**
+
+"Rwx v1.0 is a tool for examining System Object Model (SOM) classes loaded by the OS/2 Workplace Shell. It is implemented as a WPS class that can be used with all versions of OS/2 Warp v3 and v4.
+
+Rwx can list all SOM classes in the WPS process and provide detailed information about each, including a complete listing of its methods. Use Rwx to better understand how a class works and its relationship to other classes, and to identify undocumented methods and classes. You can even use Rwx to create skeleton IDL files for undocumented classes, enabling you to subclass them."
+
+Author: Richard L. Walsh (1998).
+
+1998-01-22: v1.0.
+
+Find rwx10.zip (35.7K) in the Hobbes archive: util/wps.
 
 **SCMouse — Easy access to WarpCenter by mouse moving.**
 
