@@ -4,19 +4,33 @@
 
 **Database Viewers and Editors**
 
+**Account Manager**
+
+"Account Manager is a smple program to store multiple account/password.
+
+It will be useful, I hope so, to all people that, as me, have a lot of e-mail accounts, access to bbs and other userid/password."
+
+Package contains docs in English & Italian.
+
+Author: Mario Sebastiani, Italy (2000).
+
+2000-08-24: Unnumbered release.
+
+Find acmg_016.zip (118.2K) in the Hobbes archive: apps/misc.
+
 **DB2Edit — Database editor.**
 
 "'DB2Edit/2' is a kind of 'Swiss Army Knife' for DB2-databases in OS/2.
 
 'DB2Edit/2' shows table-structures and contents. In addition you can modify table contents (columns data)."
 
-Package contains docs in English & German.
+Package contains source code and docs in English & German.
 
 Author: Lutz Wagner, Germany (2013).
 
 2013-10-11: Unnumbered release.
 
-Find db2edit_20131011.zip (118.5K) with source code in the Hobbes archive: apps/database.
+Find db2edit_20131011.zip (118.5K) in the Hobbes archive: apps/database.
 
 **dBase Info — Database viewer and editor.**
 
@@ -52,9 +66,9 @@ Find ds110.zip (88.9K) in the Hobbes archive: apps/database.
 
 **DirScanner**
 
-"The Program for indexing the greater file archives in the base MySQL. For functioning (working) the program necessary in each indexable directory to create the text file scantype.txt, in first line which must be specified platform (OS), corresponding to applications in given directory, but in the second - type of this application. All types and os are enumerated in SQL-file createfilestable.sql. Necessary presence of file of list of scanned ways: scanurl.lst, in which after scanned way is indicated its virtual FTP or HTTP address."
+"The Program for indexing the greater file archives in the base MySQL. For functioning (working) the program necessary in each indexable directory to create the text file scantype.txt, in first line which must be specified platform (OS), corresponding to applications in given directory, but in the second - type of this application. All types and os are enumerated in SQL-file ```createfilestable.sql```. Necessary presence of file of list of scanned ways: ```scanurl.lst```, in which after scanned way is indicated its virtual FTP or HTTP address."
 
-Package contains docs in English & russian.
+Package contains docs in English & Russian.
 
 Author: Dmitry Yakubovich, Russia (2000).
 
@@ -106,13 +120,15 @@ Find rtf2html.zip (307.1K) in the Hobbes archive: apps/internet/www/util.
 
 **XBIN — Convert files created by BinHex.**
 
-"Xbin converts a file created by BinHex (usually named with one of the extensions ".hex", ".hcx" or ".hqx" into three host-system files suitable for downloading to a Macintosh via macput."
+"Xbin converts a file created by BinHex (usually named with one of the extensions ".hex", ".hcx" or ".hqx" into three host-system files suitable for downloading to macOS via ```macput```."
+
+Package contains C source code.
 
 Authors: Dave Johnson et al. (1984); OS/2 port by Michael O. Thompson (1994).
 
 1984-08-30: v2.3a.
 
-Find xbin21.zip (88.1K) with source code in the Hobbes archive: util/archiver.
+Find xbin21.zip (88.1K) in the Hobbes archive: util/archiver.
 
 ***
 

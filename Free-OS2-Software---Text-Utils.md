@@ -204,6 +204,16 @@ Author: Alec Smecher, Canada (1997).
 
 Find pmbrowse.zip (13.7K) in the Hobbes archive: util/misc.
 
+**UNH — Command line HTML stripper.**
+
+"UNH is an OS/2 command line utility to strip HTML codes from files saved from the WebX or other web browsers."
+
+Author: Don Hawkinson (1999).
+
+1999-05-23: v2.22.
+
+Find unh222.zip (39.0K) in the Hobbes archive: apps/internet/www/util.
+
 ***
 
 **Search / Grep**
@@ -431,6 +441,14 @@ Author: [Alexander Taylor](http://www.altsan.org/) (2008).
 2008-03-10: v0.5.2. Free under 'Modified' BSD License.
 
 Find rxuls_052.zip (69.1K) in the Hobbes archive: dev/rexx.
+
+**tcs — Translate character sets.**
+
+Authors: AT&T (1996); OS/2 port by Kyosuke Tokoro, Japan (2000).
+
+1996-10-23: v1.7.
+
+Find tcs_1-7.zip (310.2K) in the Hobbes archive: util/misc.
 
 **Texinfo converting tools**
 
