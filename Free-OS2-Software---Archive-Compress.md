@@ -249,11 +249,11 @@ Go to the [CABextract website](https://www.cabextract.org.uk/) for downloads for
 
 Package contains docs in English & German.
 
-Author: Lothar Söns, Germany (2017-2018).
+Author: Lothar Söns, Germany (2017-2019).
 
-2018-12-17: v1.05.
+2019-05-26: v1.06.
 
-Find lszipwiz-1.05.zip (397.7K) in the Hobbes archive: util/archiver.
+Find lszipwiz-1.06.zip (399.8K) in the Hobbes archive: util/archiver.
 
 **PMUnZip — View and extract zip files.**
 
