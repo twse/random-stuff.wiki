@@ -356,6 +356,16 @@ Authors: Zhichao Zhang, China (2006-2008); OS/2 port by Mentore Siesto (2011).
 
 Go to the [VoiX website](http://vocaleliminator.sourceforge.net/) for a screenshot and sample song.
 
+**Vorbis**
+
+"Vorbis is a general purpose audio and music encoding format contemporary to MPEG-4's AAC and TwinVQ, the next generation beyond MPEG audio layer 3. Unlike the MPEG sponsored formats (and other proprietary formats such as RealAudio G2 and Windows' flavor of the month), the Vorbis CODEC specification belongs to the public domain. All the technical details are published and documented, and any software entity may make full use of the format without license  fee, royalty or patent concerns."
+
+Authors: Xiph.org Foundation (1994-2018); OS/2 ports by [Brian Havard](http://silk.apana.org.au/vorbis/), Australia (2012), Myung-Hun Ko, South Korea (2008-2017), Dave Yeo (2016).
+
+2018-03-16: libvorbis 1.3.6. Free under 'Modified' BSD License.
+
+Go to the [Xiph.org website](https://www.xiph.org/) for downloads, bug tracker, docs, mailing lists and more.
+
 **WarpAMP Playlist Editor**
 
 "This program was written to facilitate the editing and creation of playlist files for the WarpAMP MPEG audio player program, which only uses the standard file dialog for adding files.
