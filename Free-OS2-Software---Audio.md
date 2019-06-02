@@ -462,7 +462,7 @@ MPlayer has an onscreen display (OSD) for status information, nice big antialias
 
 Authors: Árpád Gereöffy et al. (2000-2019); OS/2 ports by Myung-Hun Ko, South Korea (2008-2016); [Paul Smedley](https://os2ports.smedley.id.au/), Australia (2007).
 
-2016-02-16: v1.3.0 - Last version for OS/2. Free under GPL 2.0 license.
+2019-04-18: v1.4 SubCounter. Free under GPL 2.0 license.
 
 Go to the [MPlayer website](http://www.mplayerhq.hu/) for compilations for other OSes, screenshots, documentation and more.
 
