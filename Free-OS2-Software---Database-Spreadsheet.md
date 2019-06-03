@@ -158,7 +158,7 @@ Authors: Massimiliano Torromeo, Italy (2005-2006); OS/2 port by Gianfilippo Cimm
 
 Find cdfly0_3.zip (249.3K) in the Hobbes archive: apps/database.
 
-**Dattyp — Data entry.**
+**Dattyp — Data entry program.**
 
 Author: Konstantinos Kafetzidis, Greece (2012).
 
