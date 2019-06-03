@@ -14,6 +14,16 @@ Author: Chris Wohlgemuth, Germany (2000-2005).
 
 Find audiocdcreator_056.zip (1.7M) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
+**BatchBurn — Batch files to burn CD-ROMs.**
+
+"BatchBurn is a set of batch files for using CDRECORD and MKISOFS to burn CD-ROMs."
+
+Author: [Martin Vieregg](http://www.hypermake.com/), Germany (2005).
+
+2005-12-12: v3.02.
+
+Find batchburn.zip (67.0K) in the Hobbes archive: apps/mmedia/cd/cd-r.
+
 **binchunker — Convert .bin and .cue files to .iso and .cdr tracks.**
 
 "binchunker converts a CD image in a ".bin / .cue" format (sometimes ".raw / .cue" to a set of .iso and .cdr tracks. The bin/cue format is used by some popular non-Unix cd-writing software, but is not supported on most other CD burning programs. A lot of CD/VCD images distributed on the Internet are in BIN/CUE format, I've been told."
