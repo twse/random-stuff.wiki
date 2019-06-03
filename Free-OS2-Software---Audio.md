@@ -86,6 +86,16 @@ Author: Robert Turner, Canada (1994).
 
 Find gusmix11.zip (25.6K) in the Hobbes archive: apps/mmedia/util/mixers.
 
+**Kexis — Lossless WAV file compressor.**
+
+"Kexis' main goal is to develop prediction and encoding schemes to minimize compressed file size. Kexis strives to be the premier lossless sound encoder."
+
+Authors: Wayde Milas (2000); OS/2 port by Bartosz Tomasik, Poland (2002).
+
+2000-08-29: v0.2.2. Free under GPL 2.0 license.
+
+Find kexis-0_2_2.zip (60.0K) in the Hobbes archive: apps/mmedia/sound/convert.
+
 **LAME — A high quality MP3 encoder.**
 
 LAME is an educational tool to be used for learning about MP3 encoding. The goal of the LAME project is to improve the psycho acoustics, quality and speed of MP3 encoding.
