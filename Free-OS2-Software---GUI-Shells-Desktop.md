@@ -754,6 +754,16 @@ Author: Archimedes L. Trajano / Creative Systems Software, Canada (1994).
 
 Find sppm_004.zip (396.6K) in the Hobbes archive: util/mouse.
 
+**Sit-O-CHIRARI — Nanjaku desktop accessory.**
+
+"Sit-O-CHIRARI is a desktop accessory. Small girl named ‘Serina’ will sit upon current active window."
+
+Author: Takayuki Suwa / Bellefia Productions, Japan (2001-2002).
+
+2002-03-19: v0.05d.
+
+Find chir005d.zip (121.5K) in the Hobbes archive: apps/misc.
+
 **Styler/2**
 
 "Styler/2 is a user interface enhancer for OS/2. Both the aesthetics and the behavior of various OS/2 Presentation Manager windows and controls can be easily modified to meet your needs. You will be able to use bitmaps and shades as titlebar backgrounds, choose any bitmap (of appropriate size) for the window buttons and enable all dialog windows to use your favorite font."
