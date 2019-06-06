@@ -158,6 +158,22 @@ Authors: Massimiliano Torromeo, Italy (2005-2006); OS/2 port by Gianfilippo Cimm
 
 Find cdfly0_3.zip (249.3K) in the Hobbes archive: apps/database.
 
+**DATAPAD (PADHD)**
+
+"DATAPAD (PADHD) is a "scratch pad" to jot notes in and organize small files into. While PADHD is NOT a WORD PROCESSOR It has several features to help make managing notes a lot easier - such as cut, clear, copy, paste, search, undo, and save to ASCII, import ASCII file, and an ASCII dump to the printer. At its simplest it is merely a note pad. At it's most it is a great note organizer for students, teachers, programmers ( source code files and examples ), and any one with a lot of information to handle.
+
+DATAPAD (PADHD) will keep up to 1000 records per data file. The record size can be set between 1-30k per data file at creation time OR changed later to suit the users needs. There can be an unlimited number of data files, so the amount that can be stored is unlimited. Each data file will grow and/or shrink as you add or delete records. Their size is not static. Find notes, source code, or any info when you need it, then copy and paste into almost any program to use it! You can also include up to 50 data files in global searches.
+
+DATAPAD (PADHD) can save you hours of time searching your hard drive for files and makes it easy to organize!"
+
+Package contains source code.
+
+Author: Gary L. Robinson (1995).
+
+1997-11-03: v3.0. Free under GPL 2.0 license.
+
+Find DATAPAD_3-0.zip (1.2M) in the Hobbes archive: apps/database.
+
 **Dattyp — Data entry program.**
 
 Author: Konstantinos Kafetzidis, Greece (2012).
