@@ -238,7 +238,7 @@ Find iconresource100.zip (21.8K) in the Hobbes archive: dev/rexx.
 ## M Runtime — Rexx DLL for mouse support.
 "High-level, easy-to-use, REXX mouse functions with usage example."
 
-Author: André Doff, Netherlands (2011).
+Author: [André Doff](http://home.uni-one.nl/m1), Netherlands (2011).
 
 2011-06-12: v1.00β.
 
