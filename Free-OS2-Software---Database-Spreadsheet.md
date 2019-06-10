@@ -212,6 +212,14 @@ Go to the [SourceForge project page for Rexx/SQL](https://sourceforge.net/projec
 
 **Simple Database-like Programs**
 
+**WatsOnTV — Reads emailed TV listings.**
+
+Author: John Pederson (1995).
+
+1995-06-09: v0.1.
+
+Find wats01v.zip (490.9K) in the Hobbes archive: apps/misc.
+
 ***
 
 **Spreadsheets**
