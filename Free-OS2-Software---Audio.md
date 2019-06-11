@@ -56,6 +56,16 @@ Authors: original Chord by Martin Leclerc and Mario Dorion (1992-2009); Chordii 
 
 Go to the [Chordii website](https://www.vromans.org/johan/projects/Chordii/index.html) for docs, changes from other versions and more. See also the [Project Page](https://sourceforge.net/projects/chordii) at SourceForge for downloads.
 
+**CUE/WAV Extract Utility**
+
+"This is an utility for batch extraction of individual tracks from .CUE/.WAV audio disk images, which for instance, are created by Exact Audio Copy software."
+
+Authors: [George Yohng](http://www.yohng.com/) (2005-2009); OS/2 port by Gianfilippo Cimmino, Italy (2015).
+
+2009-01-11: v1.1. Public Domain.
+
+Go to the [CUE/WAV Extract Utility website](http://www.yohng.com/software/cuewavextract.html) for compiled binaries for Windows and macOS and source code and to view a screenshot.
+
 **ESS Audio Mixer**
 
 Author: Oleg Deribas, Russia (1997).
