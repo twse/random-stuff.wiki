@@ -10,14 +10,14 @@ Author: John Boyce for JBSoft, UK (1993-1995).
 
 Available in the PDA Software Library as jblaunch.opa (13.4K).
 
-## LaunchPad — Palm OS launcher replacement.
+### LaunchPad — Palm OS launcher replacement.
 Author: D. Eric Kenslow (1997).
 
 1997-06-24: v1.11.
 
 Available in the Hand Held Organizer Toolkit as LaunchPad-English-1_1.zip (16.4K).
 
-## McPhling
+### McPhling
 "_McPhling_ allows you to quickly switch from your current application to the previous one by simply swiping your pen from the silkscreen “Apps” button into the upper-left graffiti area. In addition, a swipe from the “Menu” button to the “Apps” button will pop up a list of your most recently used applications (application list) for you to select."
 
 Author: [Mike McCollister](https://www.mikemccollister.com/mike/index.htm) (2009).
@@ -300,6 +300,8 @@ Author: Jeff Jetton (1996).
 Available in the Hand Held Organizer Toolkit as paperclip.zip (2.1K).
 
 ### Pilot Info Manager — Get OS version info, memory use, etc.
+[Download YAHM_2_5_113.prc](http://yahm.palmoid.com/YAHM_2_5_113.prc) (36.7K).
+
 Author: Derek Kwan (1997).
 
 1997-11-11: v1.2.

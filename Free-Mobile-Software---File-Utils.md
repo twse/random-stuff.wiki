@@ -1,3 +1,13 @@
+**DBSORT — Sort databases on the Psion 3a.**
+
+DBSORT is a fast database sort program for the Series 3a. OPL source code is included.
+
+Author: Michael Geary (1993).
+
+1993-11-15: v1.0.
+
+Available in the PDA Software Library.
+
 **Dupes — Psion program.**
 
 "Dupes is a program to identify Duplicate files and give the option to delete selected files on the S3a."
@@ -25,3 +35,11 @@ Author: Tal Dayan, Israel (1992).
 1992-12-01: v1.00.
 
 Available in the Hand Held Organizer Toolkit as sorter.opa (file size to be determined).
+
+**YmFile — File/Database utility (delete, rename, set/clear backup bit, etc.)**
+
+Author: [Ronald H. Nicholson Jr.](http://www.nicholson.com/rhn/palm/) (1997).
+
+1997-01-24: v1.0.
+
+Available in the Hand Held Organizer Toolkit as ymfile.zip (3K).
