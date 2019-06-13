@@ -306,6 +306,16 @@ Author: [Carsten Arnold](http://www.www.ca-arnold.de/e/index.html), Germany (200
 
 Find setregpm090.zip (83.2K) in the Hobbes archive: apps/mmedia/util.
 
+**Shark MP4 Converter — Simple video converter for mobile phones.**
+
+Package contains source code.
+
+Authors: Dávid Horváth / [Dacr Hungary Kft.](https://dacr.hu/), Hungary; OS/2 port by Gianfilippo Cimmino, Italy (2011).
+
+2010-09-14: v1.1. Free under GPL 3.0 license.
+
+Find sharkmp4_1_2.zip (76.6K) in the Hobbes archive: apps/mmedia/video/convert.
+
 **Sound Scheme Editor**
 
 Author: Travis Watford (1996).
