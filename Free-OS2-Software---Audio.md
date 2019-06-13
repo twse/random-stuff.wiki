@@ -172,7 +172,7 @@ Go to the [Mup website](http://www.arkkra.com/) for downloads for other OSes, do
 
 "The ID3 tag is the binary string, placed at the end of the mp3 file. The string contains the song title, artist, album, year of release, a comment and the genre (once you fill it in). It may be empty (just spaces recorded) or non-existant on some files.  
 
-This program is my small contribution to help make editing & renaming MP3 Files easier; Useful after downloading files, copying files from friends or after grabbing music from your own collection. Use at your own risk and enjoy."
+This program is my small contribution to help make editing & renaming MP3 Files easier; Useful after downloading files, copying files from friends or after grabbing music from your own collection."
 
 Author: Charles Cohen, Canada (2001).
 
