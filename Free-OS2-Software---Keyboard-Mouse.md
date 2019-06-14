@@ -1,0 +1,47 @@
+**Keyboard Utilities**
+
+**HPLED - Utility for use with HP SK-2505 multimedia keyboards.**
+
+"HPLED is a small tool for "HP SK-2505" multimedia keyboards. It can turn on/off "messages" LED and lock keyboard."
+
+Package contains C source code.
+
+Author: Alex Samorukov, Russia (2003).
+
+2003-08-15: Unnumbered release.
+
+Find hpled.zip (17.9K) in the Hobbes archive: util/keyboard.
+
+**Keyboard Redefiner**
+
+"KBDREDEF redefines the standard 101/102 keyboard to a customizable layout. The keyboard will be redefined in the PM sessions, OS2 and DOS fullscreen and windowed sessions at the same time. In other words, the keyboard will be redefined in every session except WIN-OS/2 sessions.
+
+KBDREDEF runs under OS/2 Warp 3. It's possible to run under OS/2 2.x, but I didn't test it.
+
+KBDREDEF may be invoked from either an OS/2 command line or as program object on the desktop. Invoking the program without any options will load the default layout file (which is the KBDREDEF.KBD file), and redefine the keyboard. The original keyboard layout (which is active when you started KBDREDEF) will be saved, and you can switch by a "hotkey" between two layouts.
+
+You can define your own keyboard layout as you like to use it with the built-in Layout Editor. You can define so much layouts as much you want. Different layouts will be saved in different files, which have a .KBD extension."
+
+Package contains docs in English & Hungarian.
+
+Author: Ferenc Pál, Hungary (1996).
+
+1996-03-10: v1.00.
+
+Find kbdredef.zip (32.5K) in the Hobbes archive: util/keyboard.
+
+**Win95Key**
+
+"This program is intended to assign actions on key pressing in OS/2 PM environment, It allows to use Windows specific keys and multimedia keyboards as well. For example, you can call **WarpCenter** menu by pressing Windows button or launch Mozilla by pressing **Ctrl-Shift-M**. The program is written in the way that allows to assign new actions easily and (for developers) to increase its functionality using plugin scheme. Starting from version 3, the **kbdfix** utility is included in the package. It allows to use keys that do not return correct scancode in OS/2 PM and cannot be used in OS/2 in standard manner (e.g. **Power** and **Sleep** buttons and some Multimedia buttons)."
+
+Package contains C source code.
+
+Authors: Viktor Remennik, Alex Samorukov, Nikolay Kolosov, Russia (2003).
+
+2003-08-20: v3.09.
+
+Find win95key7_v309.zip (649.5K) in the Hobbes archive: util/keyboard.
+
+***
+
+**Mouse**
