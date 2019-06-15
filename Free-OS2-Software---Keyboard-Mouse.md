@@ -1,6 +1,6 @@
 **Keyboard Utilities**
 
-**HPLED - Utility for use with HP SK-2505 multimedia keyboards.**
+**HPLED — Utility for use with HP SK-2505 multimedia keyboards.**
 
 "HPLED is a small tool for "HP SK-2505" multimedia keyboards. It can turn on/off "messages" LED and lock keyboard."
 
@@ -29,6 +29,16 @@ Author: Ferenc Pál, Hungary (1996).
 1996-03-10: v1.00.
 
 Find kbdredef.zip (32.5K) in the Hobbes archive: util/keyboard.
+
+**SWAPDCP — List and/or swap keys in ```KEYBOARD.DCP```.**
+
+Package contains C source code.
+
+Author: [Ned Konz](http://bike-nomad.com/) (1992).
+
+1992-06-13: Unnumbered release.
+
+Find swapdcp.zip (19.2K) in the Hobbes archive: util/system.
 
 **Win95Key**
 
