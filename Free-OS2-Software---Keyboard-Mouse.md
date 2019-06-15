@@ -14,13 +14,13 @@ Find hpled.zip (17.9K) in the Hobbes archive: util/keyboard.
 
 **Keyboard Redefiner**
 
-"KBDREDEF redefines the standard 101/102 keyboard to a customizable layout. The keyboard will be redefined in the PM sessions, OS2 and DOS fullscreen and windowed sessions at the same time. In other words, the keyboard will be redefined in every session except WIN-OS/2 sessions.
+"```KBDREDEF``` redefines the standard 101/102 keyboard to a customizable layout. The keyboard will be redefined in the PM sessions, OS2 and DOS fullscreen and windowed sessions at the same time. In other words, the keyboard will be redefined in every session except WIN-OS/2 sessions.
 
-KBDREDEF runs under OS/2 Warp 3. It's possible to run under OS/2 2.x, but I didn't test it.
+```KBDREDEF``` runs under OS/2 Warp 3. It's possible to run under OS/2 2.x, but I didn't test it.
 
-KBDREDEF may be invoked from either an OS/2 command line or as program object on the desktop. Invoking the program without any options will load the default layout file (which is the KBDREDEF.KBD file), and redefine the keyboard. The original keyboard layout (which is active when you started KBDREDEF) will be saved, and you can switch by a "hotkey" between two layouts.
+```KBDREDEF``` may be invoked from either an OS/2 command line or as program object on the desktop. Invoking the program without any options will load the default layout file (which is the ```KBDREDEF.KBD``` file), and redefine the keyboard. The original keyboard layout (which is active when you started ```KBDREDEF```) will be saved, and you can switch by a "hotkey" between two layouts.
 
-You can define your own keyboard layout as you like to use it with the built-in Layout Editor. You can define so much layouts as much you want. Different layouts will be saved in different files, which have a .KBD extension."
+You can define your own keyboard layout as you like to use it with the built-in Layout Editor. You can define so much layouts as much you want. Different layouts will be saved in different files, which have a ```.KBD``` extension."
 
 Package contains docs in English & Hungarian.
 
@@ -34,7 +34,7 @@ Find kbdredef.zip (32.5K) in the Hobbes archive: util/keyboard.
 
 Package contains C source code.
 
-Author: [Ned Konz](http://bike-nomad.com/) (1992).
+Author: Ned Konz (1992).
 
 1992-06-13: Unnumbered release.
 
