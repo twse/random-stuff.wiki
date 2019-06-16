@@ -269,7 +269,7 @@ Notes: The Windows version has got two FON files included. They contain the VIO 
 
 Author: [Martin Vieregg](http://www.hypermake.com/), Germany (1998-2016).
 
-2016-10-21: v1.00β12.
+2016-10-21: v1.00 β12.
 
 Download compiled versions for Windows and OS/2 in this [page](http://www.hypermake.com/english/n015.html) and binaries for beta versions for Windows, macOS, Linux and OS/2 in this [page](http://www.hypermake.com/english/betatest.html).
 

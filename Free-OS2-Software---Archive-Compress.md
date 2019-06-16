@@ -50,7 +50,7 @@ Simple Zipshell consists of only some lines of Rexx-code which will create 6 pro
 
 Package contains docs in English & German.
 
-Author: [Martin Vieregg](http://www.hypermake.de/), Germany (1993-1998).
+Author: [Martin Vieregg](http://www.hypermake.com/), Germany (1993-1998).
 
 1998-08-24: v2.1.
 
