@@ -142,7 +142,7 @@ Find mvoldpm.zip (22.8K) in the Hobbes archive: apps/mmedia/util/mixers.
 
 Minta allows easy editing of multiple files, either one by one or all at once. Among its various features, the program provides an easy-to-use PM interface, WPS support and a broad range of configuration options."
 
-Package contains source code.
+Package contains C source code.
 
 Author: [Thorsten Thielen](http://www.c2226.de/), Germany (1998-2003).
 
@@ -476,7 +476,7 @@ Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceFor
 
 **MPG123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and It is considered one of the fastest and best mp3 players!
 
-Authors: Michael Hipp, Thomas Orgis et al. (1997-2019); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
+Authors: Michael Hipp, Thomas Orgis et al. (1997-2019); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
 
 2016-01-31: v1.23.0 - Last version for OS/2. Free under LGPL 2.1 license.
 
@@ -544,9 +544,9 @@ Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other
 
 VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
 
-Authors: [VideoLAN](http://www.videolan.org/) et al. (1996-2019), OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
+Authors: [VideoLAN](http://www.videolan.org/) et al. (1996-2019); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
 
-2019-01-10: v3.0.6. Free under GPL 2.0 license.
+2019-06-08: v3.0.7. Free under GPL 2.0 license.
 
 Go to the [VLC website](http://www.videolan.org/vlc) for downloads for other OSes, screenshots, source code, wiki and more.
 
@@ -626,17 +626,17 @@ Find ultra120.zip (337.5K) in the Hobbes archive: apps/mmedia/music/mod/players.
 
 Package includes REXX programs to read EMail messages, IRC, date/time and timer.
 
-Authors: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada (1996-1997); originally by Jim Little (1996).
+Authors: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1996-1997); originally by Jim Little (1996).
 
 1997-12-22: v2.01.
 
-Find btalk201.zip (238.2K) in the Hobbes archive: apps/speech or download it in the author's website.
+Find btalk201.zip (238.2K) in the Hobbes archive: apps/speech or download it from the author's site.
 
 **Festival**
 
 "Festival offers a general framework for building speech synthesis systems as well as including examples of various modules. As a whole it offers full text to speech through a number APIs: from shell level, though a Scheme command interpreter, as a C++ library, and an Emacs interface."
 
-Authors: University of Edinburgh et al. (1997-2017); OS/2 port by [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada (2000).
+Authors: University of Edinburgh et al. (1997-2017); OS/2 port by [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (2000).
 
 1999-11-21: v1.4.1 - Last version for OS/2.
 

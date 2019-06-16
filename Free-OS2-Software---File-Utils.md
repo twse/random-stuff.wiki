@@ -90,7 +90,7 @@ Find vfatmon12.zip (146.6K) in the Hobbes archive: util/disk.
 
 Package contains C source code and docs in English & Russian.
 
-Author: Sergey Posokhov, Russia (1998).
+Author: [Sergey Posokhov](http://www.r-5.org/books/computers/), Russia (1998).
 
 1998-12-28: v1.1.
 
@@ -108,11 +108,13 @@ Find clone_kill.zip (141.0K) in the Hobbes archive: util/file.
 
 **DelDat — Temporary directory cleaner.**
 
+Package contains docs in German.
+
 Author: Carsten Nimz, Germany (1999).
 
 1999-08-18: v1.0.
 
-Find deldat10.zip (44.2K) with German documentation in the Hobbes archive: util/disk.
+Find deldat10.zip (44.2K) in the Hobbes archive: util/disk.
 
 **del_ea — Removes EAs recursively from all files of a directory tree.**
 
@@ -139,6 +141,24 @@ Author: Joe DiAdamo, Canada (1997).
 1997-01-30: v1.35. Free under IBM EWS license.
 
 Find phenx135.zip (91.3K) in the Hobbes archive: util/disk.
+
+**HPFSPm — PM utility for HPFSRem.**
+
+Author: Stefano Zamprogno / TIME Soft, Italy (1996).
+
+1996-08-12: v1.2.
+
+Find hpfspm12.zip (120.8K) in the Hobbes archive: util/disk.
+
+**PM UNDELETE — Tool for quick recovery of deleted files.**
+
+"PM UNDELETE is a GUI program for quick recovery of deleted files."
+
+Author: Ralf Hauser / IBM T.J. Watson Research Center (1995).
+
+1995-09-19: v1.51.
+
+Find pmund151.zip (82.5K) in the Hobbes archive: util/disk.
 
 **PM WIPE — Delete files and subdirectories permanently.**
 
@@ -224,13 +244,17 @@ Author: Kai-Uwe Rommel, Germany (1995).
 
 Find forall72.zip (30.5K) in the Hobbes archive: util/disk.
 
-**PM File Finder — OS/2 PM program (8.3 filenames only).**
+**PM File Finder — OS/2 PM program.**
+
+Notes: This program only supports 8.3 filenames.
+
+Package contains source code.
 
 Author: Jerry Weldon / Eikon Systems, Inc. (1988).
 
 1988-01-11: v1.00.
 
-Find osfindr.zip (18.9K) with source code in the Hobbes archive: util/disk.
+Find osfindr.zip (18.9K) in the Hobbes archive: util/disk.
 
 **SOS Utilities — File finder and directory tree printer.**
 
@@ -340,7 +364,7 @@ Find renhtml1.zip (38.8K) with source code in the Hobbes archive: apps/internet/
 
 It takes the first 8 characters of a filename and the first 3 character after the last dot in that filename to constitute a DOS compatible filename. Periods in the first 8 characters will be eliminated. Incompatible characters will be vaporised. Then some filename conflict checking will be made, and if found, it will stamp a ~# before the period or at the end of the filename to differ them. On HPFS, since filenames are always in alphanumeric order, ~# will be incremented by their respective long filename sorting order."
 
-Author: [Samuel Audet](http:.//www.step.polymtl.ca/~guardia/), Canada (1998).
+Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998).
 
 1998-02-28: v1.0.
 
@@ -460,6 +484,18 @@ Find syncdir15.zip (16.2K) in the Hobbes archive: util/file.
 
 **Testing**
 
+**BIGNAME — Names files and folders that do not obey DOS 8.3 convention.**
+
+"This program names the files in a partition that do not obey the DOS 8.3 naming convention. It can be used to identify those files that will not be backed up by DOS backup utilities."
+
+Package contains C source code.
+
+Author: James L. Dean (1993).
+
+1993-01-29: Unnumbered release.
+
+Find bigname.zip (19.2K) in the Hobbes archive: util/file.
+
 **Butcher — Small utility to make small volumes from large files.**
 
 "Butcher is a small utility which will help you to make volumes in size, you prefer, from large files."
@@ -481,3 +517,13 @@ Author: Keith Merrington, Netherlands (2015).
 2015-04-20: v1.0.
 
 Find LNameChk.zip (74.2K) in the Hobbes archive: util/disk.
+
+**Names — File names and attributes checker.**
+
+"This application checks files on HPFS and JFS drives. It changes cas of names, revises differences between file and WPS object names and changes file attributes."
+
+Author: [Sergey Posokhov](http://www.r-5.org/books/computers/), Russia (1999-2013).
+
+2013-09-16: v1.8.
+
+Find names-v18.zip (45.7K) in the Hobbes archive: util/disk.

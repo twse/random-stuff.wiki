@@ -38,7 +38,7 @@ Go to the [binchunker website](http://he.fi/bchunk/) for recent versions and mor
 
 "Initially, I made a simple REXX script that used Leech and L3Enc 1.0 for OS/2 to easily dump a part of a CD to MP3, but then it became more complex with ToMPG (which is nonetheless 7 times faster than L3Enc!!) converted with Win32-OS/2."
 
-Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001).
+Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998-2001).
 
 1998-02-05: v1.10.
 
@@ -48,7 +48,7 @@ Find cd2mp3110.zip (27.6K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 Package contains source code.
 
-Author: [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1998-2001).
+Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998-2001).
 
 2009-06-04: v1.14b.
 
@@ -194,6 +194,16 @@ Author: Kenneth A. Kahn for IBM Poughkeepsie N.Y. (1999).
 
 Find bootos2.zip (330.6K) in the Hobbes archive: util/system.
 
+**Comment — REXX procedure to manage file comment extended attributes.**
+
+"Comment.Cmd is a REXX program that allows you to display and change file comments from the command line."
+
+Author: Christopher J. Madsen (1996).
+
+1996-04-04: v1.10. Free under GPL 2.0 license.
+
+Find comnt110.zip (14.3K) in the Hobbes archive: util/file.
+
 **Disk Label Utility**
 
 Author: Jim Huang (1990).
@@ -201,6 +211,16 @@ Author: Jim Huang (1990).
 1990-09-15: v1.00.00b.
 
 Find dlabel.zip (17.6K) in the Hobbes archive: util/disk.
+
+**DISKUSE**
+
+"DISKUSE is a 32-bit, multi-threaded OS/2 Presentation Manager (PM) application written in C which displays your drive usage in a graphical manner (color pie chart with optionally displayed percentages)."
+
+Author: Enrico Zapanta, Canada (1994).
+
+1994-09-11: v1.5. Free under GPL 2.0 license.
+
+Find diskuse.zip (135.9K) in the Hobbes archive: util/disk.
 
 **EMT4PM — Diskette imager.**
 
@@ -210,7 +230,7 @@ Author: [Daniel Valot](http://dvalot.free.fr/), France (1990-2011).
 
 2011-02-01: v4.39.
 
-Download this utility from the author's site by using the OS/2 programs page.
+Download this utility from the author's site through the OS/2 programs page.
 
 **FAT32 Blanker — Helps with formatting FAT32 partitions under OS/2.**
 
@@ -223,6 +243,22 @@ Author: Alfredo Fernández Díaz, Spain (2004).
 2004-12-15: v0.1.5.
 
 Find f32blank.zip (16.8K) in the Hobbes archive: util/disk.
+
+**Hogger — Shows disk space usage statistics by directory.**
+
+"This program allows the user to determine how much data is in a directory tree, not just a single directory. When the program is run, the user is asked to select a directory. The user does this by selecting a file within the directory of choice. Once the directory has been selected, the program will look at all files in all directories, and collect sizing information.
+
+Once the program has selected its data, it produces a chart. The chart may be viewed as either a Bar or Pie chart. Letters are used as symbols for the directories in the chart. Under the chart there is a list box filled symbols, each directories name and the exact size in Kilobytes held under that sub-directory.
+
+This program is useful for determining the true allocation of your hard drives space. This way you know where to focus cleaning efforts. It can also be helpful for determining how many disks will be needed to copy an entire directory structure."
+
+Package contains C Source code.
+
+Author: Jason Henriksen (1994).
+
+1994-02-08: v2.0.
+
+Find hogger2.zip (110.1K) in the Hobbes archive: util/disk.
 
 **HPFSUtil — HPFS drive tester.**
 
@@ -348,6 +384,16 @@ Find writboot.zip (33.9K) in the Hobbes archive: util/disk.
 
 **Hard Disk Analysis, Repair, Recovery**
 
+**DirSize — Display file/directory space usage on drives.**
+
+"DirSize lists directories and subdirectories and tells you how much space it consumes. It is possible to get the list sorted by size, and also to prevent reporting directories that do not meet a "minimum size" for reporting."
+
+Author: Paul Gallagher, Australia (1993).
+
+1993-02-23: v1.0.
+
+Find dsize10.zip (5.9K) in the Hobbes archive: util/disk.
+
 **DriveCheck — Graphical REXX wasted drive space scanner.**
 
 "DriveCheck is a REXX program to scan a drive and determine wasted space for both the HPFS and FAT file systems."
@@ -368,6 +414,16 @@ Author: Per Bjälevik / TauZero Systems, Sweden (1996).
 
 Find dstat105.zip (22.9K) in the Hobbes archive: util/disk.
 
+**FileSize — Tiny file size totalizer.**
+
+"This prorgam lets you measure the size of a single file or a whole directory structure just by dragging a file (or directory) icon and dropping into it."
+
+Author: Newton C. Sanches, Brazil (1997).
+
+1996-08-18: v0.6.
+
+Find filsiz06.zip (23.9K) in the Hobbes archive: util/disk.
+
 **File System Tool — Check HPFS and FAT partitions.**
 
 "fst (File System Tool) is a tool for checking filesystems, like CHKDSK, and for displaying information about filesystems. Currently, fst supports HPFS and FAT (FAT support is quite untested). Unlike CHKDSK, fst does not fix the errors it finds. I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a single day. I wanted to know exactly what's going wrong."
@@ -379,6 +435,16 @@ Author: Eberhard Mattes, Germany (1996).
 1996-08-13: v0.3f. Free under GPL 2.0 license.
 
 Find fst03f.zip (133.9K) in the Hobbes archive: util/disk.
+
+**FS2 — File size calculation and reporting utility.**
+
+"FS2 displays file information, the total size of a file or group of files, and calculates total amount of disk space actually allocated for the file(s). It also has an option to test if files will fit on a drive. HPFS long names are recognized."
+
+Author: Donna Campanella (1992).
+
+1992-07-28: v2.0.
+
+Find fs2.zip (15.4K) in the Hobbes archive: util/disk.
 
 **KNOWDISK**
 

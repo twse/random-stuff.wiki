@@ -168,6 +168,18 @@ Find krn.zip (18.7 KB) in the Hobbes archive: util/file.
 
 **Other Text Utils**
 
+**cols — Simple text filter to format text files in columns.**
+
+"This program allows printing ASCII text in several columns without losing any information. Lines which don't fit in one column are broken and overlapping text is taken to the next line. It is possible to break the text between words only."
+
+Package contains source code.
+
+Author: Ralf Seidel, Germany (1994).
+
+1994-05-25: Unnumbered release. Free under GPL 2.0 license.
+
+Find cols.zip (10.2K) in the Hobbes archive: util/disk.
+
 **CpPal — Change encoding in Presentation Manager programs.**
 
 "CpPal uses drag and drop to let you query and change the codepages used by PM-based programs that are already running. Its primary purpose is to let the occasional users of non-Latin-1 languages view text in those languages more easily.
@@ -368,7 +380,7 @@ Find strrpl004.zip (30.2K) in the Hobbes archive: util/file.
 
 Author: Harald Kipp, Germany (1997).
 
-1997-05-07: v1.0.
+1997-05-07: v1.0. Free under 'Original' BSD License.
 
 Find brane10.zip (40.1 KB) in the Hobbes archive: util/convert.
 
@@ -545,7 +557,7 @@ Authors: Eugene Romanenko, Russia (2006-2007), Dmitry A. Kuminov, Russia (2010-2
 
 2019-01-08: v1.41 RC4. Free under CDDL and LGPL 2.1 licenses.
 
-See the [TRAC project page](http://trac.netlabs.org/lucide/) to view the source code online or report bugs.
+Go to the [TRAC project page](http://trac.netlabs.org/lucide/) to view source code online or report bugs.
 
 Find this utility in the Netlabs FTP server. Additional language files also available as WarpIN installers:
 * V Čeština - lucide_cz.wpi (8.06 KB)
