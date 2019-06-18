@@ -22,7 +22,21 @@ Authors: Glenn Washburn, Paul E. Jones, Mauro Gilardi (2007-2009); OS/2 port by 
 
 Find aescrypt_305_os2.zip (57.5K) in the Hobbes archive: util/encrypt.
 
-**GnuPG — The Universal Crypto Engine**
+**DIGEST**
+
+"The DIGEST program is a utility for creating message digests for files. Its main purpose is that it can be extended for new message digest algorithms by simply creating a special Dynamic Link Library. Currently included are the popular MD5 and SHA-1 so OS/2 users now have a native program for SHA-1. The idea is based on JACKSUM which is a Java program for many message digests."
+
+Package contains C source code.
+
+Author: Axel Meiss, Germany (2004-2006).
+
+2006-03-20: Unnumbered release.
+
+Downloads available in the Hobbes archive in util/encrypt
+* OS/2 WARP 3.0 - digest.zip (85.4K)
+* OS/2 WARP 4.5 - digesta.zip (87.2K)
+
+**GnuPG — The Universal Crypto Engine.**
 
 GnuPG is a command line tool without any graphical user interface. It is an universal crypto engine which can be used directly from a command line prompt, from shell scripts, or from other programs. Therefore GnuPG is often used as the actual crypto backend of other applications. 
 
@@ -87,6 +101,42 @@ Authors: Michal Nečásek, Daniel Hellerstein (1999-2003).
 2003-02-28: v1.02.
 
 Find rxbf_102.zip (17.8K) in the Hobbes archive: util/encrypt.
+
+**RxCRC32 — A REXX extension DLL for efficiently calculating CRC-32 checksums of files/buffers/strings.**
+
+Author: Mads Orbesen Troest / SIRIUS Cybernetics, Denmark (1998-2000).
+
+1998-01-24: v1.00.
+
+Find rxcrc32.zip (36.1K) in the Hobbes archive: dev/rexx.
+
+**RXGWA1 — EBCDIC to ASCII REXX functions.**
+
+"The included Dynamic Link Library (RXGWA.DLL) contains functions to convert ASCII to EBCDIC - a2e() and EBCDIC to ASCII - e2a().
+
+They are particularly useful in writing APPC & CPI-C REXX applications on OS/2 computer for communications with mainframes."
+
+Package contains C source code.
+
+Author: Gerald W. (Jerry) am Ende, Germany (1993).
+
+1993-03-13: v1.00.
+
+Find rxgwa1.zip (14.1K) in the Hobbes archive: dev/rexx.
+
+**RxHash — Associative arrays for REXX.**
+
+"Associative arrays are indexed data structures which use arbitrary data as keys. Where a ‘normal’ array idenifies a value by its location in the array structure, associative arrays associate values with their keys, which are often useful application-specific data in themselves. This concept is widely used in scripting applications; for instance, Rexx’s stem variables are a form of associative array.
+
+While they are a form of associative array, stem variables in ANSI Rexx don’t provide two useful features: an operation to enumerate the keys in use in the array, and operations which act on the array as a whole, especially copying and passing to a function. The RxHash package is a set of routines for manipulating associative arrays which can be copied and passed as function arguments. It includes functions to convert between RxHash arrays and stem variables, and C language functions which can be used by other Rexx loadable libraries to generate and modify RxHash arrays."
+
+Package contains C source code.
+
+Author: Patrick TJ McPhee (2003).
+
+2003-05-26: v1.0.0. Free under Mozilla Public License.
+
+Find rxhash100.zip (68.0K) in the Hobbes archive: dev/rexx.
 
 **TeaTime — File encrypter/decrypter.**
 
