@@ -78,7 +78,7 @@ Find krypto-0.41.zip (23.2K) in the Hobbes archive: util/encrypt.
 
 "MCrypt encrypts a specified file with a password and code without deleting the source file."
 
-Author: [André Doff](http://home.uni-one.nl/m1), Netherlands (2017).
+Author: [André Doff](http://home.uni-one.nl/m1), Netherlands (2001-2017).
 
 2017-12-29: v1.12.
 
