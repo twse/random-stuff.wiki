@@ -180,6 +180,42 @@ Find drbmw-1.0.1.zip (369.6K) in the Hobbes archive: util/backup.
 
 ***
 
+**Checksum**
+
+**PMCRC32 — SFV & MD5 File Checker.**
+
+"PMCRC32 is a OS/2 PM Checksum Checker needed for creating/checking so called "SFV Files" as like WINSFV for Windows.
+
+It can handle all SFV's created with all versions (even exotic ones) of checkers on Windows and Linux Operating Systems."
+
+Author: Reinhard Berger, Germany (1999-2002).
+
+2002-11-21: v2.0.115.
+
+Find pmcrc32.zip (566.1K) in the Hobbes archive: util/misc.
+
+**PMDigest — Calculates MD5 and SHA256 sums.**
+
+Author: Gunner Prießnitz, Canada (2007).
+
+2007-07-09: v1.0.
+
+Find pmdigest.zip (67.6K) in the Hobbes archive: util/file.
+
+**PMUUE (Presentation Manager UUENCODER/UUDECODER)**
+
+"PMUUE stands for Presentation Manager Unix-to-Unix Encoder/Decoder. It is used to encode and decode Unix-to-Unix encoded files (commonly known as UUencoded files.)
+
+Using text only mail readers, it is not possible to send binary files through E-mail because of the possibility of non-ASCII characters being lost or converted to other characters. A utility, such as PMUUE, will convert a binary file into a set of ASCII characters (UUencoded format) which can be sent through E-mail and converted back into binary format once the destination is reached."
+
+Author: Colin Vernon, UK (1996).
+
+1996-08-12: v1.44.
+
+Find pmuue114.zip (63.4K) in the Hobbes archive: util/archiver.
+
+***
+
 **EXE Compressors, Packers, Unpackers**
 
 **E_WISE — Unpack files from Wise Installshield installers.**
