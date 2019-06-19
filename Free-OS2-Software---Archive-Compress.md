@@ -255,14 +255,6 @@ Author: Lothar Söns, Germany (2017-2019).
 
 Find lszipwiz-1.06.zip (399.8K) in the Hobbes archive: util/archiver.
 
-**PMUnZip — View and extract zip files.**
-
-Author: Gunner Prießnitz, Canada (2007).
-
-2007-12-07: v1.0.
-
-Find pmunzip.zip (70.6K) in the Hobbes archive: util/archiver.
-
 **NELite — Experimental NE file repacker.**
 
 "NELite packs programs, libraries and drivers that are stored in segmented NE (New Executable) format. Actually, you could use LX lite to convert them to paged LX (Linear eXecutables) since the LX format does not have the simple ```/Exepack:1``` "compression", but also the much better ```/Exepack:2```. But the NE format has a small header and ancillary expenses. And ```/Exepack:2``` compressed files do not compress as good as ```Exepack:1``` or no compression and then using a usual ZIP/ARJ/RAR file compressor."
@@ -272,6 +264,14 @@ Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2002-2004).
 2004-06-30: Unnumbered release.
 
 Find nelite.zip (101.3K) in the Hobbes archive: util/archiver.
+
+**PMUnZip — View and extract zip files.**
+
+Author: Gunner Prießnitz, Canada (2007).
+
+2007-12-07: v1.0.
+
+Find pmunzip.zip (70.6K) in the Hobbes archive: util/archiver.
 
 **rxGZlib — GZIP compression procedures for OS/2 REXX.**
 
@@ -313,4 +313,4 @@ Authors: Jens Bäckman, Ulrich Möller, Netlabs et al. (1997-2016).
 
 2016-01-25: v1.0.22. Free under GPL 2.0 license.
 
-Find warpin-1-0-22.zip (1.2M) in the Hobbes archive: util/archiver.
+Find warpin-1-0-22.zip (1.2MB) in the Hobbes archive: util/archiver.
