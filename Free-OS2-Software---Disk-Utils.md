@@ -612,11 +612,23 @@ Find tvfs211 as an executable file in the Hobbes archive or as a zipped archive 
 
 "It's a replacement for the Logical Volume Manager Graphical Interface (lvmgui) on the OS/2 Warp Family. It supports FAT32, NTFS and Linux partitions."
 
+Package contains source code.
+
 Author: Frank Ambacher, Germany (2005).
 
 2005-12-17: v1.1.5.
 
-Find hdman115.zip (219.9K) with source code in the Hobbes archive: util/disk.
+Find hdman115.zip (219.9K) in the Hobbes archive: util/disk.
+
+**QDiskUsage**
+
+"QDiskUsage generates a navigatable pie chart of your directory so you can easily find the largest dir or file on your disk!"
+
+Authors: Alexander Pilloud (2007-2010); OS/2 port by Elbert Pol, Netherlands (2010)
+
+2010-06-02: v1.0.4. Free under GPL 2.0 license.
+
+Find this utility in the Netlabs FTP server.
 
 **RxLVM — REXX library for Logical Volume Manager.**
 
