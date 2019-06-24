@@ -60,7 +60,7 @@ Find cd2mp3pm114b.zip (27.6K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 Authors: Andreas Müller, Denis Leroy et al. (2002-2005); OS/2 ports by Nikolay Kolosov, Russia (2006), Chris Wohlgemuth, Germany (2000).
 
-Free under GPL 2.0 license.
+2005-11-28: v1.2.1 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, optical drives supported in the program and more.
 
