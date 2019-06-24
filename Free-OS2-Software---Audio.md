@@ -534,11 +534,21 @@ One of the most interesting features of SMPlayer: it **remembers the settings of
 
 SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles. "
 
-Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherrer (2014-2017).
+Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Switzerland (2014-2017).
 
 2017-01-20: v17.1.0GA - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other OSes, screenshots, version history and more.
+
+**SMTube — YouTube browser for SMPlayer.**
+
+"SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
+
+Authors: Ricardo Villalba, Spain et al. (2013-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Switzerland (2014-2016).
+
+2016-07-03: v16.7.2 - Last version for OS/2. Free under GPL 2.0 license.
+
+Go to the [SMTube website](http://www.smtube.org/) for Windows and Linux binaries, source code and more.
 
 **VLC media player — Audio player capable of playing videos.**
 
