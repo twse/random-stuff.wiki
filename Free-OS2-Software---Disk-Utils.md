@@ -254,7 +254,7 @@ Once the program has selected its data, it produces a chart. The chart may be vi
 
 This program is useful for determining the true allocation of your hard drives space. This way you know where to focus cleaning efforts. It can also be helpful for determining how many disks will be needed to copy an entire directory structure."
 
-Package contains C Source code.
+Package contains C source code.
 
 Author: Jason Henriksen (1994).
 
@@ -339,7 +339,7 @@ The program offers the following features:
 * Selection out of up to 26 drives in enhanced mode.
 * Support of all standard diskette formats (DD, HD, ED) as well as special formats for logical EXTDSKDD-drives.
 * Quick format function. It deletes all system areas of a diskette, but takes all bad sectors into consideration.
-* Exchange boot sector This function allows to exchange the boot sector of the inserted diskette against a new one, which will allow you to start your system off the hard disk without removing the diskette, if this diskette doesn't contain an operating system.
+* Exchange boot sector. This function allows to exchange the boot sector of the inserted diskette against a new one, which will allow you to start your system off the hard disk without removing the diskette, if this diskette doesn't contain an operating system.
 * Safety warning for non-empty diskettes. This warning may be switched off.
 
 Author: Noller & Breining Software (2000-2015).
@@ -448,6 +448,18 @@ Author: Donna Campanella (1992).
 
 Find fs2.zip (15.4K) in the Hobbes archive: util/disk.
 
+**Information & Sets for JFS**
+
+It is small util for JFS. Need to look for SuperBlock or set next chkdsk state.
+
+Package contains docs in English & Russian.
+
+Author: Pavel Shtemenko, Russia (2004).
+
+2004-05-29: v1.2.
+
+Find isj.zip (34.2K) in the Hobbes archive: util/disk.
+
 **KNOWDISK**
 
 "Knowdisk allows a user to view their HD setup. It also graphs out using bar graphs the free and used space."
@@ -457,6 +469,16 @@ Author: Pete Graszer (1995).
 1995-06-23: v1.3.
 
 Find knowdisk.zip (413.2K) in the Hobbes archive: util/disk.
+
+**lateautocheck — Speed up CHKDSK after unexpected reboot.**
+
+"```lateautocheck``` is an replacement for OS/2's default procedure to check the file systems after an unexpected reboot. It will significantly speed up the filesystem check of all volumes except for the boot volume. If you are testing hardware or software or if you are a driver programmer, you will probably like this tool. Depending on your hardware and software configuration, the speed up may be up to a factor of 10. It depends on the number of physical disks. The more, the better. Much memory is helpful, too."
+
+Author: [Marcel Müller](http://maazl.de/), Germany (2004).
+
+2004-01-19: v0.1.
+
+Find lateautocheck.zip (5.0K) in the Hobbes archive: util/disk.
 
 **PMTreeSize**
 
