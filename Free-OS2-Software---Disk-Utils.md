@@ -68,7 +68,7 @@ Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for rec
 
 "DVDAuthor is a set of tools to help you author the file and directory structure of a DVD-Video disc, including programmatic commands for implementing interactive behaviour."
 
-Authors: originally by Scott Smith (2002-2010); maintained by Lawrence D'Oliveiro (2010-2017); OS/2 ports by Nikolay Kolosov, Russia (2004-2007); [Paul Smedley](https://os2ports.smedley.id.au/), Australia (2012).
+Authors: originally by Scott Smith (2002-2010); maintained by Lawrence D'Oliveiro, New Zealand (2010-2017); OS/2 ports by Nikolay Kolosov, Russia (2004-2007); [Paul Smedley](https://os2ports.smedley.id.au/), Australia (2012).
 
 2012-08-20: v0.7.1 - Last version for OS/2. Free under GPL 2.0 license.
 
