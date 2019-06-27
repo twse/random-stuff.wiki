@@ -30,11 +30,13 @@ Find privf.zip (54.3K) in the Hobbes archive: util/wps.
 
 "MShell is an alternative, simple, mini shell for OS/2 2.X that uses the replaceable shell architecture of the Workplace Shell. With this architecture and their own EXE, programmers can easily make OS/2 a turnkey platform."
 
+Package contains source code.
+
 Author: Monte Copeland / IBM Boca Raton (1992-1994).
 
 1994-10-20: v1.0. Free under IBM EWS license.
 
-Find mshell.zip (57.7 KB) with source code in the Hobbes archive: util/wps.
+Find mshell.zip (57.7K) in the Hobbes archive: util/wps.
 
 ***
 
@@ -42,7 +44,7 @@ Find mshell.zip (57.7 KB) with source code in the Hobbes archive: util/wps.
 
 **KeyMaster Pro — Hot keying utility.**
 
-"KeyMaster Pro (KMP) is a simple yet very useful "hot keying" utility and allows you to launch your favorite applications and utilities using a key combination, from anywhere in the system (except for full-screen sessions). The key combinations supported are almost all sequences of the type Ctrl-Shift-Key."
+"KeyMaster Pro (KMP) is a simple yet very useful "hot keying" utility and allows you to launch your favorite applications and utilities using a key combination, from anywhere in the system (except for full-screen sessions). The key combinations supported are almost all sequences of the type `Ctrl-Shift-Key`."
 
 Author: John McCalla, Canada (1994).
 
@@ -82,9 +84,9 @@ Author: John Pedone (2000).
 
 Find run.zip (95.3K) in the Hobbes archive: util/wps.
 
-**RUN! — Start apps without scripts or ```config.sys``` entries.**
+**RUN! — Start apps without scripts or `config.sys` entries.**
 
-"RUN! can eliminate scripts and ```config.sys``` entries needed to start many programs - particularly those started as 'helper-apps' by other programs. It sets the current drive, directory, and BeginLibPath to the directory containing the .exe, sets any options you've chosen, then starts the program."
+"RUN! can eliminate scripts and `config.sys` entries needed to start many programs - particularly those started as 'helper-apps' by other programs. It sets the current drive, directory, and `BeginLibPath` to the directory containing the .exe, sets any options you've chosen, then starts the program."
 
 Author: Richard L. Walsh (2003-2009).
 
@@ -201,7 +203,7 @@ Find yaos181.zip (132.8 KB) in the Hobbes archive: util/shell.
 
 Using the drive objects, users are permitted to manipulate the files on the system. Each file can be represented by an icon. With Windows and OS/2 program files, and some data files, a pre-built icon is available so that Icon View displays colorful, useful icons.
 
-However, with many other program and data files, OS/2 uses a default, colorless icon. (For an example, open an Icon View for the root directory in which OS/2 is installed. The OS/2 README file will display with an icon that is not much more than a rectangle.)
+However, with many other program and data files, OS/2 uses a default, colorless icon. (For an example, open an Icon View for the root directory in which OS/2 is installed. The OS/2 `README` file will display with an icon that is not much more than a rectangle.)
 
 To easily distinguish between files it is often useful to attach an icon. OS/2 provides a method of doing so from the Workplace Shell. (From any open directory window from any drive object, select the file for which you wish to change the icon, click on it with mouse button two, then select Open → Settings. Click on the General tab, then use the provided controls to change the icon.) However, this method is not helpful when one wishes to attach icons to large numbers of files at once. Also, some users prefer a command line method.
 
@@ -219,7 +221,7 @@ Find addico11.zip (51.K) in the Hobbes archive: util/wps.
 
 Package contains source code.
 
-Notes: In the source code it includes a file called ```assoedit.err``` for errors used when compiling with the Open Watcom C32 compiler.
+Notes: In the source code it includes a file called `assoedit.err` for errors used when compiling with the Open Watcom C32 compiler.
 
 Authors: Henk Kelder, Netherlands (1992); maintained by Andy Willis, Lewis G Rosenthal (2013).
 
@@ -301,23 +303,23 @@ Find classedi.zip (276.5K) in the Hobbes archive: dev/rexx.
 
 **DefGen/MakeDesk - Save/restore Workplace Shell desktop.**
 
-"Welcome to DefGen. This program will turn a ```.RC``` file from OS/2 and create a ```.DEF``` file from it. This allows you to easily re-create the stock objects created during installation of OS/2.
+"Welcome to DefGen. This program will turn a `.RC` file from OS/2 and create a `.DEF` file from it. This allows you to easily re-create the stock objects created during installation of OS/2.
 
-Using the resulting ```.DEF``` file you can update objects after fine tuning, or you can rebuild damaged objects. Additionally you can learn about the objects that OS/2 uses and either modify, improve, or get ideas from the ones IBM uses. Most of the settings are documented in the ```CrtObj.txt``` file. Convert your INI.RC file and look at the resulting ```.DEF``` file before you figure you know enough to create your own ```.DEF``` files by hand. There is a lot to be learned by studying that file because OS/2 uses it as the main desktop for the Workplace Shell."
+Using the resulting `.DEF` file you can update objects after fine tuning, or you can rebuild damaged objects. Additionally you can learn about the objects that OS/2 uses and either modify, improve, or get ideas from the ones IBM uses. Most of the settings are documented in the `CrtObj.txt` file. Convert your INI.RC file and look at the resulting `.DEF` file before you figure you know enough to create your own `.DEF` files by hand. There is a lot to be learned by studying that file because OS/2 uses it as the main desktop for the Workplace Shell."
 
 "Welcome to MakeDesk. This product grew out of the need to provide a means to consistently create desktop configurations.
 
 After making several OS/2 installations, each desktop was just a little bit different. It wasn't worth the hassle to make them all identical by changing the settings of each object. Questions ran through my mind. What happens when we have 100 OS/2 machines and each configuration is just a little bit different? What happens when we realize we need to make a change to the settings for Paradox 4.0 on every machine that runs it? Who's going to run around and change them? Who will accurately adjust the settings for objects on a new OS/2 installation? Have fun pulling your hair out as you play a lot of sneaker net or just say "forget it" altogether.
 
-If you are using a machine at home those questions might not bother you. But what happens when technical support tells you to do a Ctrl-Alt-F1 to "restore" your default ```CONFIG.SYS```, ```OS2.INI```, ```OS2SYS.INI```? You lose all of your customizations made to your desktop since installation. What happens if your system bombs so bad you have to reinstall? What happens if you are running a beta copy of OS/2 and have to reformat to apply the beta? Have fun recreating your desktop each time.
+If you are using a machine at home those questions might not bother you. But what happens when technical support tells you to do a Ctrl-Alt-F1 to "restore" your default `CONFIG.SYS`, `OS2.INI`, `OS2SYS.INI`? You lose all of your customizations made to your desktop since installation. What happens if your system bombs so bad you have to reinstall? What happens if you are running a beta copy of OS/2 and have to reformat to apply the beta? Have fun recreating your desktop each time.
 
-MakeDesk allows you to easily manipulate desktop objects through the use of object definition (```.DEF```) files. This includes creating, replacing and updating objects such as programs, folders, shadows, etc. With MakeDesk you can easily associate the correct icons with your program objects every time and adjust DOS Settings for each DOS box using simple SET commands. You can also consistently create object definitions for all major applications used throughout your corporation. Additionally, you'll save yourself hours of fiddling with settings each time you lose your desktop.
+MakeDesk allows you to easily manipulate desktop objects through the use of object definition (`.DEF`) files. This includes creating, replacing and updating objects such as programs, folders, shadows, etc. With MakeDesk you can easily associate the correct icons with your program objects every time and adjust DOS Settings for each DOS box using simple SET commands. You can also consistently create object definitions for all major applications used throughout your corporation. Additionally, you'll save yourself hours of fiddling with settings each time you lose your desktop.
 
 As much as I like the Workplace Shell, it's not perfect. If I install OS/2 and spend a fair amount of time customizing it, what guarantee do I have that it will not get corrupted? Unfortunately, I have none. After losing too many customizations, I wrote MakeDesk.
 
 MakeDesk is a powerful REXX script that provides a simple definition language for creating objects for the Workplace Shell. The REXX component of OS/2 2.0 must be installed for this script to operate.
 
-Create a ```.DEF``` file with the object definitions you require. Then run MakeDesk, passing your ```.DEF``` file as a parameter.
+Create a `.DEF` file with the object definitions you require. Then run MakeDesk, passing your `.DEF` file as a parameter.
 
 Author: Matthew Palcic (1993).
 
@@ -327,7 +329,7 @@ Find mdsk14.zip (33.0K) in the Hobbes archive: util/wps.
 
 **DeRegisterer — Remove WPS classes.**
 
-"DeRegisterer is the result of installing BonusPak from OS/2 Warp 3.0 on my computer. I was a bit annoyed that it is so difficult to remove the WPS classes from the system, so I wrote this program. It's very simple, it uses the ```WinDeRegisterObjectClass()``` API to do its work. It doesn't destroy any Objects derived from the deleted class or delete the corresponding dll, so you have to do it on your own."
+"DeRegisterer is the result of installing BonusPak from OS/2 Warp 3.0 on my computer. I was a bit annoyed that it is so difficult to remove the WPS classes from the system, so I wrote this program. It's very simple, it uses the `WinDeRegisterObjectClass()` API to do its work. It doesn't destroy any Objects derived from the deleted class or delete the corresponding dll, so you have to do it on your own."
 
 Package contains source code.
 
@@ -384,9 +386,19 @@ Author: Herwig Bauernfeind, Austria (2002-2003).
 
 Find hbinspect050c.zip (46.5K) in the Hobbes archive: util/wps.
 
-**Iconomize — A unique tool to reduce the bloat in ```os2.ini```.**
+**HOOK — Hot-key and mouse/keyboard recorder.**
 
-"Iconomize is a unique ini-maintenance tool that lets you eliminate the single largest source of bloat in ```os2.ini```: duplicate icon data. Running Iconomize just once can reduce the size of your os2.ini anywhere from 10% to 25%.
+"HOOK was designed to alleviate the need to clear up the Desktop of OS/2 in order to obtain access to Icons to load programs and to facilitate switching from one active program to another."
+
+Author: Morton F. Kaplon (1995).
+
+1995-06-14: v3.2.
+
+Find hook32.zip (84.9K) in the Hobbes archive: util/macro.
+
+**Iconomize — A unique tool to reduce the bloat in `os2.ini`.**
+
+"Iconomize is a unique ini-maintenance tool that lets you eliminate the single largest source of bloat in `os2.ini`: duplicate icon data. Running Iconomize just once can reduce the size of your os2.ini anywhere from 10% to 25%.
 
 One of the nicest features of the WPS is the ease with which you can assign a customized icon to an object. For program objects and the like, that icon is stored in os2.ini. Unfortunately, many of these "custom" icons are totally unnecessary because they're exact copies the object's default icon. Each one of these duplicated icons adds 4-12K of useless bloat to os2.ini. Iconomize lets you delete the duplicates and reduce the bloat.
 
@@ -568,7 +580,7 @@ Find pgmg036.zip (59.3 KB) in the Hobbes archive: util/wps.
 
 **PM Open — File Open/Save Dialog replacement.**
 
-"The program is designed to add a functionabillity to OS/2 that was not previously there, or at least not from a WPS session. Personally, I don't feel that there is a need for it, but some one asked me about such a utillity in the EFNet IRC channel #OS/2 one day, so I decided to write this. Basically, the program allows a user to enter in a file name or directory and to open the DEFAULT view for it. Thus, entering "```C:\00INDEX.TXT```" will open that file in the default text editor (```E.EXE```), and typing in ```"C:\OS2```" will open the folder ```C:\OS2\``` as a folder object on the desktop. It is analogous to the File-Run abillity in Program Manager, and the Run feature in Windows. As I said, this is not a feature which is in dire need do to the start button in OS/2 WARP V4, but if you want, here it is. This program uses the true object association that is an integral part of OS/2 WARP and the WorkPlace Shell, so File extensions are irrelevent."
+"The program is designed to add a functionabillity to OS/2 that was not previously there, or at least not from a WPS session. Personally, I don't feel that there is a need for it, but some one asked me about such a utillity in the EFNet IRC channel #OS/2 one day, so I decided to write this. Basically, the program allows a user to enter in a file name or directory and to open the DEFAULT view for it. Thus, entering "`C:\00INDEX.TXT`" will open that file in the default text editor (`E.EXE`), and typing in `"C:\OS2`" will open the folder `C:\OS2\` as a folder object on the desktop. It is analogous to the File-Run abillity in Program Manager, and the Run feature in Windows. As I said, this is not a feature which is in dire need do to the start button in OS/2 WARP V4, but if you want, here it is. This program uses the true object association that is an integral part of OS/2 WARP and the WorkPlace Shell, so File extensions are irrelevent."
 
 Author: Daniel M. Pomerantz (1997).
 
@@ -592,7 +604,7 @@ Find pmp016.zip (28.0K) in the Hobbes archive: util/wps.
 
 **PmPopup/2 — Create a configurable dialog box.**
 
-"PmPopup/2 creates a configurable dialog box for IBM OS/2 upwards of V.2.1 with up to 255 characters text (also on several lines), up to three buttons and a timer function. On leaving the dialog an ErrorLevel will be returned."
+"PmPopup/2 creates a configurable dialog box for IBM OS/2 upwards of V.2.1 with up to 255 characters text (also on several lines), up to three buttons and a timer function. On leaving the dialog an `ErrorLevel` will be returned."
 
 Package contains docs in English & German.
 
@@ -644,7 +656,7 @@ Find popup104.zip (27.7K) in the Hobbes archive: util/wps.
 
 "With this utility you can create a database of programs and add programs to it as you go along.
 
-Such a database is actually shiped with Warp and is located in ```\os2\install``` as ```database.txt``` the text version and ```database.dat``` the binary version. These got bigger after every new release of OS/2, but you wouldn't find any not as well known utilities or programs in there, so at least I always had to create all the other program objects again, after a new release of OS/2 or after some experimenting! But now you only have to enter the title of the program object only once or not even that, despite any new installations of this wonderful OS ..."
+Such a database is actually shiped with Warp and is located in `\os2\install` as `database.txt` the text version and `database.dat` the binary version. These got bigger after every new release of OS/2, but you wouldn't find any not as well known utilities or programs in there, so at least I always had to create all the other program objects again, after a new release of OS/2 or after some experimenting! But now you only have to enter the title of the program object only once or not even that, despite any new installations of this wonderful OS ..."
 
 Author: Diarmuid Albers, Germany (1996).
 
@@ -724,7 +736,7 @@ Find rxnumlock.zip (22.2K) in the Hobbes archive: dev/rexx.
 
 **SCMouse — Easy access to WarpCenter by mouse moving.**
 
-"SCMouse provides the easy access to WarpCenter when it is overlapped by other windows (```VIEW.EXE``` for example). After starting, it's possible to make WarpCenter visible by moving the mouse pointer to the edge of screen where WarpCenter is placed. To stop SCMouse activity, run the program once more."
+"SCMouse provides the easy access to WarpCenter when it is overlapped by other windows (`VIEW.EXE` for example). After starting, it's possible to make WarpCenter visible by moving the mouse pointer to the edge of screen where WarpCenter is placed. To stop SCMouse activity, run the program once more."
 
 Package contains C source code.
 
@@ -774,6 +786,16 @@ Authors: Alessandro Cantatore, Italy (1998-2004); maintained by [Alexander Taylo
 
 Find stlr175.zip (114.4 KB) in the Hobbes archive: util/wps.
 
+**Task List Hide (TLHIDE) — Hides unwanted tasklist entries.**
+
+"TLHIDE is a VIO utility to hide those unwanted tasklist entries."
+
+Author: [Christian Langanke](http://www.clanganke.de/), Germany (1995).
+
+1995-07-29: v1.20.
+
+Find tlh120.zip (78.9K) in the Hobbes archive: util/process.
+
 **UDesktop — Command line window manipulator.**
 
 "Are you tired about arranging your windows, especially the text windows, manually, again and again, after EVERY boot, because OS/2 always places them where you do not want them, in sizes not very useful, but does not offer commands for automatic re-arranging?
@@ -790,7 +812,7 @@ Find udesktop.zip (30.0K) in the Hobbes archive: util/wps.
 
 **Ultimate — Restore Welcome folder and some icons.**
 
-"The purpose of this utility is to allow the user to recreate the necessary icons or folders without having to recreate the desktop. Unlike ```makeini``` or ALT-F1, customized icons will not be erased from the desktop while the lost icons are recreated. The F1 key on icons is implemented, so the help text is available for the OS/2 Icons.
+"The purpose of this utility is to allow the user to recreate the necessary icons or folders without having to recreate the desktop. Unlike `makeini` or ALT-F1, customized icons will not be erased from the desktop while the lost icons are recreated. The F1 key on icons is implemented, so the help text is available for the OS/2 Icons.
 
 Ultimate will not create duplicates of icons or folders. Attempts at creating duplicates will result in an error message that tells the user that the icon already exists. Duplicates can be created within OS/2 by using the Ctrl-Rt. Mouse Button to drag the duplicate to the desktop.
 
@@ -872,7 +894,7 @@ Find wpsclean.zip (24.3K) in the Hobbes archive: util/system.
 
 **wpsCreate — Create Workplace Shell desktop objects based on object classes.**
 
-"wpsCreate creates objects on the desktop. All you have to do it is enter the name of the object class. What if you don't know the object class? Well, just run ```Classes.cmd``` (or make a file). It's a list of all the object classes on your system."
+"wpsCreate creates objects on the desktop. All you have to do it is enter the name of the object class. What if you don't know the object class? Well, just run `Classes.cmd` (or make a file). It's a list of all the object classes on your system."
 
 Author: Vance Palodichuk (1996).
 
