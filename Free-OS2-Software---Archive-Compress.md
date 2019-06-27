@@ -10,9 +10,9 @@ Find 4desy140.zip (103.1K) in the Hobbes archive: util/shell.
 
 **4dizzy — Import BBS to 4DOS file descriptions.**
 
-"4dizzy is a utility to import information from ```file_id.diz``` files found in most distributed archives into 4DOS/4OS2 file descriptions. 4DOS/4OS2 stores the description info into a hidden file descript.ion so you may remove any descriptions simply by deleting this file.
+"4dizzy is a utility to import information from `file_id.diz` files found in most distributed archives into 4DOS/4OS2 file descriptions. 4DOS/4OS2 stores the description info into a hidden file `descript.ion` so you may remove any descriptions simply by deleting this file.
 
-4dizzy will process user-defined archives, while any descriptions for any files are preserved. 4dizzy will put a marker description for new archive files it cannot find a ```file_id.diz``` file for - any previously processed files are ignored by default."
+4dizzy will process user-defined archives, while any descriptions for any files are preserved. 4dizzy will put a marker description for new archive files it cannot find a `file_id.diz` file for - any previously processed files are ignored by default."
 
 Author: Olli Männistö, Finland (1996).
 
@@ -98,7 +98,7 @@ Find wexp060z.zip (58.6K) in the Hobbes archive: util/archiver.
 
 **WPIView — WPI file viewer.**
 
-"This is, as the name indicates, a viewer for the content of WarpIN archives. Basically WPIView acts as a frontend for ```WIC.EXE```, which comes with each version of WarpIN."
+"This is, as the name indicates, a viewer for the content of WarpIN archives. Basically WPIView acts as a frontend for `WIC.EXE`, which comes with each version of WarpIN."
 
 Author: Herwig Bauernfeind, Austria (2006-2010).
 
@@ -228,7 +228,7 @@ Find e_wise.zip (106.4K) in the Hobbes archive: util/archiver.
 
 **LX lite — a compressor for OS/2 executables.**
 
-This is a fantastic program to pack OS/2 executables in Linear Executable (LX) format. OS/2 uses the LX format for .EXE, .DLL, .PDR, .QPR, .DRV, .FON and .SYS files. Virtual Device Drivers (VDDs) for DOS sessions are also in LX format. You can even compress the OS/2 kernel (```os2krnl```)!
+This is a fantastic program to pack OS/2 executables in Linear Executable (LX) format. OS/2 uses the LX format for .EXE, .DLL, .PDR, .QPR, .DRV, .FON and .SYS files. Virtual Device Drivers (VDDs) for DOS sessions are also in LX format. You can even compress the OS/2 kernel (`os2krnl`)!
 
 LX compresses the files in the same way as LINK386 does. The decompression algorithm is part of the OS/2 WARP program loader. So files compressed with LX are "simple" OS/2 executables. There's no additional stub program necessary to uncompress the compressed files.
 
@@ -293,7 +293,7 @@ Find lszipwiz-1.06.zip (399.8K) in the Hobbes archive: util/archiver.
 
 **NELite — Experimental NE file repacker.**
 
-"NELite packs programs, libraries and drivers that are stored in segmented NE (New Executable) format. Actually, you could use LX lite to convert them to paged LX (Linear eXecutables) since the LX format does not have the simple ```/Exepack:1``` "compression", but also the much better ```/Exepack:2```. But the NE format has a small header and ancillary expenses. And ```/Exepack:2``` compressed files do not compress as good as ```Exepack:1``` or no compression and then using a usual ZIP/ARJ/RAR file compressor."
+"NELite packs programs, libraries and drivers that are stored in segmented NE (New Executable) format. Actually, you could use LX lite to convert them to paged LX (Linear eXecutables) since the LX format does not have the simple `/Exepack:1` "compression", but also the much better `/Exepack:2`. But the NE format has a small header and ancillary expenses. And `/Exepack:2` compressed files do not compress as good as `Exepack:1` or no compression and then using a usual ZIP/ARJ/RAR file compressor."
 
 Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2002-2004).
 
@@ -311,7 +311,7 @@ Find pmunzip.zip (70.6K) in the Hobbes archive: util/archiver.
 
 **rxGZlib — GZIP compression procedures for OS/2 REXX.**
 
-"These procedures will deflate, and inflate, both strings and files. Deflate & inflage are used by the popular GZIP compression program; hence the output of these procedures is readable by GZIP.EXE (and vice versa)."
+"These procedures will deflate, and inflate, both strings and files. Deflate & inflage are used by the popular GZIP compression program; hence the output of these procedures is readable by `GZIP.EXE` (and vice versa)."
 
 Package contains C source code.
 
@@ -323,7 +323,7 @@ Find rxgzlib.zip (133.4K) in the Hobbes archive: dev/rexx.
 
 **XDSKF — Self-extract DSK files.**
 
-"The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with ```SAVEDSKF``` or EMT Suite). For the task of extracting the image to a diskette using this extension, the ```LOADDSKF``` program is being embedded in self-extracting diskette image executables."
+"The XDSKF package provides a self-extraction extension for DSK files (diskette image files created with `SAVEDSKF` or EMT Suite). For the task of extracting the image to a diskette using this extension, the `LOADDSKF` program is being embedded in self-extracting diskette image executables."
 
 Author: [Christian Langanke](http://www.clanganke.de/), Germany (2001-2004).
 
