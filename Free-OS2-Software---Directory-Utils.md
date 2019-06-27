@@ -132,8 +132,10 @@ Find go2_12.zip (21.2K) in the Hobbes archive: util/disk.
 
 **JLCD — CD replacement/directory viewer.**
 
+Package contains source code.
+
 Author: Jari Laaksonen, Finland (1998).
 
 1998-09-05: v1.0.
 
-Find jlcd10.zip (58.7K) with source code in the Hobbes archive: util/browser.
+Find jlcd10.zip (58.7K) in the Hobbes archive: util/browser.
