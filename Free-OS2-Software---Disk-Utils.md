@@ -12,7 +12,7 @@ Author: Chris Wohlgemuth, Germany (2000-2005).
 
 2005-02-20: v0.56. Free under GPL 2.0 license.
 
-Find audiocdcreator_056.zip (1.7M) in the Hobbes archive: apps/mmedia/cd/cd-r.
+Find audiocdcreator_056.zip (1.7MB) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
 **BatchBurn — Batch files to burn CD-ROMs.**
 
@@ -226,7 +226,7 @@ Find dlabel.zip (17.6K) in the Hobbes archive: util/disk.
 
 **DISKUSE**
 
-"DISKUSE is a 32-bit, multi-threaded OS/2 Presentation Manager (PM) application written in C which displays your drive usage in a graphical manner (color pie chart with optionally displayed percentages)."
+"DISKUSE is a 32-bit, multi-threaded OS/2 Presentation Manager (PMB) application written in C which displays your drive usage in a graphical manner (color pie chart with optionally displayed percentages)."
 
 Author: Enrico Zapanta, Canada (1994).
 
@@ -458,6 +458,16 @@ Author: Eberhard Mattes, Germany (1996).
 
 Find fst03f.zip (133.9K) in the Hobbes archive: util/disk.
 
+**FREE — Display free space on multiple drives in color.**
+
+"FREE is a command line utility program that shows the free space on one or more drives. Color is used to allow you to see at a glance when disk space gets critically low. FREE also shows the amount of free memory as returned by `DosMemAvail()`, which is pretty useless under OS/2 2.x."
+
+Author: Harald Bögeholz, Germany (1994).
+
+1994-01-27: v1.5.
+
+Find free15.zip (14.6K) in the Hobbes archive: util/disk.
+
 **FS2 — File size calculation and reporting utility.**
 
 "FS2 displays file information, the total size of a file or group of files, and calculates total amount of disk space actually allocated for the file(s). It also has an option to test if files will fit on a drive. HPFS long names are recognized."
@@ -620,7 +630,7 @@ Author: Matthieu Willm, Belgium (1995-1997).
 
 1997-08-10: v2.40. Free under GPL 2.0 license.
 
-Find ext2_240.zip (2.2M) in the Hobbes archive: system/drivers/filesys.
+Find ext2_240.zip (2.2MB) in the Hobbes archive: system/drivers/filesys.
 
 **FAT32**
 
@@ -674,7 +684,7 @@ Find this utility in the Netlabs FTP server.
 
 **RxLVM — REXX library for Logical Volume Manager.**
 
-"RxLVM is a library of REXX functions for accessing information from the OS/2 Logical Volume Manager (LVM). Using these functions, you can get information about drives, volumes, and partitions, query Boot Manager, and check for removeable media.
+"RxLVM is a library of REXX functions for accessing information from the OS/2 Logical Volume Manager (LVMB). Using these functions, you can get information about drives, volumes, and partitions, query Boot Manager, and check for removeable media.
 
 At present, you are limited on read-only, LVM functions. That is, you cannot use RxLVM to make any actual changes to volumes or partitions."
 
