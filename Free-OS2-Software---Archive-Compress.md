@@ -275,6 +275,16 @@ Authors: Stuart Caie, UK (2000-2018); OS/2 ports by Alex Samorukov, Russia (2002
 
 Go to the [CABextract website](https://www.cabextract.org.uk/) for downloads for recent versions and more.
 
+**Clear — Backup and cleanup, create backup file lists.**
+
+"Creates file lists for backup and deleting with detailed include/exclude criterions."
+
+Author: [Martin Vieregg](http://www.hypermake.com/), Germany (1995).
+
+1995-10-22: v1.0.
+
+Find clear10e.zip (54.4K) in the Hobbes archive: util/archiver.
+
 **LSZipWizard — Archive viewer, extracter and editor.**
 
 "This application is a graphical user interface
