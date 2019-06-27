@@ -2,7 +2,7 @@
 
 **AllFolders — Set extended attributes on directories.**
 
-"AllFolders sets specified extended attributes (EAs) of all directories (i.e. all WPFolder objects) in a directory tree, starting with the specified root directory."
+"AllFolders sets specified extended attributes (EAs) of all directories (i.e. all `WPFolder` objects) in a directory tree, starting with the specified root directory."
 
 Author: Rolf Lochbühler, Germany (1999).
 
@@ -20,9 +20,9 @@ Author: Marcel van de Vusse / Legacy Software (1995).
 
 Find chdate10.zip (16.4K) in the Hobbes archive: util/file.
 
-**DLURLEA — Add .URL/.SUBJECT extended attributes to Mozilla downloads.**
+**DLURLEA — Add `.URL`/`.SUBJECT` extended attributes to Mozilla downloads.**
 
-"It will search the ```%HOME%Mozilla``` subdirs for downloads.rdf and attach a ```.URL```/```.SUBJECT``` EA to all files that still exist in the download directory containing the URL it was downloaded from."
+"It will search the `%HOME%Mozilla` subdirs for downloads.rdf and attach a `.URL`/`.SUBJECT` EA to all files that still exist in the download directory containing the URL it was downloaded from."
 
 Notes: Only works with the US Roman (437) and Latin-1 (850) codepages.
 
@@ -338,7 +338,7 @@ Find ren_blank.zip (34.3K) in the Hobbes archive: util/file.
 
 **RENEX — Utility for batch-renaming files using regular expressions.**
 
-"RENEX.CMD (REName by EXpression) is a command-line utility for batch-renaming files according to regular expression syntax."
+"`RENEX.CMD` (REName by EXpression) is a command-line utility for batch-renaming files according to regular expression syntax."
 
 Author: [Alexander Taylor](http://www.altsan.org/) (2005-2006).
 
@@ -372,7 +372,7 @@ Find sfn10.zip (2.7K) in the Hobbes archive: util/disk.
 
 **SmartRename**
 
-"SmartRename is a small utility that was written for backup purposes. One of the customers is running a software which should be back up every day. As the compressed archive file is generated with always the same name (for example: ```archive.zip```), I have written a small and simple utility which adds a datetime string to the filename. Renaming helps keeping everyday archives from being overwritten without sophisticated backup software. You can, of course, write a batch file based on system commands, but it is just another way of doing a job done. If you find it useful for you, just enjoy!"
+"SmartRename is a small utility that was written for backup purposes. One of the customers is running a software which should be back up every day. As the compressed archive file is generated with always the same name (for example: `archive.zip`), I have written a small and simple utility which adds a datetime string to the filename. Renaming helps keeping everyday archives from being overwritten without sophisticated backup software. You can, of course, write a batch file based on system commands, but it is just another way of doing a job done. If you find it useful for you, just enjoy!"
 
 Package contains test files.
 
@@ -400,11 +400,13 @@ Find tolower1.zip (5.5K) with source code in the Hobbes archive: util/disk.
 
 "DESplit is a tool to split large files into smaller chunks which are easier to store on removable discs or transfer over the internet by email, etc. It can also be used to join files so split in order to recreate the original file size intact."
 
+Package contains source code.
+
 Author: Don K. Eitner (2004).
 
 2004-02-09: v0.65. Free under 'Modified' BSD License.
 
-Find desplit065.zip (92.3K) with source code in the Hobbes archive: util/file.
+Find desplit065.zip (92.3K) in the Hobbes archive: util/file.
 
 **PMSplit**
 
