@@ -28,6 +28,16 @@ Author: John Boyce / JBSoft, UK (1994).
 
 Available in the PDA Software Library as jbfind.opa (16.8K).
 
+**PieDir — Psion program.**
+
+"PieDir is short for Pie Directory. It graphically displays the space your files occupy by displaying a pie chart."
+
+Author: Luke Gilbert (1995).
+
+1995-08-01: Unnumbered release.
+
+Available in the PDA Software Library as piedir in opa and pic files.
+
 ﻿**Sorter — Psion sorting utility.**
 
 Author: Tal Dayan, Israel (1992).
