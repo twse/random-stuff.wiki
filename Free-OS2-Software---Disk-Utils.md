@@ -64,6 +64,16 @@ Authors: Andreas Müller, Denis Leroy et al. (2002-2005); OS/2 ports by Nikolay 
 
 Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, optical drives supported in the program and more.
 
+**CDSPEED — Adjust maximum speed of CD drives.**
+
+Package contains C++ source code.
+
+Author: [Marcel Müller](http://maazl.de/), Germany (2009).
+
+2009-01-31: Unnumbered release.
+
+Find cdspeed2.zip (2.8K) in the Hobbes archive: util/disk.
+
 **dvdauthor — DVD authoring tools.**
 
 "DVDAuthor is a set of tools to help you author the file and directory structure of a DVD-Video disc, including programmatic commands for implementing interactive behaviour."
@@ -245,6 +255,16 @@ Author: Alfredo Fernández Díaz, Spain (2004).
 2004-12-15: v0.1.5.
 
 Find f32blank.zip (16.8K) in the Hobbes archive: util/disk.
+
+**FS**
+
+"FS without any arguments will check drives C: and above and displays a report that shows the amount of free space, the size of the drive, and the current directory of each drive that was examined."
+
+Author: Don Hawkinson (2000).
+
+2000-01-08: Unnumbered release.
+
+Find dh_fs.zip (23.9K) in the Hobbes archive: util/disk.
 
 **Hogger — Shows disk space usage statistics by directory.**
 
