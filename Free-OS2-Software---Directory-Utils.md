@@ -32,6 +32,8 @@ Go to the [Dired website](http://www.deinprogramm.de/sperber/software/dired/) fo
 
 "Clean your hard drive of duplicate files that are just wasting space."
 
+Package contains docs in English & Russian.
+
 Author: Artem Davidenko, Russia (2001).
 
 2001-09-26: v0.01.
