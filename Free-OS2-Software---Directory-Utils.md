@@ -12,6 +12,20 @@ Find pmde24.zip (45.3K) in the Hobbes archive: util/disk.
 
 ***
 
+**Directory Editors**
+
+**Dired**
+
+"Dired is a directory editor modelled after Dired Mode of GNU Emacs, but targetted for non-emacs users, designed for the UNIX environment."
+
+Authors: [Michael Sperber](http://www.deinprogramm.de/sperber/index.html), Germany (1992); originally by Stanley G. Kugell and Mike Lijewski (1974); OS/2 port by Kai-Uwe Romell, Germany (1992).
+
+1992-11-03: v1.8 - Last version for OS/2.
+
+Go to the [Dired website](http://www.deinprogramm.de/sperber/software/dired/) for changes in other versions.
+
+***
+
 **Directory Removers**
 
 **Kill the Clone**
@@ -56,11 +70,13 @@ Find dirp202.zip (26.1K) in the Hobbes archive: util/disk.
 
 "HPFSdate is a 'dir'-like utility, but unlike 'dir' it displays all three timestamps of files: Creation-, LastAccess and LastWrite- dates, like available on HPFS volumes. It works even well for other file systems like FAT support only a single date/time in which case only the LastWrite date will give valid information. Full path, filesize and attributes are presented of all files, including system, hidden and read-only files."
 
+Package contains source code.
+
 Author: Rob Hamerling, Netherlands (2003).
 
 2003-11-16: v1.0.0.
 
-Find hpfsd100.zip (30.7K) with source code in the Hobbes archive: util/file.
+Find hpfsd100.zip (30.7K) in the Hobbes archive: util/file.
 
 **SeeTree**
 
@@ -98,11 +114,13 @@ Find treesz11.zip (22.7K) in the Hobbes archive: util/disk.
 
 Usage is a command line tool that prints out the disk usage of all subdirectories.
 
+Package contains source code.
+
 Author: John Ridges (1990).
 
 1990: v1.0. Public Domain.
 
-Find Usage-1_0.zip (11.7K) with source code in the Hobbes archive: util/disk.
+Find Usage-1_0.zip (11.7K) in the Hobbes archive: util/disk.
 
 ***
 
