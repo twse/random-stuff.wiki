@@ -1,4 +1,4 @@
-**ASCII Charts**
+﻿**ASCII Charts**
 
 **ASCII Table**
 
@@ -78,7 +78,7 @@ Find beediff19-os2.zip (237.5 KB) in the Hobbes archive: util/file.
 
 **cmp**
 
-"The ```cmp``` utility compares two files of any type and writes the results to the standard output."
+"The `cmp` utility compares two files of any type and writes the results to the standard output."
 
 Authors: The Regents of the University of California (1987-1993); OS/2 port by Yuri Baranov, Russia (2001).
 
@@ -108,7 +108,7 @@ Find contrast.zip (56.4 KB) in the Hobbes archive: util/file.
 
 **dwdiff — Front-end for diff.**
 
-"dwdiff is a front-end for the diff program that operates at the word level instead of the line level. It is different from wdiff in that it allows the user to specify what should be considered whitespace, and in that it takes an optional list of characters that should be considered delimiters. Delimiters are single characters that are treated as if the are words, even when there is no whitespace separating them from preceding words or delimiters. dwdiff is mostly commandline compatible with wdiff. Only the ```--autopager```, ```--terminal``` and ```--avoid-wraps``` options are not supported.
+"dwdiff is a front-end for the diff program that operates at the word level instead of the line level. It is different from wdiff in that it allows the user to specify what should be considered whitespace, and in that it takes an optional list of characters that should be considered delimiters. Delimiters are single characters that are treated as if the are words, even when there is no whitespace separating them from preceding words or delimiters. dwdiff is mostly commandline compatible with wdiff. Only the `--autopager`, `--terminal` and `--avoid-wraps` options are not supported.
 
 The default output from dwdiff is the new text, with the deleted and inserted parts annotated with markers. Command line options are available to change both what is printed, and the markers."
 
@@ -282,7 +282,7 @@ Find kkc2e111.zip (83.5K) in the Hobbes archive: util/file.
 
 **Rh**
 
-"Rh makes the job of finding files easier by allowing the user to enter real C expressions. This notation is much easier to master than the notation used by the ```find(1)``` command, because most Unix users already know C. In addition to being easier to use than ```find(1)```, rh expressions can be used to select the desired files."
+"Rh makes the job of finding files easier by allowing the user to enter real C expressions. This notation is much easier to master than the notation used by the `find(1)` command, because most Unix users already know C. In addition to being easier to use than `find(1)`, rh expressions can be used to select the desired files."
 
 Package contains source code.
 
@@ -394,7 +394,7 @@ Author: [Alexander Taylor](http://www.altsan.org/), 2006-2007.
 
 2007-02-02: v0.4. Free under 'Modified' BSD License.
 
-Use the author's website to download this program.
+Go to the author's website to download this program.
 
 **flip — Convert Unix to DOS newlines.**
 
@@ -533,11 +533,13 @@ Find a_type01.zip (44.2 KB) in the Hobbes archive: apps/graphics/viewer.
 
 **Fast List — Multi use PM applet.**
 
+Package contains source code and brief docs.
+
 Author: Russ Weathersby (1996).
 
 1996-11-28: v1.0.
 
-Find flist.zip (42.9 KB) with source code and brief documentation in the Hobbes archive: util/browser.
+Find flist.zip (42.9K) in the Hobbes archive: util/browser.
 
 **JList — Display text files with Japanese characters.**
 
