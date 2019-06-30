@@ -182,6 +182,18 @@ Find drbmw-1.0.1.zip (369.6K) in the Hobbes archive: util/backup.
 
 **Checksum**
 
+**MD5SUML**
+
+"MD5SUML calculates MD5 checksums like many other programs. It simply includes the feature of checking large files."
+
+Package contains C source code.
+
+Author: Axel Meiss (2004).
+
+2004-02-21: Unnumbered release.
+
+Find md5suml.zip (23.7K) in the Hobbes archive: util/encrypt.
+
 **PMCRC32 — SFV & MD5 File Checker.**
 
 "PMCRC32 is a OS/2 PM Checksum Checker needed for creating/checking so called "SFV Files" as like WINSFV for Windows.
