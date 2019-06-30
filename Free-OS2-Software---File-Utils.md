@@ -440,6 +440,16 @@ Find spacca.zip (25.3K) in the Hobbes archive: util/disk.
 
 **Synchronize Directories/Files**
 
+**BiSync**
+
+"This software is used to synchronize 2 directories. The standard replication service shipped with OS/2 LAN Server replicates multiple clients on a single host unidirectionally. This program, however, works bidirectionally. This is useful, if you are working in a LAN environment on different PCs with always the same data. If you are also using the data offline (e. g. on notebooks), so they have to be locally available, this replication service is quite useful."
+
+Author: Noller & Breining Software, Germany (2003).
+
+2003-10-26: v1.20.
+
+Find bisync_1-20.zip (58.7K) in the Hobbes archive: util/file.
+
 **dSync/2 — File sync utility.**
 
 "This program creates and maintains exact copies of files, directories or the whole disks in/on the other directory/disk. One can specify any number of directories and files for excluding from copy process, and any number of directories for copying to. It has a daemon working mode in which the data syncing will be done once a day at the specified time.
