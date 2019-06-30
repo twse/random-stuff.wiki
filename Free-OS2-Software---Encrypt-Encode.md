@@ -1,3 +1,7 @@
+**Encode / Decode**
+
+***
+
 **Encryption**
 
 **Aarni**
@@ -92,6 +96,16 @@ Author: [Thomas Bohn](http://bohn-stralsund.de/), Germany (2004).
 
 Find pgpk101.zip (548.0K) in the Hobbes archive: util/encrypt.
 
+**PMBASE64**
+
+"This is a simple PM application that will encode and decode base-64 files. The program is multi-threaded and was written using the Borland C++ compiler and the Borland OWL. It does occasionally crash but this is because of bugs in OWL. The program is REAL simple and menu driven. The only thing to note is that the base-64 file to be decoded must be stripped of any header information. The first line of the file MUST be the actual data or else your binary file will be garbage."
+
+Author: Cliff DeCarlo (1996-04-01).
+
+1996-04-01: v1.0.
+
+Find pmbase64.zip (144.7K) in the Hobbes archive: util/convert.
+
 **rxBlFish — A REXX interface for Blowfish.**
 
 "RxBlFish provides an OS/2 REXX interfact to BlowFish -- with RxBlFish, you can use REXX to encrypt strings and files."
@@ -112,7 +126,7 @@ Find rxcrc32.zip (36.1K) in the Hobbes archive: dev/rexx.
 
 **RXGWA1 — EBCDIC to ASCII REXX functions.**
 
-"The included Dynamic Link Library (RXGWA.DLL) contains functions to convert ASCII to EBCDIC - a2e() and EBCDIC to ASCII - e2a().
+"The included Dynamic Link Library (`RXGWA.DLL`) contains functions to convert ASCII to EBCDIC - a2e() and EBCDIC to ASCII - e2a().
 
 They are particularly useful in writing APPC & CPI-C REXX applications on OS/2 computer for communications with mainframes."
 
@@ -153,7 +167,3 @@ Find teatime-0.06.zip (22.4K) in the Hobbes archive: util/encrypt.
 ***
 
 **Password / Passphrase Generators**
-
-***
-
-**UUE and MIME Encode / Decode**
