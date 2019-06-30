@@ -214,6 +214,16 @@ Author: Colin Vernon, UK (1996).
 
 Find pmuue114.zip (63.4K) in the Hobbes archive: util/archiver.
 
+**ValidateItNow**
+
+ValidateItNow is a file validater which allows you to do CRC checking on a set of files.
+
+Author: [Terje Flaarønning](http://www.flaaronning.net/), Norway (1999).
+
+1999-08-26: v3.0β1.
+
+Find validate-it-now030b1.zip (58.5K) in the Hobbes archive: util/file or download it in the author's website with a shortened filename.
+
 ***
 
 **EXE Compressors, Packers, Unpackers**
