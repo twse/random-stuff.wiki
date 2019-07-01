@@ -10,9 +10,9 @@ The TNEF program allows one to unpack the attachments which were encapsulated in
 
 OS/2 port contains docs in English & Russian.
 
-2000-10-28: v0.15 - Last version for OS/2. Free under GPL 2.0 license.
+2011-04-17: v1.4.8 - Last version for OS/2. Free under GPL 2.0 license.
 
-Authors: Mark Simpson (2000-2018); originally by Thomas Boll, Switzerland (2000); OS/2 port by Team OS/2 Russia (2000).
+Authors: Mark Simpson (2000-2018); originally by Thomas Boll, Switzerland (2000); OS/2 ports by Team OS/2 Russia (2000), Alex Samorukov, Russia (2004), Mentore Siesto, Italy (2012).
 
 Go to the [GitHub repository for TNEF](https://github.com/verdammelt/tnef) for the latest source code and downloads for releases for other OSes.
 
