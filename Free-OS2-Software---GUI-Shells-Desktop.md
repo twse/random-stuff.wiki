@@ -301,11 +301,11 @@ Author: Filippo Sartori, Italy (1993).
 
 Find classedi.zip (276.5K) in the Hobbes archive: dev/rexx.
 
-**DefGen/MakeDesk - Save/restore Workplace Shell desktop.**
+**DefGen/MakeDesk — Save/restore Workplace Shell desktop.**
 
 "Welcome to DefGen. This program will turn a `.RC` file from OS/2 and create a `.DEF` file from it. This allows you to easily re-create the stock objects created during installation of OS/2.
 
-Using the resulting `.DEF` file you can update objects after fine tuning, or you can rebuild damaged objects. Additionally you can learn about the objects that OS/2 uses and either modify, improve, or get ideas from the ones IBM uses. Most of the settings are documented in the `CrtObj.txt` file. Convert your INI.RC file and look at the resulting `.DEF` file before you figure you know enough to create your own `.DEF` files by hand. There is a lot to be learned by studying that file because OS/2 uses it as the main desktop for the Workplace Shell."
+Using the resulting `.DEF` file you can update objects after fine tuning, or you can rebuild damaged objects. Additionally you can learn about the objects that OS/2 uses and either modify, improve, or get ideas from the ones IBM uses. Most of the settings are documented in the `CrtObj.txt` file. Convert your `INI.RC` file and look at the resulting `.DEF` file before you figure you know enough to create your own `.DEF` files by hand. There is a lot to be learned by studying that file because OS/2 uses it as the main desktop for the Workplace Shell."
 
 "Welcome to MakeDesk. This product grew out of the need to provide a means to consistently create desktop configurations.
 
@@ -356,6 +356,27 @@ Author: SLY Industries Inc., Canada (1992).
 1992-08-06: v1.0.
 
 Find edgefx.zip (37.9 KB) in the Hobbes archive: util/wps.
+
+**ExecNet — Start batchfiles hidden.**
+
+"To start a program from the OS/2 workplace shell, a user may double-click
+* an executable file like *.exe
+* a program object create from the 'New Program' template.
+The second approach will usually be used to provide a program name differently from the name of the executable file and additional parameters and settings like 'start minimized'. 
+
+Unfortunately, program objects cannot be stored on network drives. Executable files, however, can be stored on network drives and they can be given arbitrary names and parameters in the same way as it is possible with program objects. Thus, small executable files can be used to simulate the function of program objects for network drives.
+
+'ExecPM.exe' and 'ExecVIO.exe' are such small executable files which do nothing but execute their parameter line via a system call. They can be used e.g. to create folders of program start objects on network drives allowing users to login from any machine on a network without changing their working environment.
+
+'ExecPM.exe' can also be used to start VIO batch files without a visible window or icon on the screen. Any backup program or archiver able to handle extended attributes can backup the simulated program objects."
+
+Package contains C source code.
+
+Author: Rolf Breuning, Germany (1997).
+
+1997-10-17: Unnumbered release.
+
+Find execnet.zip (16.7K) in the Hobbes archive: util/wps.
 
 **EXTDESK (Extended Desktop)**
 
