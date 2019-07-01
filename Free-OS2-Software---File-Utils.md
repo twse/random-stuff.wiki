@@ -410,7 +410,7 @@ Find desplit065.zip (92.3K) in the Hobbes archive: util/file.
 
 **OS2MERGE — Merge multiple text files into single text file.**
 
-"Howdy, this is my first OS/2 program. It just does what it's supposed to do, merge TEXT files. I wrote this program because there have been many times when I have wanted to combine multiple TEXT files downloaded from the internet into a single file. I could then load the single TEXT file with a editor and do a text search for the string/game/filename/whatever I was looking for in the multiple files. This file was written when I download aboult 200 text files with Game Genie codes. Rather than wade through all the files for the game I wanted, I wrote this file."
+"Howdy, this is my first OS/2 program. It just does what it's supposed to do, merge TEXT files. I wrote this program because there have been many times when I have wanted to combine multiple TEXT files downloaded from the internet into a single file. I could then load the single TEXT file with a editor and do a text search for the string/game/filename/whatever I was looking for in the multiple files. This file was written when I downloaded about 200 text files with Game Genie codes. Rather than wade through all the files for the game I wanted, I wrote this file."
 
 Author: Wille Coyotte (1996).
 
