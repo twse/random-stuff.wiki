@@ -76,7 +76,7 @@ Find prcr.zip (11.5K) in the Hobbes archive: util/wps.
 
 "Run is a simple program launcher simliar to the Windows run dialog. It will store the last 10 commands you ran. It is set up to open a file with the default association or to run a program if a program is passed. If the browsers are entered, it will also launch your browser and try to connect to a URL if HTTP, WWW or FTP are the first four characters entered."
 
-Package contains REXX source code.
+Package contains REXX source code. This program does not visit any HTTPS websites (i.e. secure websites).
 
 Author: John Pedone (2000).
 
@@ -795,6 +795,14 @@ Author: [Christian Langanke](http://www.clanganke.de/), Germany (1995).
 1995-07-29: v1.20.
 
 Find tlh120.zip (78.9K) in the Hobbes archive: util/process.
+
+**Trash Can**
+
+Author: Tony Nadalin (1991).
+
+1991-05-15: v2.0.
+
+Find tcan20.zip (36.3K) in the Hobbes archive: util/disk.
 
 **UDesktop — Command line window manipulator.**
 
