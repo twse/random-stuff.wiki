@@ -55,3 +55,17 @@ Find win95key7_v309.zip (649.5K) in the Hobbes archive: util/keyboard.
 ***
 
 **Mouse**
+
+**Hot Scroll — Easier scrolling for busy people.**
+
+"Hot Scroll does about the same thing as Microsoft IntelliMouse (and FlyWheel), Logitech FirstMouse+/MouseMan+, Mouse Systems ProAgios/ScrollMouse, Kinsington Internet Mouse, Fellowes Browser, Genius EasyScroll/NetScroll/NetMouse, and IBM ScrollPoint, but instead of using a second roller or button, it uses the mouse movement itself requiring no special hardware. Also, Hot Scroll works for both horizontal and vertical scrolling AT THE SAME TIME in all available OS/2 applications. Hot Scroll scrolls much easier than with Scroll Bars."
+
+See the documentation of this program for a list of utilities that are either supported or not supported.
+
+Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998).
+
+1998-11-29: v1.1.
+
+Downloads available in the Hobbes archive in util/wps
+* Application - hots11.zip (81.7K)
+* Source code - hots11_src.zip (57.3K)
