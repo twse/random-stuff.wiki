@@ -394,7 +394,7 @@ Find tolower1.zip (5.5K) with source code in the Hobbes archive: util/disk.
 
 ***
 
-**Splitters**
+**Splitters (incl. utilities useful to merge files)**
 
 **DESplit**
 
@@ -407,6 +407,16 @@ Author: Don K. Eitner (2004).
 2004-02-09: v0.65. Free under 'Modified' BSD License.
 
 Find desplit065.zip (92.3K) in the Hobbes archive: util/file.
+
+**OS2MERGE — Merge multiple text files into single text file.**
+
+"Howdy, this is my first OS/2 program. It just does what it's supposed to do, merge TEXT files. I wrote this program because there have been many times when I have wanted to combine multiple TEXT files downloaded from the internet into a single file. I could then load the single TEXT file with a editor and do a text search for the string/game/filename/whatever I was looking for in the multiple files. This file was written when I download aboult 200 text files with Game Genie codes. Rather than wade through all the files for the game I wanted, I wrote this file."
+
+Author: Wille Coyotte (1996).
+
+1996-08-04: v1.0.
+
+Find os2merge.zip (15.2K) in the Hobbes archive: util/convert.
 
 **PMSplit**
 
