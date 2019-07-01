@@ -1,5 +1,21 @@
 **Encode / Decode**
 
+**TNEF — Decode Microsoft's Transport Neutral Encapsulation Format.**
+
+"TNEF is a program for unpacking MIME attachments of type "application/ms-tnef". This is a Microsoft only attachment.
+
+Due to the proliferation of Microsoft Outlook and Exchange mail servers, more and more mail is encapsulated into this format.
+
+The TNEF program allows one to unpack the attachments which were encapsulated into the TNEF attachment. Thus alleviating the need to use Microsoft Outlook to view the attachment."
+
+OS/2 port contains docs in English & Russian.
+
+2000-10-28: v0.15 - Last version for OS/2. Free under GPL 2.0 license.
+
+Authors: Mark Simpson (2000-2018); originally by Thomas Boll, Switzerland (2000); OS/2 port by Team OS/2 Russia (2000).
+
+Go to the [GitHub repository for TNEF](https://github.com/verdammelt/tnef) for the latest source code and downloads for releases for other OSes.
+
 ***
 
 **Encryption**
