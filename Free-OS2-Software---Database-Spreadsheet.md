@@ -66,7 +66,7 @@ Find ds110.zip (88.9K) in the Hobbes archive: apps/database.
 
 **DirScanner**
 
-"The Program for indexing the greater file archives in the base MySQL. For functioning (working) the program necessary in each indexable directory to create the text file scantype.txt, in first line which must be specified platform (OS), corresponding to applications in given directory, but in the second - type of this application. All types and os are enumerated in SQL-file ```createfilestable.sql```. Necessary presence of file of list of scanned ways: ```scanurl.lst```, in which after scanned way is indicated its virtual FTP or HTTP address."
+"The Program for indexing the greater file archives in the base MySQL. For functioning (working) the program necessary in each indexable directory to create the text file scantype.txt, in first line which must be specified platform (OS), corresponding to applications in given directory, but in the second - type of this application. All types and os are enumerated in SQL-file `createfilestable.sql`. Necessary presence of file of list of scanned ways: `scanurl.lst`, in which after scanned way is indicated its virtual FTP or HTTP address."
 
 Package contains docs in English & Russian.
 
@@ -130,7 +130,7 @@ Find rtf2html.zip (307.1K) in the Hobbes archive: apps/internet/www/util.
 
 **XBIN — Convert files created by BinHex.**
 
-"Xbin converts a file created by BinHex (usually named with one of the extensions ".hex", ".hcx" or ".hqx" into three host-system files suitable for downloading to macOS via ```macput```."
+"Xbin converts a file created by BinHex (usually named with one of the extensions ".hex", ".hcx" or ".hqx" into three host-system files suitable for downloading to macOS via `macput`."
 
 Package contains C source code.
 
@@ -184,7 +184,7 @@ Find Dattyp10.zip (839.5K) in the Hobbes archive: util/file.
 
 **REXXGDB2 — REXX API for DB2/2.**
 
-"REXXGDB2.DLL is a library of REXX functions for IBM OS/2 (WARP) that allow REXX programs to manipulate data in IBM Database 2 for OS/2 (DB2/2) database tables through SQL statements.
+"`REXXGDB2.DLL` is a library of REXX functions for IBM OS/2 (WARP) that allow REXX programs to manipulate data in IBM Database 2 for OS/2 (DB2/2) database tables through SQL statements.
 
 These REXX functions are designed to perform some SQL-specific tasks, rather than as a common REXX DB2/2 API for all SQL statements like IBM's SQLEXEC (which is included with each copy of IBM DB2/2).
 
