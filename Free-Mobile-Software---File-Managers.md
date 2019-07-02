@@ -58,4 +58,4 @@ Author: Andrew Plotkin (1996-1999).
 
 1999-05-09: v1.0.
 
-Available in the Hand Held Organizer Toolkit as zcatalog10.zip.
+Available in the Hand Held Organizer Toolkit as zcatalog10.zip (file size to be determined).
