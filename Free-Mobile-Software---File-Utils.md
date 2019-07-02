@@ -6,7 +6,7 @@ Author: Michael Geary (1993).
 
 1993-11-15: v1.0.
 
-Available in the PDA Software Library.
+Available in the PDA Software Library as dbsort.
 
 **Dupes — Psion program.**
 
