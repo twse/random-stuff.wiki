@@ -4,7 +4,7 @@
 
 Author: Peter Putzer, Germany (2004).
 
-2004-09-16: v2.90 b4.
+2004-09-16: v2.90β4.
 
 [DiddleBug home page](http://diddlebug.sourceforge.net/).
 
