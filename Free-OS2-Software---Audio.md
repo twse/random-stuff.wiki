@@ -46,6 +46,14 @@ Author: Jeff Glatt (1995).
 
 Find aiff2wav.zip (32.6K) in the Hobbes archive: apps/mmedia/sound/convert.
 
+**CDEXPLOR — The Compact Disc Digital Audio Explorer.**
+
+Author: David C. Thomas for IBM (1992-1995).
+
+1995-02-05: v2.4. Free under IBM EWS license.
+
+Find cdexpl.zip (56.9K) in the Hobbes archive: apps/mmedia/cd/player.
+
 **Chord & Chordii — Printing Lyrics with Chords.**
 
 **Chord** is a program which converts an ASCII text file containing lyrics and chords for one or more songs into a PostScript file with lyrics and chords typeset in a professional style. **Chordii** is an evoluted version of Chord. It takes a text file with musical chord descriptions and outputs a Postscript file with typesetted music, chords, chord definitions. It can also transpose music and has other facilities.
@@ -296,9 +304,9 @@ Author: Gerard Gerritsen, Netherlands (1997).
 
 Find sbpm2099.zip (18.0K) in the Hobbes archive: apps/mmedia/util/mixers.
 
-**SetRegPM — User interface for ```SETREG.EXE```.**
+**SetRegPM — User interface for `SETREG.EXE`.**
 
-"SETREGPM is a simple frontend utility that operates the ```SETREG.EXE``` program provided by Vit Timchishin. If this doesn't tell you anything, then SETREGPM is possibly not of any use for you."
+"SETREGPM is a simple frontend utility that operates the `SETREG.EXE` program provided by Vit Timchishin. If this doesn't tell you anything, then SETREGPM is possibly not of any use for you."
 
 Author: [Carsten Arnold](http://www.www.ca-arnold.de/e/index.html), Germany (2002).
 
