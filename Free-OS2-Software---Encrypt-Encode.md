@@ -1,5 +1,15 @@
 **Encode / Decode**
 
+**OS2MD — OS/2 MIME message decoder.**
+
+Package contains C source code.
+
+Author: Richard Curry (1994).
+
+1994-07-28: v1.0. Free under GPL 1.0 license.
+
+Find os2md6.zip (29.3K) in the Hobbes archive: util/archiver.
+
 **TNEF — Decode Microsoft's Transport Neutral Encapsulation Format.**
 
 "TNEF is a program for unpacking MIME attachments of type "application/ms-tnef". This is a Microsoft only attachment.
@@ -76,9 +86,9 @@ Even when used on the command line it provides all functionality needed - this i
 * Integrated support for HKP keyservers (sks-keyservers.net).
 * and many more things….
 
-2008-03-26: v1.4.9 - Last version for OS/2. Free under GPL 2.0 license.
-
 Authors: Werner Koch et al. (1998-2019); OS/2 port by Tobias Hürlimann, Germany (2008).
+
+2008-03-26: v1.4.9 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [GnuPG website](https://www.gnupg.org/) for compilations for other OSes, source code, docs and more.
 
