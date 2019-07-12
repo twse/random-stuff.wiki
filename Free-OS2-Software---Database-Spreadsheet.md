@@ -148,6 +148,18 @@ Find xbin21.zip (88.1K) in the Hobbes archive: util/archiver.
 
 **General Purpose Database Programs**
 
+**Bullet/REXX — DBF/DBT/NLS/external database engine.**
+
+"Bullet/REXX is an interface to the database engine called Bullet. It closely follows the compiler-version of Bullet in programming so any Bullet programmer can be up and using Bullet/REXX in just a few minutes -- as long as it takes to read this file. New Bullet programmers will have to learn Bullet first, but REXX makes this as easy as possible. If you need a database engine, you'll want to check out this product. One thing Bullet is more than anything else is fast. There's nothing faster! For example, the compiled version of Bullet is up to 700 times faster than MS's Access DBMS on inserts, and even the REXX version can reindex files at the rate of 1 million records/minute using a typical desktop PC."
+
+Package includes C source code.
+
+Author: Cornel Huth (1996).
+
+1996-10-14: v2.105.
+
+Find blt2rx_o.zip (286.4K) in the Hobbes archive: dev/rexx.
+
 **CdFly — SQLite3 CD/DVD collection manager.**
 
 "CdFly is a CD collection manager written in C++ using Qt4 and storing its data in a SQLite3 database."
