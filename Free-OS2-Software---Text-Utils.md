@@ -168,6 +168,16 @@ Find krn.zip (18.7 KB) in the Hobbes archive: util/file.
 
 **Other Text Utils**
 
+**Banner — Write phrases as big texts using asterisks.**
+
+"Banner/2 is a UNIX-style Banner command for OS/2. It prints the words input as arguments in big text letters using asterisks. Each expression is printed on one line. Expressions longer than 9 characters are split. It is fully-operational."
+
+Author: Antonino Iannella, Australia (1995).
+
+1995-08-13: v2.0.
+
+Find banner2.zip (1.0MB) in the Hobbes archive: apps/misc.
+
 **cols — Simple text filter to format text files in columns.**
 
 "This program allows printing ASCII text in several columns without losing any information. Lines which don't fit in one column are broken and overlapping text is taken to the next line. It is possible to break the text between words only."
