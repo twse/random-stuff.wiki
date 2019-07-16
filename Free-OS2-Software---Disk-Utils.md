@@ -654,7 +654,19 @@ Authors: Tim Francis and Mark D. Leitch for IBM (1994-1998).
 
 1998-04-13: v2.11. Free under IBM EWS license.
 
-Find tvfs211 as an executable file in the Hobbes archive or as a zipped archive in the IBM FTP server.
+Find tvfs211.exe in the Hobbes archive or as a zipped archive in the IBM FTP server.
+
+**USBMOUNTD**
+
+"USBMOUNTD is an utility for automatic mounting of the USB media devices in OS/2 LVM. On plugging a new device to the PC USBMOUNTD automatically updates the list of the accessible in OS/2 removable media and assigns the corresponding drive letter. If USB drive file system is dirty USBMOUNTD can check it."
+
+Package contains C source code and docs in English & Russian.
+
+Author: Alex Samorukov, Russia (2003).
+
+2003-02-03: v0.0.2.
+
+Find usbmountd.zip (72.7K) in the Hobbes archive: util/disk.
 
 ***
 
