@@ -668,6 +668,16 @@ Author: Alex Samorukov, Russia (2003).
 
 Find usbmountd.zip (72.7K) in the Hobbes archive: util/disk.
 
+**VFAT**
+
+"VFAT-OS2 is a package that will allow OS/2 to seamlessly access VFAT formatted partitions from OS/2 as if they were standard OS/2 drive letters."
+
+Author: [Daniel Steiner](http://www.dsteiner.com/), Germany (1998).
+
+1998-12-04: v0.05.
+
+[VFAT homepage](http://www.dsteiner.com/products/software/os2/vfat.htm).
+
 ***
 
 **Hard Disk Partition Management**

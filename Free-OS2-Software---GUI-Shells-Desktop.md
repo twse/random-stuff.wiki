@@ -221,7 +221,7 @@ Find addico11.zip (51.K) in the Hobbes archive: util/wps.
 
 Package contains source code.
 
-Notes: In the source code it includes a file called `assoedit.err` for errors used when compiling with the Open Watcom C32 compiler.
+Notes: The source code includes the `assoedit.err` file for errors used when compiling with the Open Watcom C32 compiler.
 
 Authors: Henk Kelder, Netherlands (1992); maintained by Andy Willis, Lewis G Rosenthal (2013).
 
@@ -239,7 +239,7 @@ Author: [Shinji Takasugi](http://www.sf.airnet.ne.jp/~ts), Japan (1995).
 
 1995-09-15: v2.3.
 
-Find behold23.zip (67.5K) in the Hobbes archive: util/mouse.
+Find behold23.zip (67.5K) in the Hobbes archive: util/mouse. Go to [this page](http://www.sf.airnet.ne.jp/~ts/freeware/index.html) for the same download and a Java demo.
 
 **Blackhole — Tool that will create a delete icon called blackhole but its more dangerous than shredder.**
 
