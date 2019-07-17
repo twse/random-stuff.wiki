@@ -24,7 +24,7 @@ Find unipage.zip (16.7K) in the Hobbes archive: util/convert.
 
 **Color Chaser**
 
-Color Chaser is a OS/2 program designed to ease the pain of chasing HEX color combinations when designing HTML pages. Color Chaser uses a standard OS/2 color wheel that allows you to visualy select colors for the HTML ```BODY``` tag. HTML spec 3.2 is supported. This lets you define ```BGCOLOR```, ```TEXT```, ```ALINK```, ```VLINK```, and LINK attributes.
+Color Chaser is a OS/2 program designed to ease the pain of chasing HEX color combinations when designing HTML pages. Color Chaser uses a standard OS/2 color wheel that allows you to visualy select colors for the HTML `BODY` tag. HTML spec 3.2 is supported. This lets you define `BGCOLOR`, `TEXT`, `ALINK`, `VLINK`, and LINK attributes.
 
 Features Include:
 * GUI Color Picker. No knowledge of HTML HEX Codes required
@@ -85,5 +85,5 @@ Author: Dirk Terrell (1996).
 1996-08-25: v1.60. Public domain.
 
 Downloads available in the Hobbes archive in apps/internet/www/editors
-* Program - htmlwiz.zip (1.0M)
+* Program - htmlwiz.zip (1.0MB)
 * VX-REXX source code - HTMLWizard_src_1-60.zip (87.1K)
