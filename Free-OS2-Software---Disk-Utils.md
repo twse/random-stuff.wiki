@@ -120,7 +120,7 @@ Go to the [SourceForge project page](https://sourceforge.net/projects/lsdvd) for
 
 **mkhybrid — make ISO9660FS/HFS shared hybrid CD volume.**
 
-"mkhybrid is effectively a pre-mastering program to generate an HFS/ISO9660/JOLIET hybrid filesystem. It is based on ```mkisofs(1)``` and will generate a pure ISO9660 filesystem unless the HFS hybrid command line options are given."
+"mkhybrid is effectively a pre-mastering program to generate an HFS/ISO9660/JOLIET hybrid filesystem. It is based on `mkisofs(1)` and will generate a pure ISO9660 filesystem unless the HFS hybrid command line options are given."
 
 Authors: James Pearson, UK (1997-1998); OS/2 port by Bohumír Hoření, Czech Republic (1998).
 
@@ -298,7 +298,7 @@ Find hpfsut02.zip (57.8K) in the Hobbes archive: util/disk.
 
 "KORT_IMG converts a large disk image into a smaller one. The program shrinks the length of a bootable image to the total length of all files as mentioned in the directory of the diskette. So it is of vital importance to align the files on the diskette before the disk is converted into an image (VMDISK). No unoccupied clusters must be present between files. It will ruin your image.
 
-The original disk image is not changed. A new image is produced, named ```KORT.IMG```. If you fill in ```KORT.IMG``` in the settings of a "DOS from Drive A:" icon, you will have a plain DOS session, occupying minimal memory."
+The original disk image is not changed. A new image is produced, named `KORT.IMG`. If you fill in `KORT.IMG` in the settings of a "DOS from Drive A:" icon, you will have a plain DOS session, occupying minimal memory."
 
 Package contains versions in English & Dutch.
 
@@ -392,7 +392,7 @@ Find rwtest.zip (28.9K) in the Hobbes archive: util/disk.
 
 **WRITBOOT — Write a bootblock on a floppy.**
 
-"WRITBOOT is a small program to write a floppy bootblock from a binary file. The file should be exactly 512 bytes long, and may be generated e.g. using the ```-f bin``` option of NASM. The contents of the file are checked only in length = 512 bytes and signature in bytes 510 and 511 is \\x55 \\xAA."
+"WRITBOOT is a small program to write a floppy bootblock from a binary file. The file should be exactly 512 bytes long, and may be generated e.g. using the `-f bin` option of NASM. The contents of the file are checked only in length = 512 bytes and signature in bytes 510 and 511 is \\x55 \\xAA."
 
 Package contains source code.
 
@@ -502,7 +502,7 @@ Find knowdisk.zip (413.2K) in the Hobbes archive: util/disk.
 
 **lateautocheck — Speed up CHKDSK after unexpected reboot.**
 
-"```lateautocheck``` is an replacement for OS/2's default procedure to check the file systems after an unexpected reboot. It will significantly speed up the filesystem check of all volumes except for the boot volume. If you are testing hardware or software or if you are a driver programmer, you will probably like this tool. Depending on your hardware and software configuration, the speed up may be up to a factor of 10. It depends on the number of physical disks. The more, the better. Much memory is helpful, too."
+"`lateautocheck` is an replacement for OS/2's default procedure to check the file systems after an unexpected reboot. It will significantly speed up the filesystem check of all volumes except for the boot volume. If you are testing hardware or software or if you are a driver programmer, you will probably like this tool. Depending on your hardware and software configuration, the speed up may be up to a factor of 10. It depends on the number of physical disks. The more, the better. Much memory is helpful, too."
 
 Author: [Marcel Müller](http://maazl.de/), Germany (2004).
 
@@ -576,11 +576,11 @@ Go to the [SMART Monitoring Tools website](https://www.smartmontools.org/) for d
 
 "This PUBLIC DOMAIN program helps you maintain the amount of free space in the specified drive to under 2G-512 Bytes. (Because HPFS allocates space in 512 byte units.) Thus stopping programs using 32-bit signed integer math from seeing space above 2G-512 bytes as negative.
 
-If it can't find the ```\SPACEHOG``` directory in the specified partition, it behaves like a run-of-the-mill freespace reporting utility, albeit it can handle disk partitions up to 999,999,999,999 bytes in size. It reports the file system type and in the case of LAN drive, the NETBIOS alias name.
+If it can't find the `\SPACEHOG` directory in the specified partition, it behaves like a run-of-the-mill freespace reporting utility, albeit it can handle disk partitions up to 999,999,999,999 bytes in size. It reports the file system type and in the case of LAN drive, the NETBIOS alias name.
 
-If it sees the ```\SPACEHOG``` directory, which you have to create explicitly, it will create dummy files there as needed to maintain the 2G-512 byte freespace ceiling for that disk partition (you may have to run this twice). The dummy files are named with simple integers, from 0 thru 99999999...
+If it sees the `\SPACEHOG` directory, which you have to create explicitly, it will create dummy files there as needed to maintain the 2G-512 byte freespace ceiling for that disk partition (you may have to run this twice). The dummy files are named with simple integers, from 0 thru 99999999...
 
-If the amount of reserved space needed is less than 2G-512 bytes, it will shrink or expand the size of the ```\SPACEHOG\\0``` file instead."
+If the amount of reserved space needed is less than 2G-512 bytes, it will shrink or expand the size of the `\SPACEHOG\\0` file instead."
 
 Package contains C source code.
 
