@@ -14,9 +14,11 @@ Available in the Psion Programs Collection as threet.sis (17.2K).
 
 "File manager shows information about the databases on your Pilot."
 
-Author: Andrew Howlett (1996). Source code released under GPL 2.0 license.
+Package contains source code.
 
-1996-05-16: v1.0.
+Author: Andrew Howlett (1996).
+
+1996-05-16: v1.0. Free under GPL 2.0 license.
 
 Available in the Hand Held Organizer Toolkit as filemanager-1.0.zip.
 
@@ -34,7 +36,7 @@ Author: Amit Gil (2002-2004).
 
 "**FileZ** is an advanced file manager for the Palm OS. It can remove, beam, or modify any file on the handheld. It's useful for removing old programs/databases and for telling some files to back themselves up."
 
-Author: nosleep software (2002-2010).
+Author: [NoSleep Software, LLC](http://www.nosleep.net/) (2002-2010).
 
 2010-08-11: v6.8.3.
 
