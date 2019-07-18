@@ -1,5 +1,19 @@
 ﻿**Folder Utilities**
 
+**Folder Recurse — Recursively change WPS folder settings.**
+
+"This is a package intended to solve, or at least work around a problem that has existed in OS/2 since the WPS was first introduced in version 2.0. While the WPS provides numerous settings for its folders and objects, there exists no way to change these settings for a folder and all of its descendants.
+
+For example, suppose you have a folder called "Source" which contains many subfolders, each of which has the source code for a program. Suppose you want all of these folders, and any subfolders that they contain to open in Details view, with an 8 point Helv font, and a green background. Up until now, you would have to laboriously set these settings by hand for every folder.
+
+Well, not any more. With this package, you can now create an icon pre-programmed to set certain settings and then simply drag and drop a folder onto it. That folder and all its subfolders will have their settings changed automatically."
+
+Author: Robert McDermid (1995).
+
+1995-11-29: v1.0.0.
+
+Find recurse.zip (25.7K) in the Hobbes archive: util/wps.
+
 **Group Folder — Split folders into sections.**
 
 "To handle the problem of getting to an object in a folder, many users create a special folder to hold objects that they frequently use. But often this new folder becomes filled with objects, some of which are only used once a month while others are used hourly. Locating a desired object in such a folder can be like trying to find "a needle in a haystack".
