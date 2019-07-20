@@ -124,6 +124,16 @@ Authors: Mark Taylor, Michael Cheng et al. (1998-2017); OS/2 ports by Nick Burch
 
 Go to the [LAME website](http://lame.sourceforge.net/) for downloads for other OSes, source code, docs and more.
 
+**libvpx**
+
+The WebM Codec SDK allows you to integrate your applications with the VP8 and VP9 video codecs, high quality, royalty free, open source codecs deployed on billions of computers and devices worldwide.
+
+Authors: [Google LLC](https://www.google.com/) et al. (2010-2019); OS/2 port by Myung-Hun Ko, South Korea (2012-2019).
+
+2019-01-31: v1.8.0 Northern Shoveler Duck - Last version for OS/2. Free under 'Modified' BSD License.
+
+Get newer versions for other OSes, wiki, source code and more at the [WebM Project website](https://www.webmproject.org/).
+
 **MadCast**
 
 "I have MP3 station in our local network and many VBR-encoded MP3 files. I'm very lazy to re-encode it as normal CBR mp3's and this is main reason why I had to write this little program."
