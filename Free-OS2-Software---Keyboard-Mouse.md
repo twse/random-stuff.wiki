@@ -14,13 +14,13 @@ Find hpled.zip (17.9K) in the Hobbes archive: util/keyboard.
 
 **Keyboard Redefiner**
 
-"```KBDREDEF``` redefines the standard 101/102 keyboard to a customizable layout. The keyboard will be redefined in the PM sessions, OS2 and DOS fullscreen and windowed sessions at the same time. In other words, the keyboard will be redefined in every session except WIN-OS/2 sessions.
+"`KBDREDEF` redefines the standard 101/102 keyboard to a customizable layout. The keyboard will be redefined in the PM sessions, OS2 and DOS fullscreen and windowed sessions at the same time. In other words, the keyboard will be redefined in every session except WIN-OS/2 sessions.
 
-```KBDREDEF``` runs under OS/2 Warp 3. It's possible to run under OS/2 2.x, but I didn't test it.
+`KBDREDEF` runs under OS/2 Warp 3. It's possible to run under OS/2 2.x, but I didn't test it.
 
-```KBDREDEF``` may be invoked from either an OS/2 command line or as program object on the desktop. Invoking the program without any options will load the default layout file (which is the ```KBDREDEF.KBD``` file), and redefine the keyboard. The original keyboard layout (which is active when you started ```KBDREDEF```) will be saved, and you can switch by a "hotkey" between two layouts.
+`KBDREDEF` may be invoked from either an OS/2 command line or as program object on the desktop. Invoking the program without any options will load the default layout file (which is the `KBDREDEF.KBD` file), and redefine the keyboard. The original keyboard layout (which is active when you started `KBDREDEF`) will be saved, and you can switch by a "hotkey" between two layouts.
 
-You can define your own keyboard layout as you like to use it with the built-in Layout Editor. You can define so much layouts as much you want. Different layouts will be saved in different files, which have a ```.KBD``` extension."
+You can define your own keyboard layout as you like to use it with the built-in Layout Editor. You can define so much layouts as much you want. Different layouts will be saved in different files, which have a `.KBD` extension."
 
 Package contains docs in English & Hungarian.
 
@@ -51,6 +51,20 @@ Authors: Viktor Remennik, Alex Samorukov, Nikolay Kolosov, Russia (2003).
 2003-08-20: v3.09.
 
 Find win95key7_v309.zip (649.5K) in the Hobbes archive: util/keyboard.
+
+**Yet Another GetKey — GetKey replacement.**
+
+The "Yet Another GetKey for REXX" package provides the additional `yaGetKey` function. It operates similar to the `SysGetKey` function from standard RexxUtil library. But the `yaGetKey` function returns a scan-code as the double-byte string if a keystroke generates the double-byte scancode.
+
+Features:
+* Program & docs in English & Russian.
+* C source included.
+
+Author: VicTor Smirnoff, Russia (2015).
+
+2015-09-28: v0.07. Free under MIT License.
+
+Find yaGetKey007.zip (226.5K) in the Hobbes archive: dev/rexx.
 
 ***
 
