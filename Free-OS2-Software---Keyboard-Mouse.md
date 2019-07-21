@@ -30,7 +30,7 @@ Author: Ferenc Pál, Hungary (1996).
 
 Find kbdredef.zip (32.5K) in the Hobbes archive: util/keyboard.
 
-**SWAPDCP — List and/or swap keys in ```KEYBOARD.DCP```.**
+**SWAPDCP — List and/or swap keys in `KEYBOARD.DCP`.**
 
 Package contains C source code.
 
@@ -70,11 +70,17 @@ Find yaGetKey007.zip (226.5K) in the Hobbes archive: dev/rexx.
 
 **Mouse**
 
+**Animated Mouse Pointer**
+
+Author: [Christian Langanke](http://www.clanganke.de/), Germany (1996-2008); maintained by Dmitry A. Steklenev & Yuri A. Prokushev , Russia(2009-2010).
+
+1997-10-02: v1.01. Free under LGPL 2.1 license.
+
+Find amptr101.zip (351.4K) in the Hobbes archive: util/mouse/amptr.
+
 **Hot Scroll — Easier scrolling for busy people.**
 
 "Hot Scroll does about the same thing as Microsoft IntelliMouse (and FlyWheel), Logitech FirstMouse+/MouseMan+, Mouse Systems ProAgios/ScrollMouse, Kinsington Internet Mouse, Fellowes Browser, Genius EasyScroll/NetScroll/NetMouse, and IBM ScrollPoint, but instead of using a second roller or button, it uses the mouse movement itself requiring no special hardware. Also, Hot Scroll works for both horizontal and vertical scrolling AT THE SAME TIME in all available OS/2 applications. Hot Scroll scrolls much easier than with Scroll Bars."
-
-See the documentation of this program for a list of utilities that are either supported or not supported.
 
 Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998).
 
