@@ -12,6 +12,16 @@ Author: Alex Samorukov, Russia (2003).
 
 Find hpled.zip (17.9K) in the Hobbes archive: util/keyboard.
 
+**JShifter — Shifts Num, Caps and Scroll Locks.**
+
+"Shifts the state of Num Lock to on (at boot up) in OS/2 and allows user to select shifted state of Num, Caps and Scroll locks in all DOS sessions launched under OS/2."
+
+Author: Jeppe Cramon for IBM Denmark (1995-1997).
+
+1997-11-01: v1.62. Free under IBM EWS license. Package contains program in English & Danish + doc in English.
+
+Find jshif162.zip (86K) in the Hobbes archive: util/keyboard.
+
 **Keyboard Redefiner**
 
 "`KBDREDEF` redefines the standard 101/102 keyboard to a customizable layout. The keyboard will be redefined in the PM sessions, OS2 and DOS fullscreen and windowed sessions at the same time. In other words, the keyboard will be redefined in every session except WIN-OS/2 sessions.
