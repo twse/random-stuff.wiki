@@ -38,7 +38,7 @@ Author: Jürg von Känel for IBM (1992).
 
 Find pmcam2.zip (83.5K) in the Hobbes archive: apps/graphics/scrncapt.
 
-**PMCAP - A PM Screen Capture Program.**
+**PMCAP — A PM Screen Capture Program.**
 
 "PMCAP is an OS/2 Presentation Manager program that captures Presentation Manager screens. Internally, PMCAP stores these screens in a GPI bitmap format. You can save these bitmaps in the GPI bitmap format, a PostScript format (that you can later copy to a PostScript printer for printing), the Microsoft Paint format, or TIFF (Tag Image File Format).
 
@@ -59,3 +59,11 @@ Author: Jan-Erik Lärka, Sweden (2013-2014).
 2014-05-18: v1.03. Free under 'Modified' BSD License. C++ source included.
 
 Find rxImgSize_1-0.zip (607.6K) in the Hobbes archive: dev/rexx.
+
+**Screen Capture**
+
+Author: The Optical Illusion (1989).
+
+1989-04-03: Unnumbered release.
+
+Find scapture.zip (6.8K) in the Hobbes archive: apps/graphics/scrncapt.
