@@ -616,6 +616,18 @@ Find waste2.zip (13.8K) in the Hobbes archive: util/disk.
 
 **Hard Disk File Systems & Drivers**
 
+**DANIS506 — IBM1S506 replacement.**
+
+"EIDE driver with support for Intel, VIA, ALi, SiS, CMD, Promise, Cyrix, HighPoint, AMD, Artop, SMSC, ServerWorks, Opti, Nvidia, National Semiconductor, SiliconImage, ITE, Adaptec, ATI, Broadcom, JMicron, Marvell chipsets, and generic busmaster support for all SFF-8038i compliant chips.
+
+This covers virtually **any** EIDE controller built/sold in the past few years and even some just about to be released in the near future. Don't be confused by the generic chip names below! If you are uncertain about the actual controller to be supported, run the DumpIDE utility - it will tell you."
+
+Authors: Daniela Engert, Germany (1998-2008); Steven H. Levine, David Azarewicz (2009-2012).
+
+2013-04-23: v1.8.15. Free under LGPL 3.0 license.
+
+Find danis506_1-8-15.zip (339.7K) in the Hobbes archive: system/drivers/storage.
+
 **EXT2-OS2 — Linux file system driver.**
 
 "ext2-os2 is a file system driver that allows OS/2 to seamlessly access Linux native partitions (ext2fs partitions) in both read and write modes. Once installed, Linux partitions appear as standard OS/2 drive letters.
