@@ -26,7 +26,7 @@ Author: Dan Kehn for IBM (1993).
 
 1993-10-29: Unnumbered release. Free under IBM EWS license.
 
-Find gfoldr.zip (90.0K) in the Hobbes archive: util/wps.
+Find gfoldr.zip (90K) in the Hobbes archive: util/wps.
 
 **Private Folder — Password protect private folders.**
 
@@ -227,7 +227,7 @@ Author: Timothy F. Sipples for IBM Singapore (1992).
 
 1992-07-11: v1.1.
 
-Find addico11.zip (51.K) in the Hobbes archive: util/wps.
+Find addico11.zip (5.1K) in the Hobbes archive: util/wps.
 
 **ASSOEDIT — WPS association editor.**
 
@@ -339,7 +339,7 @@ Author: Matthew Palcic (1993).
 
 1993-02-05: DefGen v1.20 and MakeDesk v1.30.
 
-Find mdsk14.zip (33.0K) in the Hobbes archive: util/wps.
+Find mdsk14.zip (33K) in the Hobbes archive: util/wps.
 
 **DeRegisterer — Remove WPS classes.**
 
@@ -589,9 +589,9 @@ Author: [Shinji Takasugi](http://www.sf.airnet.ne.jp/~ts), Japan (1996).
 
 1996-11-08: v1.82.
 
-Find npswp182.zip (99.0 KB) with source code in the Hobbes archive: util/wps.
+Find npswp182.zip (99K) in the Hobbes archive: util/wps.
 
-See also the [NPS WPS Enhancer website](http://www.sf.airnet.ne.jp/~ts/npswps/index.html) which has the same downloads but includes an LHA package and function reference.
+Go to the [NPS WPS Enhancer home page](http://www.sf.airnet.ne.jp/~ts/npswps/index.html) to get the same downloads, an LHA package and function reference.
 
 **oo — Work with any WPS object from a prompt or script.**
 
@@ -621,7 +621,7 @@ Author: Daniel M. Pomerantz (1997).
 
 1997-02-09: Unnumbered release.
 
-Find pmopen.zip (10.0K) in the Hobbes archive: util/wps.
+Find pmopen.zip (10K) in the Hobbes archive: util/wps.
 
 **PMPause — Typing monitor, OOS micropause hints.**
 
@@ -635,7 +635,7 @@ Author: Ewen McNeill, New Zealand (1997-1998).
 
 1998-01-13: v0.16. Free under GPL 2.0 license.
 
-Find pmp016.zip (28.0K) in the Hobbes archive: util/wps.
+Find pmp016.zip (28K) in the Hobbes archive: util/wps.
 
 **PmPopup/2 — Create a configurable dialog box.**
 
@@ -672,10 +672,9 @@ Author: Vladymyr Sergeyev, Ukraine (2003-2004).
 2004-05-30: v0.20. Free under GPL 2.0 license.
 
 Downloads available in the Hobbes archive in apps/wps
-* Full package - pde020_full.zip (3.4 MB)
-* Minimum package - pde_020.zip (2.0 MB)
-* Source code - pde_020_src.zip (838.8 KB)
-* 中文 - pde020_chinese.zip (4.7 KB)
+* Full package - pde020_full.zip (3.4MB)
+* Minimum package - pde_020.zip (2MB)
+* Source code - pde_020_src.zip (838.8K)
 
 **Popup — Add clipboard menu to text fields.**
 
@@ -851,7 +850,7 @@ Author: André Rohr / Megos AG, Switzerland (1992).
 
 1992-07-01: v2.0.
 
-Find udesktop.zip (30.0K) in the Hobbes archive: util/wps.
+Find udesktop.zip (30K) in the Hobbes archive: util/wps.
 
 **Ultimate — Restore Welcome folder and some icons.**
 
@@ -869,7 +868,7 @@ Author: Shawn McAlhany (1992).
 
 1992-12-21: Unnumbered release.
 
-Find ultimate.zip (30.0K) in the Hobbes archive: util/wps.
+Find ultimate.zip (30K) in the Hobbes archive: util/wps.
 
 **UniMaint — Workplace Shell maintenance and application uninstaller.**
 
