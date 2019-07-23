@@ -222,7 +222,7 @@ Find rwpc.zip (38.8K) in the Hobbes archive: util/misc.
 
 ***
 
-**File Finders**
+**File Finders/Listers**
 
 **FileSpy — Investigate the type of files, never looking at the filename.**
 
@@ -243,6 +243,30 @@ Author: Kai-Uwe Rommel, Germany (1995).
 1995-11-29: v7.2.
 
 Find forall72.zip (30.5K) in the Hobbes archive: util/disk.
+
+**Lst/2 — Directory and file lister.**
+
+Feature list:
+* Built in directory lister.
+  - Displays last accessed and created dates on HPFS drives
+  - Display anywhere from 1 to 9 directory columns on screen 
+  - Automatically view files on righthand 3/4 of screen.
+* File viewer
+  - Supports redirection.
+  - Save the redirected text to a file.
+  - Search forwards and backwards within file.
+  - Search for hex strings.
+  - Search for regular expressions.
+  - View PC or Unix style text.
+  - 3 viewing modes - Text, Hex, and Dump (like XTree).
+
+Package contains OS/2 & DOs versions.
+
+Author: Richard Wagner (1995).
+
+1995-12-04: Alpha.
+
+Find lst004.zip (241.7K) in the Hobbes archive: util/browser.
 
 **PM File Finder — OS/2 PM program.**
 
@@ -394,7 +418,7 @@ Find tolower1.zip (5.5K) with source code in the Hobbes archive: util/disk.
 
 ***
 
-**Splitters (incl. utilities useful to merge files)**
+**Splitters/Mergers**
 
 **DESplit**
 
