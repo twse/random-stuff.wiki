@@ -244,6 +244,18 @@ Author: Kai-Uwe Rommel, Germany (1995).
 
 Find forall72.zip (30.5K) in the Hobbes archive: util/disk.
 
+**ListPM — text file lister for PM.**
+
+ListPM is a simple test file lister. Can change fonts, copy selected text change the colors used, to clipboard, display more than one file at a time.
+
+Author: Paul Elliott (1996-1999).
+
+1999-07-14: v7.0. Free under GPL 2.0 license.
+
+Package contains C++ source code.
+
+Find listpm7.zip (2.2MB) in the Hobbes archive: util/browser.
+
 **Lst/2 — Directory and file lister.**
 
 Feature list:
