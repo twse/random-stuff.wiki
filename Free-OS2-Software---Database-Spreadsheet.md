@@ -52,7 +52,7 @@ Package contains minimal docs in English & Russian.
 
 Author: Alexander Kryzhanovsky, Russia (1998).
 
-1998-11-27: v0.04b.
+1998-11-27: v0.04β.
 
 Find dbffg04b.zip (144.3K) in the Hobbes archive: apps/database.
 
@@ -72,7 +72,7 @@ Package contains docs in English & Russian.
 
 Author: Dmitry Yakubovich, Russia (2000).
 
-2000-06-12: v0.0.1a.
+2000-06-12: v0.0.1α.
 
 Find dirscanner_v0.0.1a.zip (39.7K) in the Hobbes archive: apps/database.
 
@@ -136,7 +136,7 @@ Package contains C source code.
 
 Authors: Dave Johnson et al. (1984); OS/2 port by Michael O. Thompson (1994).
 
-1984-08-30: v2.3a.
+1984-08-30: v2.3α.
 
 Find xbin21.zip (88.1K) in the Hobbes archive: util/archiver.
 
