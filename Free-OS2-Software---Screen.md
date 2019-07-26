@@ -66,6 +66,16 @@ Author: [Charles Petzold](http://www.charlespetzold.com/) for PC Magazine (1989)
 
 Find pmcap14.zip (29.5K) in the Hobbes archive: apps/graphics/scrncapt.
 
+**QGrab — Minimalistic screen grabber.**
+
+Minimalistic screen grabber, no kidding it is very minimalistic - but also very lightweight.
+
+Authors: [Peter Jespersen](http://illogical.dk/Sider/Flywheel.html), Denmark (2010-2012); OS/2 port by Elbert Pol, Netherlands (2012).
+
+2012-12-23: v0.2.3. Free under GPL 3.0 license.
+
+Find this utility in the Netlabs FTP server.
+
 **rxImgSize**
 
 "rxImgSize is a rexx dll that can scale images and capture the screen or parts of the screen such as a window and save it to a file."
