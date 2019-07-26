@@ -216,7 +216,7 @@ Databases supported by Rexx/SQL include Oracle, DB2, MySQL, and SQLite. Rexx/SQL
 
 Author: [Mark Hessling](http://www.rexx.org/), Australia (1995-2006).
 
-2012-10-28: v2.6 b3. Free under LGPL 2.0 license.
+2012-10-28: v2.6β3. Free under LGPL 2.0 license.
 
 Go to the [SourceForge project page for Rexx/SQL](https://sourceforge.net/projects/rexxsql/) for downloads or the [Rexx/SQL website](http://rexxsql.sourceforge.net/) for docs. The Hobbes archive have the same downloads located in dev/rexx.
 
