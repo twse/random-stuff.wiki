@@ -690,6 +690,14 @@ Author: [Daniel Steiner](http://www.dsteiner.com/), Germany (1998).
 
 [VFAT homepage](http://www.dsteiner.com/products/software/os2/vfat.htm).
 
+**VRAID**
+
+Author: Vitus Jensen, Germany (2001-2005).
+
+2005-06-08: Free under 'Modified' BSD License.
+
+Find vrflt050608.zip (24.5K) in the Hobbes archive: system/drivers/storage.
+
 ***
 
 **Hard Disk Partition Management**
@@ -710,7 +718,7 @@ Find hdman115.zip (219.9K) in the Hobbes archive: util/disk.
 
 "QDiskUsage generates a navigatable pie chart of your directory so you can easily find the largest dir or file on your disk!"
 
-Authors: Alexander Pilloud (2007-2010); OS/2 port by Elbert Pol, Netherlands (2010)
+Authors: Alexander Pilloud (2007-2010); OS/2 port by Elbert Pol, Netherlands (2010).
 
 2010-06-02: v1.0.4. Free under GPL 2.0 license.
 
