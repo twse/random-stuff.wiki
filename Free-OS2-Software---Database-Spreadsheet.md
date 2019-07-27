@@ -194,6 +194,26 @@ Author: Konstantinos Kafetzidis, Greece (2012).
 
 Find Dattyp10.zip (839.5K) in the Hobbes archive: util/file.
 
+**ORexx/SQL Object Framework**
+
+"The ORexx/SQL Object Framework is a set of ORexx classes which encapsulate Mark Hessling's Rexx/SQL interface to SQL databases.
+
+The Rexx/SQL interface provides cross platform (OS/2, UNIX, Win 95/NT), RDBMS independent access to SQL databases through a loadable external rexx library. The ORexx/SQL Object Framework extends this functionality by providing an extensible Object Oriented interface to Rexx/SQL on platforms with ORexx implementations (OS/2, Win 95/NT & Linux). The Framework further simplifies SQL database access by managing database connections and queries for the programmer and through its built in error handling facilities.
+
+The framework can be used in two ways, either as an OO wrapper for the Rexx/SQL interface or as a Streams based interface to a SQL database. Either of these interfaces can be used as the basis for more complex, reusable, application specific classes.
+
+When used as wrapper classes, you create connection, table and result table objects as needed and use the methods provided by these objects to query and update database tables. This gives you access to the entire functionality of the Rexx/SQL interface.
+
+When using the Streams interface, you create SQLStream objects which create and manage other SQL objects as needed. SQLStream objects allow you to access a database using an interface similar to that which standard Stream objects provide.
+
+In addition to providing an OO interface to Rexx/SQL, the classes have built in exception handling which can be customized or overridden. Using the Framework's exception handling eliminates the need for inline error checking and allows the programmer to write code which is easier to read and maintain."
+
+Author: John Blumel (1997-1998).
+
+1998-05-18: v1.1. Free under LGPL 2.0 license.
+
+Find orexxsql.zip (42.4K) in the Hobbes archive: dev/orexx.
+
 **REXXGDB2 — REXX API for DB2/2.**
 
 "`REXXGDB2.DLL` is a library of REXX functions for IBM OS/2 (WARP) that allow REXX programs to manipulate data in IBM Database 2 for OS/2 (DB2/2) database tables through SQL statements.
