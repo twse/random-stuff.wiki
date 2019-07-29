@@ -95,7 +95,7 @@ Midnight Commander is based on versatile text interfaces, such as Ncurses or S-L
 
 Authors: Midnight Commander by Miguel de Icaza et al. (1997-2024); OS/2 ports by Alexander Dong, Germany (1998); Bohumír Hoření, Czech Republic (1999).
 
-1999-01-09: v4.5.6 - Last version for OS/2. Free under GPL 2.0 license. Newer versions under GPL 3.0 license.
+1999-01-09: v4.5.6 - Last version for OS/2. Free under GPL 2.0 license.
 
 See also the [Midnight Commander website](http://midnight-commander.org/) for post-GNOME era releases (free under GPL 3.0 license), issues, documentation and more.
 
