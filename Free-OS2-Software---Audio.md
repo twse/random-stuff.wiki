@@ -372,11 +372,11 @@ Find tagtoolv1.zip (10.6K) in the Hobbes archive: apps/mmedia/sound/util.
 
 "This is a work-in-progress version of a new audio file editor for OS/2. It should be able to read and write the formats supported by OS/2 natively, and you should be able to make simple editing on those files."
 
-Author: Doodle, Hungary (2004-2006).
+Author: "Doodle", Hungary (2004-2006).
 
 2006-03-15: v0.78.
 
-Find wawe_078.zip (1.3M) in the Hobbes archive: apps/mmedia.
+Find wawe_078.zip (1.3MB) in the Hobbes archive: apps/mmedia.
 
 **TiMidity++**
 
