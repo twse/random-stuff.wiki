@@ -520,8 +520,6 @@ Find playlist.zip (408.3K) in the Hobbes archive: apps/mmedia/jukebox.
 
 **PM123 — Audio player.**
 
-PM123 is a high-quality digital audio player for OS/2.
-
 Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2017); [Marcel Müller](http://maazl.de/), Germany (2005-2017); originally by [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada; Taneli Leppä, Finland (1997-2003).
 
 2017-10-11: v1.41. Free under 'Modified' BSD License.
@@ -570,7 +568,7 @@ VLC is a free and open source cross-platform multimedia player and framework tha
 
 Authors: [VideoLAN](http://www.videolan.org/) et al. (1996-2019); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
 
-2019-06-08: v3.0.7. Free under GPL 2.0 license.
+2019-06-11: v3.0.7.1. Free under GPL 2.0 license.
 
 Go to the [VLC website](http://www.videolan.org/vlc) for downloads for other OSes, screenshots, source code, wiki and more.
 
