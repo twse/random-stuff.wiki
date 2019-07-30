@@ -20,13 +20,7 @@ Go to the [AACgain website](http://aacgain.altosdesign.com/) for version changes
 
 **Agathon**
 
-"The Agathon PM Synth is a simple tool for playing music on OS/2 Warp. It allows you to play music on your sound card by using the PC keyboard as a MIDI keyboard. This is crude, but quite enjoyable for people wanting to experiment without buying a full MIDI keyboard. Songs can be recorded in up to 16 tracks, played back and saved to disk for keeping to a later date.
-
-This is the second beta of Agathon, and adds multichannel record and playback, as well as file I/O to the basic keyboard functionality in the first beta. In addition, some fixes have been made.
-
-The user interface is still very crude, this will hopefully be adressed by the next release. First it will only look right in 1024×768. The program is "usable" in lower resolutions as well, but it won't be a pretty sight.
-
-Usage should be fairly self explanatory, play music using your keyboard, press record to record as you play, press play to play back what you've recorded. You can record up to 16 channels, each with their own instruments."
+"The Agathon PM Synth is a simple tool for playing music on OS/2 Warp. It allows you to play music on your sound card by using the PC keyboard as a MIDI keyboard. This is crude, but quite enjoyable for people wanting to experiment without buying a full MIDI keyboard. Songs can be recorded in up to 16 tracks, played back and saved to disk for keeping to a later date."
 
 Package includes sample files.
 
@@ -96,7 +90,9 @@ Go to the [Flacon website](http://flacon.github.io/) for screenshots, downloads 
 
 **Gravis Ultrasound Mixer**
 
-"This is a simple line mixer for the Gravis Ultrasound. It allows the user to enable and disable the input and output lines on their Ultrasound card. It requires OS/2 2.x (with Presentation Manager installed) to run."
+"This is a simple line mixer for the Gravis Ultrasound. It allows the user to enable and disable the input and output lines on their Ultrasound card."
+
+Notes: It requires OS/2 2.x (with Presentation Manager installed) to run.
 
 Author: Robert Turner, Canada (1994).
 
