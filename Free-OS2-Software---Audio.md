@@ -504,7 +504,7 @@ Another great feature of MPlayer is the wide range of supported output drivers. 
 
 MPlayer has an onscreen display (OSD) for status information, nice big antialiased shaded subtitles and visual feedback for keyboard controls. European/ISO 8859-1,2 (Hungarian, English, Czech, etc), Cyrillic and Korean fonts are supported along with 12 subtitle formats (MicroDVD, SubRip, OGM, SubViewer, Sami, VPlayer, RT, SSA, AQTitle, JACOsub, PJS and our own: MPsub). DVD subtitles (SPU streams, VOBsub and Closed Captions) are supported as well."
 
-Authors: Árpád Gereöffy et al. (2000-2019); OS/2 ports by Myung-Hun Ko, South Korea (2008-2016); [Paul Smedley](https://os2ports.smedley.id.au/), Australia (2007).
+Authors: Árpád Gereöffy, Hungary et al. (2000-2019); OS/2 ports by Myung-Hun Ko, South Korea (2008-2016); [Paul Smedley](https://os2ports.smedley.id.au/), Australia (2007).
 
 2019-04-18: v1.4 SubCounter. Free under GPL 2.0 license.
 
