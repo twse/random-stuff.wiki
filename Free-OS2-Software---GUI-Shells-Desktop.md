@@ -433,9 +433,9 @@ Find hook32.zip (84.9K) in the Hobbes archive: util/macro.
 
 **Iconomize — A unique tool to reduce the bloat in `os2.ini`.**
 
-"Iconomize is a unique ini-maintenance tool that lets you eliminate the single largest source of bloat in `os2.ini`: duplicate icon data. Running Iconomize just once can reduce the size of your os2.ini anywhere from 10% to 25%.
+"Iconomize is a unique ini-maintenance tool that lets you eliminate the single largest source of bloat in `os2.ini`: duplicate icon data. Running Iconomize just once can reduce the size of your `os2.ini` anywhere from 10% to 25%.
 
-One of the nicest features of the WPS is the ease with which you can assign a customized icon to an object. For program objects and the like, that icon is stored in os2.ini. Unfortunately, many of these "custom" icons are totally unnecessary because they're exact copies the object's default icon. Each one of these duplicated icons adds 4-12K of useless bloat to os2.ini. Iconomize lets you delete the duplicates and reduce the bloat.
+One of the nicest features of the WPS is the ease with which you can assign a customized icon to an object. For program objects and the like, that icon is stored in `os2.ini`. Unfortunately, many of these "custom" icons are totally unnecessary because they're exact copies the object's default icon. Each one of these duplicated icons adds 4-12K of useless bloat to `os2.ini`. Iconomize lets you delete the duplicates and reduce the bloat.
 
 Iconomize was created to demonstrate the features of Remote Workplace Server ("RWS"). RWS enables stand-alone programs to interact with the WPS as though they were part of it. Programs can manipulate WPS objects in ways that were not available previously: query their titles, paths, icons, etc.; popup their menus; and more.
 
@@ -551,7 +551,15 @@ Author: [Sergey Posokhov](http://www.r-5.org/books/computers/), Russia (1997-201
 
 2017-02-09: v5.7.1. Free under 'Modified' BSD License.
 
-Find nice-os2-v571.zip (1.6M) in the Hobbes archive: util/wps.
+Find nice-os2-v571.zip (1.6MB) in the Hobbes archive: util/wps.
+
+**NoCAD — Change Ctrl-Alt-Delete shortcut.**
+
+Author: Bernd Kunrath, Germany (1993).
+
+1993-02-07: v1.0.
+
+Find nocad.zip (23.5K) in the Hobbes archive: util/system.
 
 **NPS WPS Enhancer**
 
