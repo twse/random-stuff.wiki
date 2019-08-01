@@ -1,4 +1,4 @@
-﻿**Audio Libraries & Utilities**
+**Audio Libraries & Utilities**
 
 **724mix — Simple mixer with text interface for YMF724 sound cards.**
 
@@ -320,6 +320,16 @@ Author: [Carsten Arnold](http://www.www.ca-arnold.de/e/index.html), Germany (200
 
 Find setregpm090.zip (83.2K) in the Hobbes archive: apps/mmedia/util.
 
+**SGPMix — A mixer for Sound Galaxy Pro16 Extra sound card.**
+
+Package contains DrDialog and Pascal source code.
+
+Author: "Doodle", Hungary (2002).
+
+2002-01-19: Unnumbered release.
+
+Find sgpmix.zip (30.5K) in the Hobbes archive: apps/mmedia/util/mixers.
+
 **Shark MP4 Converter — Simple video converter for mobile phones.**
 
 Package contains source code.
@@ -390,9 +400,23 @@ Authors: originally by Tuukka Toivonen, Finland (1995); maintained by Masanao Iz
 
 Go to the [TiMidity++ website](http://timidity.sourceforge.net/) for downloads for other OSes, screenshots and more.
 
+**VIA AC'97 codec sound problem solver pack**
+
+Not long ago I've decided to upgrade my PC. The motherboard I've selected contained VIA 686B with integrated AC'97 audio. I even heard that there are drivers for this audio card.
+
+But after I came home and tried to use the sound I've faced some problems... Now I can listen any WAV/MP3 file I wish (now I have CD player playing using digital transfer).
+
+Some time later I've realized that I am not alone and so this package was created to help many others that faced same problems.
+
+Author: Vit Timchishin, Ukraine (2001).
+
+2001-12-10: v0.9c.
+
+Find viasp09c.zip (108.4K) in the Hobbes archive: apps/mmedia/util.
+
 **VoiX — Voice suppressor.**
 
-VoiX is an open-source vocal elimination program written in ANSI C. It can reduce the vocal track from a stereo song. This program is based on the dsp_centercut plugin.
+VoiX is an open-source vocal elimination program written in ANSI C. It can reduce the vocal track from a stereo song. This program is based on the `dsp_centercut` plugin.
 
 Authors: Zhichao Zhang, China (2006-2008); OS/2 port by Mentore Siesto (2011).
 
