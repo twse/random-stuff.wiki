@@ -1,4 +1,4 @@
-﻿**File Managers: Long File Name Support**
+**File Managers: Long File Name Support**
 
 **File Freedom**
 
@@ -141,7 +141,7 @@ Find mrfil54d.zip (202.2K) in the Hobbes archive: util/browser.
 
 Package contains source code.
 
-Author: Richard Dragan for PC Magazine (1996).
+Author: Richard Dragan, for PC Magazine (1996).
 
 1996-01-22: v1.0.
 

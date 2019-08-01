@@ -46,7 +46,7 @@ Find dbcsmap-1_6.zip (74.3 KB) in the Hobbes archive: util/clipbrd.
 
 Package contains source code.
 
-Author: [Charles Petzold](http://www.charlespetzold.com/) for PC Magazine (1989).
+Author: [Charles Petzold](http://www.charlespetzold.com/), for PC Magazine (1989).
 
 1989-04-17: Unnumbered release.
 

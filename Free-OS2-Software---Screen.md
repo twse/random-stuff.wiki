@@ -60,7 +60,7 @@ Find pmcam2.zip (83.5K) in the Hobbes archive: apps/graphics/scrncapt.
 
 You may already have a DOS screen capture program that can capture EGA or VGA graphics screens in a particular file format. You can use this program in conjunction with PMCAP to capture Presentation Manager screens. You first use PMCAP to capture and save Presentation Manager screens in the GPI bitmap format. You can then run PMCAP from the DOS command line to display the bitmap and recapture it using your DOS program. This feature of PMCAP is supported only for BIOS modes 16 (EGA 16-color 640 by 350) and 18 (VGA 16-color 640 by 480)."
 
-Author: [Charles Petzold](http://www.charlespetzold.com/) for PC Magazine (1989).
+Author: [Charles Petzold](http://www.charlespetzold.com/), for PC Magazine (1989).
 
 1989-06-26: v1.4.
 
@@ -80,9 +80,11 @@ Find this utility in the Netlabs FTP server.
 
 "rxImgSize is a rexx dll that can scale images and capture the screen or parts of the screen such as a window and save it to a file."
 
+Package contains C++ source code.
+
 Author: Jan-Erik Lärka, Sweden (2013-2014).
 
-2014-05-18: v1.03. Free under 'Modified' BSD License. C++ source included.
+2014-05-18: v1.03. Free under 'Modified' BSD License.
 
 Find rxImgSize_1-0.zip (607.6K) in the Hobbes archive: dev/rexx.
 
