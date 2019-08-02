@@ -64,6 +64,24 @@ Authors: Andreas Müller, Denis Leroy et al. (2002-2005); OS/2 ports by Nikolay 
 
 Go to the [cdrdao website](http://cdrdao.sourceforge.net/) for downloads for recent versions, optical drives supported in the program and more.
 
+**CD-ROM Speed Tester — Thoroughly tests the readin speed of CD-ROM tracks for further critical use such as with a CD-R Software.**
+
+"This little utility was made because my brand new Teac CD-R55S doesn't support test mode (or RSJ doesn't support its test mode). Since the only real problem when no test mode is available is the read test (the write test will always succeed unless the CD was bad is the first place and this you never know until you actually write to the CD), and since HD are always fast enough, only duplicating CD tracks remains gloomy if not properly tested. Even if you have a brand spanking new 40x drive, if your CD has a nice big scratch right in the middle, you might never get more than 2x from one of the tracks on it, even if it's only for 1 second, it can be crucial. You will not know about this before it's too late (ie.: you get a brand new frisbee), or before using the test mode or this CD-ROM Speed Tester.
+
+This utility will fake a read cache.  If you use an 8 megs cache in your CD-R software, specify `/c 8096` on the command line and the tester will take in account in its speed calculation the size of the cache, although it never actually uses one.
+
+Reading CD-DA does no dejittering. If you need dejittering, it is usually too slow to do CD→CD copy anyway. Use another utility than your CD-R software to grab the track on your HD, and write it back to a blank CD.
+
+If the lowest speed is 4.1x for example, I wouldn't try to copy at 4x, unless the area is very specific and you can come out of it without hitting the bottom using a huge cache. Also take in account that if your CD-ROM drives are not bus mastered, your CPU might be overloaded during copy which means CD-ROM Speed Tester might report higher transfer than your CPU is capable of when writing at the same time in your CD-R software."
+
+Package contains C++ source code.
+
+Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1999).
+
+1999-01-30: v1.05.
+
+Find cdtest105.zip (42.5K) in the Hobbes archive: apps/mmedia/cd/cd-r.
+
 **CDSPEED — Adjust maximum speed of CD drives.**
 
 Package contains C++ source code.
@@ -502,7 +520,7 @@ Find knowdisk.zip (413.2K) in the Hobbes archive: util/disk.
 
 **lateautocheck — Speed up CHKDSK after unexpected reboot.**
 
-"`lateautocheck` is an replacement for OS/2's default procedure to check the file systems after an unexpected reboot. It will significantly speed up the filesystem check of all volumes except for the boot volume. If you are testing hardware or software or if you are a driver programmer, you will probably like this tool. Depending on your hardware and software configuration, the speed up may be up to a factor of 10. It depends on the number of physical disks. The more, the better. Much memory is helpful, too."
+"`lateautocheck` is a replacement for OS/2's default procedure to check the file systems after an unexpected reboot. It will significantly speed up the filesystem check of all volumes except for the boot volume. If you are testing hardware or software or if you are a driver programmer, you will probably like this tool. Depending on your hardware and software configuration, the speed up may be up to a factor of 10. It depends on the number of physical disks. The more, the better. Much memory is helpful, too."
 
 Author: [Marcel Müller](http://maazl.de/), Germany (2004).
 

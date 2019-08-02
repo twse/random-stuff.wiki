@@ -218,6 +218,20 @@ Authors: Xiph.org Foundation et al. (2001-2019); OS/2 ports by Gianfilippo Cimmi
 
 Go to the [Opus website](http://www.opus-codec.org/) for downloads for other OSes, source code, docs and more.
 
+**Play & Record — Records WAV file directly to HD.**
+
+"Play.exe & record.exe are apps I used to test the recording capabilities of GUS drivers as well as Alaw, Ulaw & ADPCM support. Since the standard OS/2 digital audio app is quite limited I thought you might like these little apps to test the limits of your GUS Max, PnP or Interwave card.
+
+Both are very basic. Record saves the recording settings right in the beginning of the data file and saves every buffer it gets from DART to this file. Play reads the recording settings and plays the following audio data."
+
+Package contains C source code.
+
+Author: Sander van Leeuwen, Netherlands (1998).
+
+1998-07-09: Unnumbered release.
+
+Find wavhdrec.zip (97K) in the Hobbes archive: apps/mmedia/sound/editors.
+
 **PMMixer**
 
 Author: Jeroen Hoppenbrouwers, Netherlands (1994).
@@ -346,7 +360,7 @@ Author: Travis Watford (1996).
 
 1997-02-08: v1.6.
 
-Find sound16.zip (64.0K) in the Hobbes archive: apps/mmedia/scheme.
+Find sound16.zip (64K) in the Hobbes archive: apps/mmedia/scheme.
 
 **SoX (Sound eXchange)**
 
@@ -564,7 +578,7 @@ Find pmaud11.zip (11.4K) in the Hobbes archive: apps/mmedia/jukebox.
 
 **SMPlayer — Audio player capable of playing videos.**
 
-"SMPlayer is a free media player for Windows and Linux with **built-in codecs** that can play virtually all video and audio formats. It doesn't need any external codecs. Just install SMPlayer and you'll be able to play all formats without the hassle to find and install codec packs.
+"SMPlayer is a free media player with **built-in codecs** that can play virtually all video and audio formats. It doesn't need any external codecs. Just install SMPlayer and you'll be able to play all formats without the hassle to find and install codec packs.
 
 One of the most interesting features of SMPlayer: it **remembers the settings of all files you play**. So you start to watch a movie but you have to leave... don't worry, when you open that movie again it will be resumed at the same point you left it, and with the same settings: audio track, subtitles, volume...
 
@@ -654,7 +668,7 @@ Author: Antony T Curtis, UK (1996-1998).
 
 1998-08-28: v0.39.
 
-Find pmod039.zip (73.0K) in the Hobbes archive: apps/mmedia/music/mod/players.
+Find pmod039.zip (73K) in the Hobbes archive: apps/mmedia/music/mod/players.
 
 **UltiMOD — MOD player.**
 
@@ -708,7 +722,7 @@ Author: Frank Carlsson, Sweden (1996).
 
 1996-04-13: v0.21.
 
-Find dbcdp021.zip (582.0K) in the Hobbes archive: apps/mmedia/cd/player.
+Find dbcdp021.zip (582K) in the Hobbes archive: apps/mmedia/cd/player.
 
 **WarpCD — CD player with WinAmp skin support.**
 
