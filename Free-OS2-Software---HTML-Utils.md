@@ -18,6 +18,18 @@ Find unipage.zip (16.7K) in the Hobbes archive: util/convert.
 
 **List Makers**
 
+**Hypertable — Generate HTML tables.**
+
+"Making a table in HTML can be annoying. You have always `<TR>` and other tags that have to be counted and put at the right place. This program does this automatically."
+
+Package contains docs in German.
+
+Author: Tino Knips, Germany (1998).
+
+1998-11-29: v1.0.
+
+Find hyper1.zip (695.4K) in the Hobbes archive: apps/internet.
+
 ***
 
 **Viewers and Editors**
@@ -38,7 +50,7 @@ Features Include:
 
 Author: Scott Russell (1996).
 
-1996-10-11: v1.0b.
+1996-10-11: v1.0β.
 
 Find cchsr10b.zip (142.8K) in the Hobbes archive: apps/internet/www/util.
 
