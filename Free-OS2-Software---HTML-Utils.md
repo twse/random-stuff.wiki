@@ -12,10 +12,6 @@ Find unipage.zip (16.7K) in the Hobbes archive: util/convert.
 
 ***
 
-**Image Catalogers**
-
-***
-
 **List Makers**
 
 **Hypertable — Generate HTML tables.**
