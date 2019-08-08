@@ -306,9 +306,9 @@ Find rxshout.zip (25.1K) in the Hobbes archive: apps/mmedia/sound.
 
 "RxWav library is a set of functions that allow to manipulate RIFF wave audio files, i.e. changing volume level, applying filters, merging different files, etc."
 
-Author: Giorgio Vicario, Italy (1999-2000).
+Authors: Giorgio Vicario, Italy (1999-2000).
 
-2003-01-22: v0.11 beta. Free under GPL 2.0 license.
+2003-01-22: v0.11β. Free under GPL 2.0 license.
 
 Downloads available in the Hobbes archive in dev/rexx
 * Library - rxwav.zip (73.1K)
@@ -469,6 +469,16 @@ Author: Armin Schwarz / Lone Peak Automation, LLC (1997).
 1997-08-08: v1.0.
 
 Find wrpradio.zip (158.5K) in the Hobbes archive: apps/mmedia/misc.
+
+**wav2cdr — convert wav files to CD-ROM format and/or do some editing.**
+
+wav2cdr converts sound data into a format which can be recorded on a CD (compact disc). The wav and a few raw formats can be handled (both read and write). Input can be chopped into pieces, which can then be recorded as separate tracks on CD. Some other transformations are also offered, e.g. volume change.
+
+Author: Volker Kuhlmann, Germany (1997-2000); OS/2 port by [Franz Bakan](http://www.fbakan.de/), Germany (2006).
+
+2000-10-27: v2.2.3. Free under GPL 2.0 license.
+
+Find wav2cdr-2_2_3.zip (45.6K) in the Hobbes archive: apps/mmedia/sound/convert.
 
 **WAVECHK — Checks files for AIFF or WAVE information.**
 
