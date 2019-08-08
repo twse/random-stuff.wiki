@@ -108,7 +108,7 @@ Authors: Wayde Milas (2000); OS/2 port by Bartosz Tomasik, Poland (2002).
 
 2000-08-29: v0.2.2. Free under GPL 2.0 license.
 
-Find kexis-0_2_2.zip (60.0K) in the Hobbes archive: apps/mmedia/sound/convert.
+Find kexis-0_2_2.zip (60K) in the Hobbes archive: apps/mmedia/sound/convert.
 
 **LAME — A high quality MP3 encoder.**
 
@@ -320,9 +320,9 @@ Package contains C source code & docs in Dutch.
 
 Author: Gerard Gerritsen, Netherlands (1997).
 
-1997-01-18: v0.99b.
+1997-01-18: v0.99β.
 
-Find sbpm2099.zip (18.0K) in the Hobbes archive: apps/mmedia/util/mixers.
+Find sbpm2099.zip (18K) in the Hobbes archive: apps/mmedia/util/mixers.
 
 **SetRegPM — User interface for `SETREG.EXE`.**
 
