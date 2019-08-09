@@ -576,6 +576,16 @@ Author: Keith Merrington, Netherlands (2015).
 
 Find LNameChk.zip (74.2K) in the Hobbes archive: util/disk.
 
+**macutils — Set of tools to deal with specially encoded Macintosh files.**
+
+"macutils is a package that contains a number of utilities that deal with Macintosh files on a Unix system. This is useful for converting BinHex-encoded files to the smaller MacBinary format before transferring them to a Mac."
+
+Authors: Dik T. Winter / CWI, Netherlands (2002); OS/2 port by John Paul Morrison, Canada (1992).
+
+1992-10-22: v2.0b3.
+
+Find macutils.zip (292.3K) in the Hobbes archive: util/archver.
+
 **Names — File names and attributes checker.**
 
 "This application checks files on HPFS and JFS drives. It changes cas of names, revises differences between file and WPS object names and changes file attributes."
