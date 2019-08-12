@@ -294,7 +294,7 @@ Find osfindr.zip (18.9K) in the Hobbes archive: util/disk.
 
 **SOS Utilities — File finder and directory tree printer.**
 
-Package contains source code.
+Package contains C source code.
 
 Author: Tommi Nieminen, Finland (1993).
 
@@ -585,6 +585,16 @@ Authors: Dik T. Winter / CWI, Netherlands (2002); OS/2 port by John Paul Morriso
 1992-10-22: v2.0b3.
 
 Find macutils.zip (292.3K) in the Hobbes archive: util/archver.
+
+**MultifileDetector — Qt4 file analyzer.**
+
+"MultifileDetector allows you to detect multiple files. Once a file already exists is detected, it can be manually or automatically deleted. MultifileDetector calculate MD5 of each file to know if it already exists or not, filenames are ignored. MultifileDetector also allows you to only calculate MD5 if you want, without deleting any files. You can save a report to know what files have been deleted, or to only make list of MD5 hashes."
+
+Authors: Alexander Pilloud (2010); OS/2 port by Elbert Pol, Netherlands (2012).
+
+2010: v1.8.1.
+
+Available in the Netlabs FTP server.
 
 **Names — File names and attributes checker.**
 

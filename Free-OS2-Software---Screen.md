@@ -95,3 +95,23 @@ Author: The Optical Illusion (1989).
 1989-04-03: Unnumbered release.
 
 Find scapture.zip (6.8K) in the Hobbes archive: apps/graphics/scrncapt.
+
+**ScreenGrab**
+
+"ScreenGrab is a crossplatform tool for getting screenshots working in Linux and Windows. The program uses Qt and is independent of any desktop environment."
+
+**Features for current stable version**
+* grab screenshot of desktop, active window and selection area of desktop
+* copying screenshot into the clipboard
+* working on Windows and Linux operating systems
+* save screenshots in PNG and JPEG format
+* grab screenshot with delay (1 - 90 sec)
+* hide his window
+* minimize to system tray and work from at (tray menu)
+* automatically save screenshot in grabbing process
+
+Authors: Artem Galichkin, Russia (2007-2010); OS/2 port by Elbert Pol, Netherlands (2010).
+
+2010-05-16: v0.10.
+
+Available in the Netlabs FTP server.

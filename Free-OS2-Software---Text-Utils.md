@@ -22,7 +22,7 @@ Author: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (1997-2013). Free un
 
 2013-10-17: v2.0.5.
 
-Download this utility as a WarpIN installer from the author's site. Use the original author's BitBucket repository to report bugs or suggest new features. The GitHub repository at OS/2 World is not a mirror.
+Download this utility as a WarpIN installer from the author's site. Use the original author's BitBucket repository to report bugs or suggest new features.
 
 **Clipchar — Character map with clipboard copy.**
 
@@ -177,6 +177,18 @@ Author: Antonino Iannella, Australia (1995).
 1995-08-13: v2.0.
 
 Find banner2.zip (1.0MB) in the Hobbes archive: apps/misc.
+
+**Basqet**
+
+"The idea is to use baskets to put, not eggs, but notes and ideas (text, pictures, HTML-links etc), as well as tagged data in list-form with filters etc. It shall be possible to use arrows to connect notes, and possibly to add symbols like boxes, squares, UML etc. Notes and data is labeled the same way as labels work here at Google-Code, and some labels might imply a little symbol/icon on the item or a change in font, text-, or background color.
+
+My vision is that a user shall be able to create new forms using Qt Creator and perform basic data validation and forms logic using Qt Java Scripts. I also have a vision to make it a client server software for real time collaboration around a whiteboard with motes."
+
+Authors: Erik Ridderby, Sweden (2010); OS/2 port by Elbert Pol, Netherlands (2012).
+
+2010: v0.2.0. Free under GPL 3.0 license.
+
+Available in the Netlabs FTP server.
 
 **cols — Simple text filter to format text files in columns.**
 
