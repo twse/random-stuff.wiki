@@ -184,9 +184,9 @@ Find banner2.zip (1.0MB) in the Hobbes archive: apps/misc.
 
 My vision is that a user shall be able to create new forms using Qt Creator and perform basic data validation and forms logic using Qt Java Scripts. I also have a vision to make it a client server software for real time collaboration around a whiteboard with motes."
 
-Authors: Erik Ridderby, Sweden (2010); OS/2 port by Elbert Pol, Netherlands (2012).
+Authors: Erik Ridderby, Sweden (2012); OS/2 port by Elbert Pol, Netherlands (2012).
 
-2010: v0.2.0. Free under GPL 3.0 license.
+2012-02-19: v0.2.0. Free under GPL 3.0 license.
 
 Available in the Netlabs FTP server.
 
