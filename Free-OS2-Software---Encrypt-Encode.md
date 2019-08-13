@@ -52,7 +52,7 @@ Authors: Xizhi Zhu, China (2009); OS/2 port by Salvador Parra Camacho, Spain (20
 
 2009-09-11: v0.2.0.2. Free under LGPL 2.1 license.
 
-Find aarni0202-os2.zip (102.0K) in the Hobbes archive: util/encrypt.
+Find aarni0202-os2.zip (102K) in the Hobbes archive: util/encrypt.
 
 **AES Crypt**
 
@@ -126,13 +126,33 @@ Author: [André Doff](http://home.uni-one.nl/m1), Netherlands (2001-2017).
 
 Find mcrypt112.zip (42.8K) in the Hobbes archive: util/encrypt.
 
+**Password/2 — OS/2 PM and REXX program.**
+
+"Password/2 is a simple PM application that you can call from a REXX script. It shows a PM window with an entry field and an OK button. If you entry something in the entry field, Password/2 put the password in a QUEUE called PASSWORD so you can get this info from your REXX script."
+
+Author: Salvador Parra Camacho, Spain (2002).
+
+2002-10-03: v0.1.
+
+Find password.zip (81.6K) in the Hobbes archive: dev/rexx.
+
+**PCHASH — Display 16/32-bit CRC values for files.**
+
+"PCHASH and PCHASH2 are programs to display both 16- and 32-bit Cylic Redundancy (CRC) values (Hash totals) of files specified on the command line."
+
+Author: Donna Campanella (1992).
+
+1992-07-25: v2.0.
+
+Find pchash2.zip (25K) in the Hobbes archive: util/disk.
+
 **PGPKeys**
 
 Author: [Thomas Bohn](http://bohn-stralsund.de/), Germany (2004).
 
 2004-04-10: v1.01. Free under GPL 2.0 license.
 
-Find pgpk101.zip (548.0K) in the Hobbes archive: util/encrypt.
+Find pgpk101.zip (548K) in the Hobbes archive: util/encrypt.
 
 **PMBASE64**
 
@@ -146,7 +166,7 @@ Find pmbase64.zip (144.7K) in the Hobbes archive: util/convert.
 
 **rxBlFish — A REXX interface for Blowfish.**
 
-"RxBlFish provides an OS/2 REXX interfact to BlowFish -- with RxBlFish, you can use REXX to encrypt strings and files."
+"RxBlFish provides an OS/2 REXX interface to BlowFish — with RxBlFish, you can use REXX to encrypt strings and files."
 
 Authors: Michal Nečásek, Daniel Hellerstein (1999-2003).
 
@@ -188,7 +208,7 @@ Author: Patrick TJ McPhee (2003).
 
 2003-05-26: v1.0.0. Free under Mozilla Public License.
 
-Find rxhash100.zip (68.0K) in the Hobbes archive: dev/rexx.
+Find rxhash100.zip (68K) in the Hobbes archive: dev/rexx.
 
 **TeaTime — File encrypter/decrypter.**
 
