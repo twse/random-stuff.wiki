@@ -280,6 +280,16 @@ Author: David W. Parsons, Germany (2015-2017).
 
 Find PMUniMix-bin-0_82.zip (209.4K) in the Hobbes archive: apps/mmedia/util/mixers.
 
+**QScaleGen — Application to generate scales for guitar players.**
+
+"QScaleGen is a small application for generating scales for guitar players.The design is very simple but effective."
+
+Author: OS/2 port by Salvador Parra Camacho, Spain (2011).
+
+2010-12-09: v0.3.
+
+Find qscalegen03-os2.zip (56.9K) in the Hobbes archive: apps/internet/mirror/www.
+
 **rxRTCtrl**
 
 "**rxRTCtrl** is a REXX-callable DLL providing access to the AIMS RadioTrack FM radio card for OS/2 Warp 3 and later REXX programs."
