@@ -6,7 +6,7 @@
 
 Data-CD-Creator helps you creating data CDs with CDRecord/2. It shields you from the command line syntax of CDRecord/2 and mkisofs. As a folder subclass it uses features of the WPS like Drag and Drop and context menus."
 
-Package contains source code.
+Package contains C source code.
 
 Author: Chris Wohlgemuth, Germany (2000-2005).
 
@@ -50,7 +50,7 @@ Package contains source code.
 
 Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998-2001).
 
-2009-06-04: v1.14b.
+2009-06-04: v1.14β.
 
 Find cd2mp3pm114b.zip (27.6K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
@@ -238,7 +238,7 @@ Find comnt110.zip (14.3K) in the Hobbes archive: util/file.
 
 Author: Jim Huang (1990).
 
-1990-09-15: v1.00.00b.
+1990-09-15: v1.00.00β.
 
 Find dlabel.zip (17.6K) in the Hobbes archive: util/disk.
 
@@ -468,7 +468,7 @@ Find filsiz06.zip (23.9K) in the Hobbes archive: util/disk.
 
 "fst (File System Tool) is a tool for checking filesystems, like CHKDSK, and for displaying information about filesystems. Currently, fst supports HPFS and FAT (FAT support is quite untested). Unlike CHKDSK, fst does not fix the errors it finds. I wrote fst after a HPFS partition was corrupted by an HPFS bug three times in a single day. I wanted to know exactly what's going wrong."
 
-Package contains source code.
+Package contains C source code.
 
 Author: Eberhard Mattes, Germany (1996).
 

@@ -1,4 +1,4 @@
-﻿**DirectLink — Palm program**
+﻿**DirectLink — Palm program.**
 
 "DirectLink was motivated by an obvious omission from the Prefs panel for setting up a PPP connection directly through a serial cable without a modem, which for development of network apps will come in very handy since you don't need to be on the phone all day."
 
@@ -18,7 +18,7 @@ Author: [John H. McAleely](https://mcaleely.com/jh) (1998-2003).
 
 Download this program and source code from [here](https://mcaleely.com/freeware/JTelnet/).
 
-**Palmscape — Palm program**
+**Palmscape — Palm program.**
 
 Author: Kazuho Oku, Japan (1997).
 
@@ -30,13 +30,13 @@ Available in the PDA Software Library as prc (68.8K) or zip (38.4K).
 
 "This is a very preliminary version of a terminal program, written with Jump. It's a somewhat more traditional terminal program than others I've seen for the Pilot (where you enter text into a field and press Send). This one sends characters as you enter them.
 
-It achieves a 40x24 terimnal display by using its own 3x5 font, which I think is quite readable, even for lowercase characters. There is a menu choice for displaying the character set.
+It achieves a 40×24 terimnal display by using its own 3×5 font, which I think is quite readable, even for lowercase characters. There is a menu choice for displaying the character set.
 
 For sending characters, the carriage-return stroke generates a CR character, and a "next field" stroke (down and then up again) generates a LF character."
 
 Author: Dale Gass (1997).
 
-1997-03-03: v0.0b.
+1997-03-03: v0.0β.
 
 Available in the Hand Held Organizer Toolkit as pilotterm.zip (7K).
 
