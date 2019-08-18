@@ -80,6 +80,20 @@ Author: Jason Stefanovich (2004).
 
 Find vfatmon12.zip (146.6K) in the Hobbes archive: util/disk.
 
+**Batch Utils**
+
+**RUNFOR — Run a command for a set of files/dirs.**
+
+"I wrote this program to make jobs easier with more flexible selections of files/dirs and with more flexible handling arguments of a program to be run when I had to repeatedly enter the similar command for each file or dir for a large set of files, especially when a program does not accept wildcards."
+
+Package contains binaries for OS/2 and Windows.
+
+Author: Wonkoo Kim (1998).
+
+1998-03-31: v1.9.
+
+Find runfor19.zip (196.7K) in the Hobbes archive: util/batch.
+
 ***
 
 **Delete Utils**
