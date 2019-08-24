@@ -319,9 +319,9 @@ Package contains docs in English & German.
 
 Author: Lothar Söns, Germany (2017-2019).
 
-2019-05-26: v1.06.
+2019-08-18: v1.07.
 
-Find lszipwiz-1.06.zip (399.8K) in the Hobbes archive: util/archiver.
+Find lszipwiz-1.07.zip (401.8K) in the Hobbes archive: util/archiver.
 
 **NELite — Experimental NE file repacker.**
 
