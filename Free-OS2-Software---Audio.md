@@ -562,6 +562,8 @@ Another great feature of MPlayer is the wide range of supported output drivers. 
 
 MPlayer has an onscreen display (OSD) for status information, nice big antialiased shaded subtitles and visual feedback for keyboard controls. European/ISO 8859-1,2 (Hungarian, English, Czech, etc), Cyrillic and Korean fonts are supported along with 12 subtitle formats (MicroDVD, SubRip, OGM, SubViewer, Sami, VPlayer, RT, SSA, AQTitle, JACOsub, PJS and our own: MPsub). DVD subtitles (SPU streams, VOBsub and Closed Captions) are supported as well."
 
+Notes: Works on Windows 7 on a physical machine running SMPlayer, not Haiku on a virtual machine.
+
 Authors: Árpád Gereöffy, Hungary et al. (2000-2019); OS/2 ports by Myung-Hun Ko, South Korea (2008-2016); [Paul Smedley](https://os2ports.smedley.id.au/), Australia (2007).
 
 2019-04-18: v1.4 SubCounter. Free under GPL 2.0 license.
@@ -614,6 +616,8 @@ Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other
 
 "SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
 
+Notes: Under Haiku appears only the option in the context menu the option to play a video in the web browser.
+
 Authors: Ricardo Villalba, Spain et al. (2013-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Switzerland (2014-2016).
 
 2016-07-03: v16.7.2 - Last version for OS/2. Free under GPL 2.0 license.
@@ -624,9 +628,9 @@ Go to the [SMTube website](http://www.smtube.org/) for Windows and Linux binarie
 
 VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
 
-Authors: [VideoLAN](http://www.videolan.org/) et al. (1996-2019); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
+Authors: Original code by Régis Duchesne and Olivier Pomel, developed by [VideoLAN](http://www.videolan.org/) et al. (1996-2019); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
 
-2019-06-11: v3.0.7.1. Free under GPL 2.0 license.
+2019-08-19: v3.0.8. Free under GPL 2.0 license.
 
 Go to the [VLC website](http://www.videolan.org/vlc) for downloads for other OSes, screenshots, source code, wiki and more.
 
