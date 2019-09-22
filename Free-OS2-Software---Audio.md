@@ -613,11 +613,11 @@ Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherre
 
 Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other OSes, screenshots, version history and more.
 
-**SMTube — YouTube browser for SMPlayer. Requires SMTube.**
+**SMTube — YouTube browser for SMPlayer.**
 
 "SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
 
-Notes: Under Haiku appears only the option in the context menu the option to play a video in the web browser.
+Notes: It requires SMPlayer to install. Under Haiku appears only the option in the context menu the option to play a video in the web browser.
 
 Authors: Ricardo Villalba, Spain et al. (2013-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Switzerland (2014-2016).
 
