@@ -282,7 +282,8 @@ Find PMUniMix-bin-0_82.zip (209.4K) in the Hobbes archive: apps/mmedia/util/mixe
 
 **QScaleGen — Application to generate scales for guitar players.**
 
-"QScaleGen is a small application for generating scales for guitar players.The design is very simple but effective."
+"QScaleGen is a small application for generating scales for guitar players.
+The design is very simple but effective."
 
 Author: OS/2 port by Salvador Parra Camacho, Spain (2011).
 
@@ -612,7 +613,7 @@ Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherre
 
 Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other OSes, screenshots, version history and more.
 
-**SMTube — YouTube browser for SMPlayer.**
+**SMTube — YouTube browser for SMPlayer. Requires SMTube.**
 
 "SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
 
