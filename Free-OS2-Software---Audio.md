@@ -605,7 +605,7 @@ Find pmaud11.zip (11.4K) in the Hobbes archive: apps/mmedia/jukebox.
 
 One of the most interesting features of SMPlayer: it **remembers the settings of all files you play**. So you start to watch a movie but you have to leave... don't worry, when you open that movie again it will be resumed at the same point you left it, and with the same settings: audio track, subtitles, volume...
 
-SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles. "
+SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles."
 
 Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Switzerland (2014-2017).
 
@@ -617,7 +617,7 @@ Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other
 
 "SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
 
-Notes: It requires SMPlayer to install. Under Haiku appears only the option in the context menu the option to play a video in the web browser.
+Notes: It requires SMPlayer to install. Under Haiku the context menu only appears the option to play videos in the browser.
 
 Authors: Ricardo Villalba, Spain et al. (2013-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Switzerland (2014-2016).
 
