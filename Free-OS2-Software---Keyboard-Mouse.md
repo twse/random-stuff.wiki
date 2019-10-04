@@ -1,6 +1,6 @@
 **Keyboard Utilities**
 
-**HPLED — Utility for use with HP SK-2505 multimedia keyboards.**
+**HPLED — Utility for HP SK-2505 multimedia keyboards.**
 
 "HPLED is a small tool for "HP SK-2505" multimedia keyboards. It can turn on/off "messages" LED and lock keyboard."
 
@@ -104,7 +104,7 @@ Find amptr101.zip (351.4K) in the Hobbes archive: util/mouse/amptr.
 
 "Hot Scroll does about the same thing as Microsoft IntelliMouse (and FlyWheel), Logitech FirstMouse+/MouseMan+, Mouse Systems ProAgios/ScrollMouse, Kinsington Internet Mouse, Fellowes Browser, Genius EasyScroll/NetScroll/NetMouse, and IBM ScrollPoint, but instead of using a second roller or button, it uses the mouse movement itself requiring no special hardware. Also, Hot Scroll works for both horizontal and vertical scrolling AT THE SAME TIME in all available OS/2 applications. Hot Scroll scrolls much easier than with Scroll Bars."
 
-Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998).
+Author: [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998).
 
 1998-11-29: v1.1.
 

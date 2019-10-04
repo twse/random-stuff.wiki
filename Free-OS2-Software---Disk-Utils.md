@@ -28,7 +28,7 @@ Find batchburn.zip (67.0K) in the Hobbes archive: apps/mmedia/cd/cd-r.
 
 "binchunker converts a CD image in a ".bin / .cue" format (sometimes ".raw / .cue" to a set of .iso and .cdr tracks. The bin/cue format is used by some popular non-Unix cd-writing software, but is not supported on most other CD burning programs. A lot of CD/VCD images distributed on the Internet are in BIN/CUE format, I've been told."
 
-Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by [Samuel Audet](http://www.step.polymtl.ca/~guardia/), Canada (1999); Nikolay Kolosov, Russia (2000).
+Authors: [Heikki Hannikainen](http://he.fi/), Finland (1998-2017); OS/2 ports by [Samuel Audet](https://nova.polymtl.ca/~guardia/), Canada (1999); Nikolay Kolosov, Russia (2000).
 
 1998-10-11: 1.0.0 - Last version for OS/2. Free under GPL 2.0 license.
 
@@ -38,7 +38,7 @@ Go to the [binchunker website](http://he.fi/bchunk/) for recent versions and mor
 
 "Initially, I made a simple REXX script that used Leech and L3Enc 1.0 for OS/2 to easily dump a part of a CD to MP3, but then it became more complex with ToMPG (which is nonetheless 7 times faster than L3Enc!!) converted with Win32-OS/2."
 
-Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998-2001).
+Author: [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998-2001).
 
 1998-02-05: v1.10.
 
@@ -48,7 +48,7 @@ Find cd2mp3110.zip (27.6K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 Package contains source code.
 
-Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998-2001).
+Author: [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998-2001).
 
 2009-06-04: v1.14β.
 
@@ -76,7 +76,7 @@ If the lowest speed is 4.1x for example, I wouldn't try to copy at 4x, unless th
 
 Package contains C++ source code.
 
-Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1999).
+Author: [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1999).
 
 1999-01-30: v1.05.
 

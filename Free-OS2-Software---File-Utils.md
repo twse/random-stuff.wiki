@@ -414,7 +414,7 @@ Find renhtml1.zip (38.8K) with source code in the Hobbes archive: apps/internet/
 
 It takes the first 8 characters of a filename and the first 3 character after the last dot in that filename to constitute a DOS compatible filename. Periods in the first 8 characters will be eliminated. Incompatible characters will be vaporised. Then some filename conflict checking will be made, and if found, it will stamp a ~# before the period or at the end of the filename to differ them. On HPFS, since filenames are always in alphanumeric order, ~# will be incremented by their respective long filename sorting order."
 
-Author: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998).
+Author: [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998).
 
 1998-02-28: v1.0.
 

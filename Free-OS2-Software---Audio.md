@@ -282,8 +282,7 @@ Find PMUniMix-bin-0_82.zip (209.4K) in the Hobbes archive: apps/mmedia/util/mixe
 
 **QScaleGen — Application to generate scales for guitar players.**
 
-"QScaleGen is a small application for generating scales for guitar players.
-The design is very simple but effective."
+"QScaleGen is a small application for generating scales for guitar players. The design is very simple but effective."
 
 Author: OS/2 port by Salvador Parra Camacho, Spain (2011).
 
@@ -427,11 +426,7 @@ Go to the [TiMidity++ website](http://timidity.sourceforge.net/) for downloads f
 
 **VIA AC'97 codec sound problem solver pack**
 
-Not long ago I've decided to upgrade my PC. The motherboard I've selected contained VIA 686B with integrated AC'97 audio. I even heard that there are drivers for this audio card.
-
-But after I came home and tried to use the sound I've faced some problems... Now I can listen any WAV/MP3 file I wish (now I have CD player playing using digital transfer).
-
-Some time later I've realized that I am not alone and so this package was created to help many others that faced same problems.
+"Not long ago I've decided to upgrade my PC. The motherboard I've selected contained VIA 686B with integrated AC'97 audio. I even heard that there are drivers for this audio card. But after I came home and tried to use the sound I've faced some problems... Now I can listen any WAV/MP3 file I wish (now I have CD player playing using digital transfer). Some time later I've realized that I am not alone and so this package was created to help many others that faced same problems."
 
 Author: Vit Timchishin, Ukraine (2001).
 
@@ -545,11 +540,11 @@ Authors: Philipp Ruppel, Germany (2010-2011); OS/2 port by Salvador Parra Camach
 
 Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceForge for reviews and more.
 
-**MPG123 — Fast console MPEG Audio Player and decoder library**
+**MPG123 — Fast console MPEG Audio Player and decoder library.**
 
 **MPG123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and It is considered one of the fastest and best mp3 players!
 
-Authors: Michael Hipp, Thomas Orgis et al. (1997-2019); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
+Authors: Michael Hipp, Thomas Orgis et al. (1997-2019); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
 
 2016-01-31: v1.23.0 - Last version for OS/2. Free under LGPL 2.1 license.
 
@@ -581,7 +576,7 @@ Find playlist.zip (408.3K) in the Hobbes archive: apps/mmedia/jukebox.
 
 **PM123 — Audio player.**
 
-Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2017); [Marcel Müller](http://maazl.de/), Germany (2005-2017); originally by [Samuel Audet](http://nova.polymtl.ca/~guardia/), Canada; Taneli Leppä, Finland (1997-2003).
+Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2017); [Marcel Müller](http://maazl.de/), Germany (2005-2017); originally by [Samuel Audet](https://nova.polymtl.ca/~guardia/), Canada; Taneli Leppä, Finland (1997-2003).
 
 2017-10-11: v1.41. Free under 'Modified' BSD License.
 
@@ -650,10 +645,6 @@ Author: Thomas Fotherby (2000-2002).
 2002-09-26: v2.0β.
 
 Find z-ogg-b2.zip (196.7K) in the Hobbes archive: apps/mmedia/sound/players.
-
-***
-
-**Interactive & Command Line Audio CD Players**
 
 ***
 
