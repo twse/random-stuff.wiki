@@ -114,7 +114,7 @@ Find cleartmp.zip (23.3K) in the Hobbes archive: util/disk.
 
 Package includes source code.
 
-Author: [Norbert Heller](http://www.4-n.de/), Germany (1998).
+Author: Norbert Heller, Germany (1998).
 
 1998-05-23: Unnumbered release. Free under GNU GPL 2.0 license.
 

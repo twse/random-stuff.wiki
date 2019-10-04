@@ -180,7 +180,7 @@ Authors: [Arkkra Enterprises](http://www.arkkra.com/) (1995-2017); OS/2 port by 
 
 2015-12-12: v6.4 - Last version for OS/2. Free under 'Modified' BSD License.
 
-Go to the [Mup website](http://www.arkkra.com/) for downloads for other OSes, documentation and more.
+Go to the [company's website](http://www.arkkra.com/) for downloads for other OSes, documentation and more.
 
 **MyMP3 — PM App that edits ID3 Tag of preselected .mp3 files.**
 
@@ -338,7 +338,7 @@ Find sbpm2099.zip (18K) in the Hobbes archive: apps/mmedia/util/mixers.
 
 "SETREGPM is a simple frontend utility that operates the `SETREG.EXE` program provided by Vit Timchishin. If this doesn't tell you anything, then SETREGPM is possibly not of any use for you."
 
-Author: [Carsten Arnold](http://www.www.ca-arnold.de/e/index.html), Germany (2002).
+Author: [Carsten Arnold](http://www.ca-arnold.de/e/index.html), Germany (2002).
 
 2002-12-09: v0.90.
 
