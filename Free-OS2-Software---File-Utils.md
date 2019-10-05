@@ -274,17 +274,17 @@ Find listpm7.zip (2.2MB) in the Hobbes archive: util/browser.
 
 Feature list:
 * Built in directory lister.
-  - Displays last accessed and created dates on HPFS drives
-  - Display anywhere from 1 to 9 directory columns on screen 
-  - Automatically view files on righthand 3/4 of screen.
+  - — Displays last accessed and created dates on HPFS drives
+  - — Display anywhere from 1 to 9 directory columns on screen
+  - — Automatically view files on righthand 3/4 of screen.
 * File viewer
-  - Supports redirection.
-  - Save the redirected text to a file.
-  - Search forwards and backwards within file.
-  - Search for hex strings.
-  - Search for regular expressions.
-  - View PC or Unix style text.
-  - 3 viewing modes - Text, Hex, and Dump (like XTree).
+  - — Supports redirection.
+  - — Save the redirected text to a file.
+  - — Search forwards and backwards within file.
+  - — Search for hex strings.
+  - — Search for regular expressions.
+  - — View PC or Unix style text.
+  - — 3 viewing modes - Text, Hex, and Dump (like XTree).
 
 Package contains OS/2 & DOs versions.
 
@@ -294,9 +294,7 @@ Author: Richard Wagner (1995).
 
 Find lst004.zip (241.7K) in the Hobbes archive: util/browser.
 
-**PM File Finder — OS/2 PM program.**
-
-Notes: This program only supports 8.3 filenames.
+**PM File Finder — OS/2 PM program (8.3 filenames only).**
 
 Package contains source code.
 
