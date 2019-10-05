@@ -1,7 +1,3 @@
-﻿**Database Repair**
-
-***
-
 **Database Viewers and Editors**
 
 **Account Manager**
@@ -142,10 +138,6 @@ Find xbin21.zip (88.1K) in the Hobbes archive: util/archiver.
 
 ***
 
-**Disk Catalogers**
-
-***
-
 **General Purpose Database Programs**
 
 **Bullet/REXX — DBF/DBT/NLS/external database engine.**
@@ -251,7 +243,3 @@ Author: John Pederson (1995).
 1995-06-09: v0.1.
 
 Find wats01v.zip (490.9K) in the Hobbes archive: apps/misc.
-
-***
-
-**Spreadsheets**

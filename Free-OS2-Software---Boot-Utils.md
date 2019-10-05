@@ -1,4 +1,4 @@
-### Boot Managers
+﻿### Boot Managers
 ## DocsBoot+
 Author: Zac Schroff (1994-1996).
 
