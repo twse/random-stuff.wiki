@@ -520,7 +520,7 @@ Find unhtml.zip (179.6 KB) in the Hobbes archive: internet/www/util.
 
 "XEOL performs end-of-line translation on text files. It can convert to/from any of the three popular end-of-line character streams:
 * macOS = 0x0D
-* DOS, OS/2 = 0x0D,0x0A
+* DOS, OS/2 = 0x0D, 0x0A
 * Unix = 0x0A
 
 XEOL operates as a command line filter. It converts a text stream appearing on the standard input handle, writing the converted lines to the standard output handle."
@@ -539,9 +539,11 @@ Find xeol11.zip (17.0 KB) in the Hobbes archive: apps/wp.
 
 **Acrobat Reader — PDF viewer and editor.**
 
-Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2018); OS/2 port by InnoTek Systemberatung GmbH, Germany (2002-2004).
+Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2019); OS/2 port by InnoTek Systemberatung GmbH, Germany (2002-2004).
 
 2001-12-28: v5.1 - Last version for OS/2.
+
+Go to [Acrobat Reader's download page](https://get.adobe.com/reader/) to get the latest version for Windows.
 
 **A_TYPE/2 — Display ASCII / ANSI / ANSI MUSIC / AVATAR files from OS/2.**
 
@@ -573,27 +575,27 @@ Author: Martin Thierer, Germany (1994).
 
 Find jlist01.zip (185.2 KB) in the Hobbes archive: util/convert.
 
-**Lucide — Document Viewer.**
+**Lucide — Document viewer.**
 
 "**Lucide** is a plugin-based document viewer with support for various file formats, primarily, Adobe's Portable Document Format (PDF). It provides a SOM-based plugin architecture which allows third-party developers to easily add plugins to support additional file formats."
 
 Authors: Eugene Romanenko, Russia (2006-2007), Dmitry A. Kuminov, Russia (2010-2011), Netlabs et al. (2016-2019).
 
-2019-01-08: v1.41 RC4. Free under CDDL and LGPL 2.1 licenses.
+2019-05-08: v1.5.0. Free under CDDL and LGPL 2.1 licenses.
 
 Go to the [TRAC project page](http://trac.netlabs.org/lucide/) to view source code online or report bugs.
 
-Find this utility in the Netlabs FTP server. Additional language files also available as WarpIN installers:
-* V Čeština - lucide_cz.wpi (8.06 KB)
-* På Dansk - lucide_da.wpi (4.66 KB)
-* Auf Deutsch - lucide_de.wpi (7.96 KB)
-* En Español - lucide_es.wpi (6.93 KB)
-* En Français - lucide_fr.wpi (8.12 KB)
-* In Italiano - lucide_it.wpi (6.76 KB)
-* In Nederlands - lucide_nl.wpi (7.06 KB)
-* В Русский - lucide_ru.wpi (4.83 KB)
-* På Svenska - lucide_sv.wpi (4.45 KB)
-* 中文 - lucide_tw.wpi (4.55 KB)
+Find this utility in the Netlabs FTP server. Language support files distributed as WarpIN installers:
+* V Čeština - lucide_cz.wpi (8.06K)
+* På Dansk - lucide_da.wpi (4.66K)
+* Auf Deutsch - lucide_de.wpi (7.96K)
+* En Español - lucide_es.wpi (6.93K)
+* En Français - lucide_fr.wpi (8.12K)
+* In Italiano - lucide_it.wpi (6.76K)
+* In Nederlands - lucide_nl.wpi (7.06K)
+* В Русский - lucide_ru.wpi (4.83K)
+* På Svenska - lucide_sv.wpi (4.45K)
+* 中文 - lucide_tw.wpi (4.55K)
 
 **ReRead — Simple text file viewer.**
 
@@ -605,7 +607,7 @@ Author: Mike Lastucka (1996).
 
 Find reread11.zip (60.6 KB) in the Hobbes archive: util/browser.
 
-**TextView — Remotely view BBS text files.**
+**TextView — View BBS text files remotely.**
 
 "TextView loads a text file and allows the user to navigate through it, quite like 4OS2's LIST command. But it lets you do it through a modem connection, using ANSI or Avatar commands, making it useful in a BBS setup.
 

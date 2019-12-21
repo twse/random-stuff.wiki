@@ -225,8 +225,8 @@ Author: Matt Peterson / Dovcom (1996).
 
 Available in the PDA Software Library as bmeter.prc (4K).
 
-### Palm Font Hacks
-## Ĉapelanto — Display Esperanto accents correctly on PalmOS handhelds.
+## Palm Font Hacks
+### Ĉapelanto — Display Esperanto accents correctly on PalmOS handhelds.
 Ĉapelanto is a Hack for Palm handhelds (and all other compatibles, such as Handspring, Symbol etc.). It works correctly on all PalmOS systems from PalmOS 2.0 onwards, including PalmOS 5.
 
 Package contains docs in English & Esperanto.
@@ -237,7 +237,7 @@ Author: Matthew Faupel / [Micropraxis](http://www.micropraxis.com/), UK (2002-20
 
 Go to the Ĉapelanto website, [in English](http://www.micropraxis.com/cxapelanto/index_en.html) - [ĉe Esperanto](http://www.micropraxis.com/cxapelanto/), for downloads and instructions.
 
-## CyrHack — Palm OS hack to change the font and keyboard to Cyrillic.
+### CyrHack — Palm OS hack to change the font and keyboard to Cyrillic.
 CyrHack will modify the Palm OS font and keyboard to add Cyrillic characters but the docs are in Russian.
 
 Author: Timur N. Tashpulatov, Russia (1998-2019).
