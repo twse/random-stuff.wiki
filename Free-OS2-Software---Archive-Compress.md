@@ -277,7 +277,7 @@ Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004).
 
 2004-08-13: Unnumbered release.
 
-Find typ_os2.zip (531.0K) in the Hobbes archive: util/archiver.
+Find typ_os2.zip (531K) in the Hobbes archive: util/archiver.
 
 ***
 
@@ -319,9 +319,9 @@ Package contains docs in English & German.
 
 Author: Lothar Söns, Germany (2017-2019).
 
-2019-08-18: v1.07.
+2019-10-24: v1.08.
 
-Find lszipwiz-1.07.zip (401.8K) in the Hobbes archive: util/archiver.
+Find lszipwiz-1.08.zip (402.4K) in the Hobbes archive: util/archiver.
 
 **NELite — Experimental NE file repacker.**
 

@@ -584,7 +584,7 @@ Find nocad.zip (23.5K) in the Hobbes archive: util/system.
 18. mark and copy command window text with the mouse.
 19. paste the clipboard text to command windows with the mouse.
 20. drag files which are listed in the list box of a file dialog.
-21. change an icon for standard files.  (not available on Warp)
+21. change an icon for standard files. (not available on Warp)
 22. enjoy new window open/close animations.
 23. scroll folder windows smoothly with their scroll bars.
 24. automatically select the menu item under the mouse pointer.
@@ -718,7 +718,7 @@ Author: Roman Stangl, Austria (1996-2000).
 
 2000-12-01: v2.20.
 
-Find pc2v220.zip (1.5M) in the Hobbes archive: util/wps.
+Find pc2v220.zip (1.5MB) in the Hobbes archive: util/wps.
 
 **REXX Autostart — Fix startup hang on certain OS/2 versions and fixpacks.**
 
@@ -730,7 +730,7 @@ Author: Herwig Bauernfeind, Austria (2000-2004).
 
 2004-04-03: v1.91.1. Free under GPL 2.0 license.
 
-Find rxast1911.exe as an executable file in the Hobbes archive: util/wps.
+Find rxast1911 as an executable file in the Hobbes archive: util/wps.
 
 **RoboSave — A Utility for Saving the OS/2 Desktop.**
 
@@ -886,7 +886,7 @@ Author: [Jim Read](http://www.jaread.net/) (1995-2011).
 
 2011-05-06: v5.10.32.
 
-Download this utility in the author's website.
+Download this utility from the author's website.
 
 **VClassed — WPS class editor.**
 
@@ -944,7 +944,7 @@ Find wpsclean.zip (24.3K) in the Hobbes archive: util/system.
 
 **wpsCreate — Create Workplace Shell desktop objects based on object classes.**
 
-"wpsCreate creates objects on the desktop. All you have to do it is enter the name of the object class. What if you don't know the object class? Well, just run `Classes.cmd` (or make a file). It's a list of all the object classes on your system."
+"wpsCreate creates objects on the desktop. All you have to do it is enter the name of the object class. What if you don't know the object class? Well, just run `Classes.cmd` (or make a file). It's a list of all object classes on your system."
 
 Author: Vance Palodichuk (1996).
 
@@ -993,7 +993,7 @@ Find wpssafe1.zip (101.2K) in the Hobbes archive: util/wps.
 
 Author: Chris Wohlgemuth, Germany (2001-2008).
 
-2008-03-24: v0.6.1 a3. Free under GPL 2.0 license.
+2008-03-24: v0.6.1α3. Free under GPL 2.0 license.
 
 Find this utility in the Netlabs FTP server.
 
@@ -1019,11 +1019,14 @@ XWorkplace is the most feature-rich freeware Workplace Shell enhancer available.
 
 Authors: Ulrich Möller et al. (1997-2018).
 
-2018-07-31: v1.0.12. Free under GPL 2.0 license.
+Note: The program will copy OS2.INI and OS2SYS.INI to .BAK extensions when you do a soft turn off.
+
+2020-01-14: v1.0.13. Free under GPL 2.0 license.
 
 Downloads available as WarpIN installers in the Hobbes archive in apps/wps/xworkplace
-* In English - xwp-1-0-12-full-en.exe (2.5M) or xwp-1-0-12-lite-en.exe (2.2M)
-* In Italiano - xwp-1-0-12-full-it.exe (2.6M) or xwp-1-0-12-lite-it.exe (2.3M)
-* Auf Deutsch - xwp-1-0-12-full-de.exe (2.6M) or xwp-1-0-12-lite-de.exe (2.3M)
-* In Nederlands - xwp-1-0-12-full-nl.exe (2.6M) or xwp-1-0-12-lite-nl.exe (2.2M)
-* 日本語 - xwp-1-0-12-full-ja.exe (2.5M) or xwp-1-0-12-lite-ja.exe (2.2M)
+* In English - xwp-1-0-13-full-en.exe (2.5MB) or xwp-1-0-13-lite-en.exe (2.2MB)
+* In Italiano - xwp-1-0-13-full-it.exe (2.6MB) or xwp-1-0-13-lite-it.exe (2.3MB)
+* Auf Deutsch - xwp-1-0-13-full-de.exe (2.6MB) or xwp-1-0-13-lite-de.exe (2.3MB)
+* En Español - xwp-1-0-13-full-es.exe (2.5MB) or xwp-1-0-13-lite-es.exe (2.1MB)
+* In Nederlands - xwp-1-0-13-full-nl.exe (2.6MB) or xwp-1-0-13-lite-nl.exe (2.2MB)
+* 日本語 - xwp-1-0-13-full-ja.exe (2.5MB) or xwp-1-0-13-lite-ja.exe (2.2MB)

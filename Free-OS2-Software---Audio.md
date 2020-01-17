@@ -1,4 +1,4 @@
-**Audio Libraries & Utilities**
+﻿**Audio Libraries & Utilities**
 
 **724mix — Simple mixer with text interface for YMF724 sound cards.**
 
@@ -602,9 +602,11 @@ One of the most interesting features of SMPlayer: it **remembers the settings of
 
 SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles."
 
-Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Switzerland (2014-2017).
+Note: After the installation process completes via Windows installer, the browser is opened with the post installation page (redirects to the first steps page). SMPlayer harasses users to send a donation to support the development or share via Facebook and Twitter (the popup is available via the **Help: Donate** option in the menu). The popup is persistent, coming back after opening the program many times.
 
-2017-01-20: v17.1.0GA - Last version for OS/2. Free under GPL 2.0 license.
+Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2017).
+
+2017-01-20: v17.1.0GA - Last version for OS/2. Free under GPL 2.0 license. OS/2 port contains docs in English, French & German.
 
 Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other OSes, screenshots, version history and more.
 
@@ -612,15 +614,15 @@ Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other
 
 "SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
 
-Notes: It requires SMPlayer to install. Under Haiku the context menu only appears the option to play videos in the browser.
+Note: Requires SMPlayer to install. Under Haiku the context menu only appears the option to play videos in the browser.
 
-Authors: Ricardo Villalba, Spain et al. (2013-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Switzerland (2014-2016).
+Authors: Ricardo Villalba, Spain et al. (2013-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2016).
 
 2016-07-03: v16.7.2 - Last version for OS/2. Free under GPL 2.0 license.
 
 Go to the [SMTube website](http://www.smtube.org/) for Windows and Linux binaries, source code and more.
 
-**VLC media player — Audio player capable of playing videos.**
+**VLC media player — Audio and video player.**
 
 VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
 
@@ -712,7 +714,7 @@ Find btalk201.zip (238.2K) in the Hobbes archive: apps/speech or download it fro
 
 "Festival offers a general framework for building speech synthesis systems as well as including examples of various modules. As a whole it offers full text to speech through a number APIs: from shell level, though a Scheme command interpreter, as a C++ library, and an Emacs interface."
 
-Authors: University of Edinburgh et al. (1997-2017); OS/2 port by [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (2000).
+Authors: University of Edinburgh et al. (1997-2017); OS/2 port by [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (2000).
 
 1999-11-21: v1.4.1 - Last version for OS/2.
 
