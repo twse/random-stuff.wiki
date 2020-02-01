@@ -264,7 +264,7 @@ Find pmradio.zip (192.1K) in the Hobbes archive: apps/mmedia/misc.
 
 "This program is designed for use with the Reveal RA300 FM Radio Card and also both the old and the new versions of the RadioTrack card manufactured by AIMS Labs."
 
-Package contains English, German (incomplete), Italian & Spanish (incomplete) versions.
+Package contains English, Italian (complete), German & Spanish (incomplete) versions.
 
 Author: [Paul Ratcliffe](http://home.clara.net/orac/), UK (1999).
 
@@ -394,7 +394,7 @@ Author: "Doodle", Hungary (2002).
 
 Find subtitler12.zip (73.7K) in the Hobbes archive: apps/mmedia/util.
 
-**TagTool — Play around with ID3 v1 Tags in .mp3s.**
+**TagTool — Edit ID3 v1 tags in mp3 files.**
 
 Author: Richard Röjfors, Sweden (1998).
 
@@ -438,7 +438,7 @@ Find viasp09c.zip (108.4K) in the Hobbes archive: apps/mmedia/util.
 
 VoiX is an open-source vocal elimination program written in ANSI C. It can reduce the vocal track from a stereo song. This program is based on the `dsp_centercut` plugin.
 
-Authors: Zhichao Zhang, China (2006-2008); OS/2 port by Mentore Siesto (2011).
+Authors: Zhichao Zhang, China (2006-2008); OS/2 port by Mentore Siesto, Italy (2011).
 
 2008-09-19: v1.0.0β5.
 
@@ -456,15 +456,13 @@ Go to the [Xiph.org website](https://www.xiph.org/) for downloads, bug tracker, 
 
 **WarpAMP Playlist Editor**
 
-"This program was written to facilitate the editing and creation of playlist files for the WarpAMP MPEG audio player program, which only uses the standard file dialog for adding files.
-
-It's not particularly fancy, but it should be easier to use than what WarpAMP itself provides."
+"This program was written to facilitate the editing and creation of playlist files for the WarpAMP MPEG audio player program, which only uses the standard file dialog for adding files. It's not particularly fancy, but it should be easier to use than what WarpAMP itself provides."
 
 Package contains DrDialog source code.
 
 Author: Mike Ruskai (1998).
 
-1998-09-28: v0.99b.
+1998-09-28: v0.99β.
 
 Find wpl0996b.zip (358.2K) in the Hobbes archive: apps/mmedia/sound/util.
 
@@ -602,25 +600,25 @@ One of the most interesting features of SMPlayer: it **remembers the settings of
 
 SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles."
 
-Note: After the installation process completes via Windows installer, the browser is opened with the post installation page (redirects to the first steps page). SMPlayer harasses users to send a donation to support the development or share via Facebook and Twitter (the popup is available via the **Help: Donate** option in the menu). The popup is persistent, coming back after opening the program many times.
+Note: After the install process in Windows, the browser is opened with the post installation page (redirects to the first steps page). Since September 2013, SMPlayer harasses users into donating or sharing to Facebook or Twitter (the popup is in the menu as **Help: Donate**). The popup is persistent, coming back after opening the program 25 or 45 times. This corresponds to the value in the configuration file's reminder section.
 
 Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2017).
 
 2017-01-20: v17.1.0GA - Last version for OS/2. Free under GPL 2.0 license. OS/2 port contains docs in English, French & German.
 
-Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other OSes, screenshots, version history and more.
+Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other OSes, screenshots, version history, forum and more.
 
 **SMTube — YouTube browser for SMPlayer.**
 
 "SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
 
-Note: Requires SMPlayer to install. Under Haiku the context menu only appears the option to play videos in the browser.
+Note: Requires SMPlayer to install. Under Haiku the context menu only has the option to play videos in the browser.
 
-Authors: Ricardo Villalba, Spain et al. (2013-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2016).
+Authors: Ricardo Villalba, Spain et al. (2013-2020); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2016).
 
 2016-07-03: v16.7.2 - Last version for OS/2. Free under GPL 2.0 license.
 
-Go to the [SMTube website](http://www.smtube.org/) for Windows and Linux binaries, source code and more.
+Go to the [SMTube website](http://www.smtube.org/) for Windows and Linux binaries, screenshot under Ubuntu, source code and more.
 
 **VLC media player — Audio and video player.**
 
