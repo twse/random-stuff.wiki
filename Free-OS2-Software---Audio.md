@@ -404,7 +404,7 @@ Find tagtoolv1.zip (10.6K) in the Hobbes archive: apps/mmedia/sound/util.
 
 **The Warped Wave Editor**
 
-"This is a work-in-progress version of a new audio file editor for OS/2. It should be able to read and write the formats supported by OS/2 natively, and you should be able to make simple editing on those files."
+"This is an audio file editor for OS/2. It should be able to read and write the formats supported by OS/2 natively, and you should be able to make simple editing on those files."
 
 Author: "Doodle", Hungary (2004-2006).
 
@@ -540,7 +540,7 @@ Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceFor
 
 **MPG123 — Fast console MPEG Audio Player and decoder library.**
 
-**MPG123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and It is considered one of the fastest and best mp3 players!
+**MPG123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and it is considered one of the fastest and best mp3 players!
 
 Authors: Michael Hipp, Thomas Orgis et al. (1997-2019); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
 
@@ -574,7 +574,7 @@ Find playlist.zip (408.3K) in the Hobbes archive: apps/mmedia/jukebox.
 
 **PM123 — Audio player.**
 
-Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2017); [Marcel Müller](http://maazl.de/), Germany (2005-2017); originally by [Samuel Audet](https://nova.polymtl.ca/~guardia/), Canada; Taneli Leppä, Finland (1997-2003).
+Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2019); [Marcel Müller](http://maazl.de/), Germany (2005-2019); originally by [Samuel Audet](https://nova.polymtl.ca/~guardia/), Canada; Taneli Leppä, Finland (1997-2003).
 
 2017-10-11: v1.41. Free under 'Modified' BSD License.
 
@@ -600,9 +600,9 @@ One of the most interesting features of SMPlayer: it **remembers the settings of
 
 SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles."
 
-Note: After the install process in Windows, the browser is opened with the post installation page (redirects to the first steps page). Since September 2013, SMPlayer harasses users into donating or sharing to Facebook or Twitter (the popup is in the menu as **Help: Donate**). The popup is persistent, coming back after opening the program 25 or 45 times. This corresponds to the value in the configuration file's reminder section.
+Note: After the install process in Windows, the browser is opened with the post installation page (redirects to the first steps page). Since September 2013, SMPlayer has been harassing users to donate or share with Facebook or Twitter (see also **Help: Donate** in the menu). The popup is persistent, coming back once after opening the program 25 or 45 times. This corresponds to the value in the configuration file's reminder section.
 
-Authors: Ricardo Villalba, Spain et al. (2006-2019); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2017).
+Authors: Ricardo Villalba, Spain et al. (2006-2020); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2017).
 
 2017-01-20: v17.1.0GA - Last version for OS/2. Free under GPL 2.0 license. OS/2 port contains docs in English, French & German.
 
@@ -624,7 +624,7 @@ Go to the [SMTube website](http://www.smtube.org/) for Windows and Linux binarie
 
 VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
 
-Authors: Original code by Régis Duchesne and Olivier Pomel, developed by [VideoLAN](http://www.videolan.org/) et al. (1996-2019); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
+Authors: Original code by Régis Duchesne and Olivier Pomel, developed by [VideoLAN](http://www.videolan.org/) et al. (1996-2020); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
 
 2019-08-19: v3.0.8. Free under GPL 2.0 license.
 

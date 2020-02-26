@@ -712,7 +712,7 @@ Find progadd10.zip (24.5K) in the Hobbes archive: util/system.
 
 Running PC/2 as the WPS replacement can save about 4 MB precious RAM, even on well equipped machines you can notice decreased swapper size and activity giving you a performance boost compared to running the WPS (due to the much smaller memory requirements compared with the WPS)."
 
-Package includes a decryption program called ProtectIt/2 (used to unprotect zipped archives with password) and tutorials.
+Package includes tutorials and ProtectIt/2 which can be used to extract zipped archives with password.
 
 Author: Roman Stangl, Austria (1996-2000).
 
@@ -984,7 +984,7 @@ Find wpssafe1.zip (101.2K) in the Hobbes archive: util/wps.
 * Contents of image files is displayed as the icon.
 * A REXX interface is provided which gives access to the WPS from user scripts. Modify functions of WPS classes using REXX (similar to subclassing).
 * A preview for image files and Lucide thumbnails is added to the info area of folders.
-* Change icon size up to 200x200
+* Change icon size up to 200×200
 * Icon engine for using PNG images as icons
 * Icon engine allows image composition using simple statements
 * Separate PNG icon package are available
@@ -1019,14 +1019,14 @@ XWorkplace is the most feature-rich freeware Workplace Shell enhancer available.
 
 Authors: Ulrich Möller et al. (1997-2018).
 
-Note: The program will copy OS2.INI and OS2SYS.INI to .BAK extensions when you do a soft turn off.
+Note: Shutting down or restarting will backup the configuration files (i.e. it copies OS2.INI and OS2SYS.INI to .BAK extensions).
 
 2020-01-14: v1.0.13. Free under GPL 2.0 license.
 
 Downloads available as WarpIN installers in the Hobbes archive in apps/wps/xworkplace
-* In English - xwp-1-0-13-full-en.exe (2.5MB) or xwp-1-0-13-lite-en.exe (2.2MB)
-* In Italiano - xwp-1-0-13-full-it.exe (2.6MB) or xwp-1-0-13-lite-it.exe (2.3MB)
-* Auf Deutsch - xwp-1-0-13-full-de.exe (2.6MB) or xwp-1-0-13-lite-de.exe (2.3MB)
-* En Español - xwp-1-0-13-full-es.exe (2.5MB) or xwp-1-0-13-lite-es.exe (2.1MB)
-* In Nederlands - xwp-1-0-13-full-nl.exe (2.6MB) or xwp-1-0-13-lite-nl.exe (2.2MB)
-* 日本語 - xwp-1-0-13-full-ja.exe (2.5MB) or xwp-1-0-13-lite-ja.exe (2.2MB)
+* In English - (Full version) xwp-1-0-13-full-en.exe (2.5MB) or (Lite version) xwp-1-0-13-lite-en.exe (2.2MB)
+* In Italiano - (Versione completo) xwp-1-0-13-full-it.exe (2.6MB) or (Versione standard) xwp-1-0-13-lite-it.exe (2.3MB)
+* Auf Deutsch - (Fullversion) xwp-1-0-13-full-de.exe (2.6MB) or (Standardversion) xwp-1-0-13-lite-de.exe (2.3MB)
+* En Español - (Versión completo) xwp-1-0-13-full-es.exe (2.5MB) or (Versión estándar) xwp-1-0-13-lite-es.exe (2.1MB)
+* In Nederlands - (Fullversie) xwp-1-0-13-full-nl.exe (2.6MB) or (Standardversie) xwp-1-0-13-lite-nl.exe (2.2MB)
+* 日本語 - (Full version) xwp-1-0-13-full-ja.exe (2.5MB) or (Lite version) xwp-1-0-13-lite-ja.exe (2.2MB)
