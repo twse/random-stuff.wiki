@@ -133,7 +133,7 @@ Checkfunc is a handy routine to help you develop correct and portable REXX code.
 5. Rexxutil OS/2 only functions
 6. Rexxutil Windows only functions
 7. Rexxutil Version 2 functions
-8. External functions and checks to see that the external function exists and that you have the case of it correctly in your program. This matters if you want to write code for Windows-like systems and Unix-like systems.  In a call like: `x = myfunc(a,b,c)`, REXX takes the "myfunc" token, uppercases it to MYFUNC and looks for an internal label with the same name. If it fails to find one it will search externally for a MYFUNC.cmd or MYFUNC.rexx etc.  On Windows and similar file systems where the case of a filename is not significant it doesn't matter if you func is called MYFUNC.REXX or MyFunc.ReXx, but on Unix it does.  In general it is more efficient to put the name of the function call in 'quotes' and to get the case exactly right. If the name is in 'quotes' REXX will not spend time looking for an internal function first. So in general we prefer to write the above as: `x = 'myfunc'(a,b,c)`. However I have to admit that it makes for less readable code, and the performance gain is minimal on any modern system.
+8. External functions and checks to see that the external function exists and that you have the case of it correctly in your program. This matters if you want to write code for Windows-like systems and Unix-like systems. In a call like: `x = myfunc(a,b,c)`, REXX takes the "myfunc" token, uppercases it to MYFUNC and looks for an internal label with the same name. If it fails to find one it will search externally for a MYFUNC.cmd or MYFUNC.rexx etc.  On Windows and similar file systems where the case of a filename is not significant it doesn't matter if you func is called MYFUNC.REXX or MyFunc.ReXx, but on Unix it does.  In general it is more efficient to put the name of the function call in 'quotes' and to get the case exactly right. If the name is in 'quotes' REXX will not spend time looking for an internal function first. So in general we prefer to write the above as: `x = 'myfunc'(a,b,c)`. However, I have to admit that it makes for less readable code, and the performance gain is minimal on any modern system.
 9. External commands, such as system commands or application commands if your REXX program is an application macro.
 10. Simple variables
 11. Compound variables
@@ -154,11 +154,11 @@ Author: Doug Rickman / MSFC/NASA (2003).
 Find codeanalyzer007.zip (108.8K) in the Hobbes archive: dev/rexx.
 
 ## DMrxWPS — REXX library that augments RexxUtil's WPS capabilities.
-`DMrxWPS.dll` is a REXX library that provides a bridge between REXX scripts and some of the WPS related OS/2 API functions, referred to as "Win functions". Its main purpose is to facilitate the installation and the reinstallation or updating of WPS classes. The current version of DMrxWPS supports only three Win functions in addition to its own two "helper functions". One of the Win functions, WinQueryObjectPath, is only available on Warp or above. Calling its corresponding `DMrxWPS` function, `WpsQueryObjectPath`, will not work on version of OS/2 before Warp.
+`DMrxWPS.dll` is a REXX library that provides a bridge between REXX scripts and some of the WPS related OS/2 API functions, referred to as "Win functions". Its main purpose is to facilitate the installation and the reinstallation or updating of WPS classes. The current version of DMrxWPS supports only three Win functions in addition to its own two "helper functions". One of the Win functions, `WinQueryObjectPath`, is only available on Warp or above. Calling its corresponding `DMrxWPS` function, `WpsQueryObjectPath`, will not work on version of OS/2 before Warp.
 
-Many of the Win functions are available in the `RexxUtil` REXX library. `DMrxWPS` is intended to supplement RexxUtil, not replace it.  The three Win functions included in `DMrxWPS` are `WpsQueryObject`, `WpsQueryObjectPath`, and `WpsSetObjectData`. The first two functions were chosen because they can be used together to obtain the path to a `WPFileSystem` derived template in the Templates folder without knowing the path of the Templates folder itself. This path can then be used to manipulate the template using functions from RexxUtil. The sample script `DelTmplt.cmd` (included with `DMrxWPS`) shows how this can be done.
+Many of the Win functions are available in the `RexxUtil` REXX library. `DMrxWPS` is intended to supplement RexxUtil, not replace it. The three Win functions included in `DMrxWPS` are `WpsQueryObject`, `WpsQueryObjectPath`, and `WpsSetObjectData`. The first two functions were chosen because they can be used together to obtain the path to a `WPFileSystem` derived template in the Templates folder without knowing the path of the Templates folder itself. This path can then be used to manipulate the template using functions from RexxUtil. The sample script `DelTmplt.cmd` (included with `DMrxWPS`) shows how this can be done."
 
-`DMrxWPS.dll` needs to be in one of the directories is specified in the `LIBPATH` statement of `CONFIG.SYS`."
+Note: `DMrxWPS.dll` needs to be in one of the directories is specified in the `LIBPATH` statement of `CONFIG.SYS`.
 
 Author: David MacMahon (1996).
 
@@ -282,7 +282,7 @@ Downloads available in the Hobbes archive in dev/rexx
 ## REXX2EXE — Generate EXE from CMD files.
 Author: [Dennis Bareis](https://www.dennisbareis.com/), Australia (1999).
 
-Author: [Dennis Bareis](http://www.dennisbareis.com/), Australia (1999).
+Author: [Dennis Bareis](https://www.dennisbareis.com/), Australia (1999).
 
 1999-12-15: Unnumbered release.
 
@@ -324,7 +324,7 @@ Go to the [Rexx/DW website](http://rexxdw.sourceforge.net/) for more info.
 
 Features of this implementation:
 * build from assembler source: small size - comes close or is below the size of the wrapped rexx, less processing overhead and memory usage
-* turns the rexx scripts into plain executable resources - no need to compress the resources since the OS build in page compression can be used. Use LxLite to squeeze the last byte from the executable.. I also see no need to encrypt a rexx script. Since there is nothing 'compiled' or tokenized, the rexx program should be portable between different OS/2 rexx interpreter versions and lines.
+* turns the rexx scripts into plain executable resources - no need to compress the resources since the OS built-in page compression can be used. Use LxLite to squeeze the last byte from the executable.. I also see no need to encrypt a rexx script. Since there is nothing 'compiled' or tokenized, the rexx program should be portable between different OS/2 rexx interpreter versions and lines.
 
 Package includes test programs.
 

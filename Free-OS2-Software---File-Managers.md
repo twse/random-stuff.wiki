@@ -1,4 +1,4 @@
-**File Managers: Long File Name Support**
+﻿**File Managers: Long File Name Support**
 
 **File Freedom**
 
@@ -82,7 +82,7 @@ Find kfw110.zip (419.6K) in the Hobbes archive: util/file.
 
 "Larsen Commander is a first class, powerful, flexible and user friendly GUI file manager and command shell for Windows and OS/2. It makes your daily file management more productive. Copy, move, rename, delete, browse and edit your files of any types easily. Especially useful for programmers, system administrators and power users that need more control of their system than is possible to achieve by the Windows Explorer and alikes alone. Even beginners will find Larsen Commander useful. You will quickly enable yourself a more enjoyable and effective control of your files and directories."
 
-Authors: Leif-Erik Larsen, Norway (1996-2007); maintained by [Andreas Buchinger](http://web.utanet.at/abuchin1/index_e.html), Austria (2010-2017).
+Authors: Leif-Erik Larsen, Norway (1996-2007); maintained by Andreas Buchinger, Austria (2010-2017).
 
 2017-01-24: v1.07.04. Free under GPL 3.0 license.
 

@@ -254,7 +254,7 @@ Find unh222.zip (39.0K) in the Hobbes archive: apps/internet/www/util.
 
 **DataSeeker**
 
-Authors: originally by Alessandro Cantatore, Italy (2003-2007); maintained by [Andreas Buchinger](http://web.utanet.at/abuchin1/index_e.html), Austria (2008-2017).
+Authors: originally by Alessandro Cantatore, Italy (2003-2007); maintained by Andreas Buchinger, Austria (2008-2017).
 
 2017-10-29: v1.15. Free under 'Modified' BSD and OpenWatcom licenses.
 
@@ -376,7 +376,7 @@ Find repltext.zip (43.3 KB) in the Hobbes archive: util/misc.
 
 **RxMulch — REXX utility.**
 
-"RxMulch is a simple REXX-program which allows for counting the occurences of a string in a file and for replacing strings in a file. You may tell RxMulch the strings on the command-line or use a simple ASCII file which may contain several search and replacement strings (each being on its own line). It is also possible to use RxMulch as a function for other REXX-programs."
+"RxMulch is a simple REXX-program which allows for counting the occurrences of a string in a file and for replacing strings in a file. You may tell RxMulch the strings on the command-line or use a simple ASCII file which may contain several search and replacement strings (each being on its own line). It is also possible to use RxMulch as a function for other REXX-programs."
 
 Author: Rony G. Flatscher, Austria (1996).
 
@@ -538,6 +538,8 @@ Find xeol11.zip (17.0 KB) in the Hobbes archive: apps/wp.
 **Text Viewers**
 
 **Acrobat Reader — PDF viewer and editor.**
+
+Note: After installing it in Windows, the program will install McAfee software.
 
 Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2019); OS/2 port by InnoTek Systemberatung GmbH, Germany (2002-2004).
 

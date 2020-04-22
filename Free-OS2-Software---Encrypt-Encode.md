@@ -40,7 +40,7 @@ Go to the [GitHub repository for TNEF](https://github.com/verdammelt/tnef) for t
 
 ***
 
-**Encryption**
+**Encryption / Password**
 
 **Aarni**
 
@@ -98,7 +98,7 @@ Even when used on the command line it provides all functionality needed - this i
 * Integrated support for HKP keyservers (sks-keyservers.net).
 * and many more things….
 
-Authors: Werner Koch et al. (1998-2019); OS/2 port by Tobias Hürlimann, Germany (2008).
+Authors: Werner Koch et al. (1998-2020); OS/2 port by Tobias Hürlimann, Germany (2008).
 
 2008-03-26: v1.4.9 - Last version for OS/2. Free under GPL 2.0 license.
 
@@ -148,7 +148,7 @@ Find pchash2.zip (25K) in the Hobbes archive: util/disk.
 
 **PGPKeys**
 
-Author: [Thomas Bohn](http://bohn-stralsund.de/), Germany (2004).
+Author: Thomas Bohn, Germany (2004).
 
 2004-04-10: v1.01. Free under GPL 2.0 license.
 
@@ -184,7 +184,7 @@ Find rxcrc32.zip (36.1K) in the Hobbes archive: dev/rexx.
 
 **RXGWA1 — EBCDIC to ASCII REXX functions.**
 
-"The included Dynamic Link Library (`RXGWA.DLL`) contains functions to convert ASCII to EBCDIC - a2e() and EBCDIC to ASCII - e2a().
+"The included Dynamic Link Library (`RXGWA.DLL`) contains functions to convert ASCII to EBCDIC - `a2e()` and EBCDIC to ASCII - `e2a()`.
 
 They are particularly useful in writing APPC & CPI-C REXX applications on OS/2 computer for communications with mainframes."
 
@@ -221,7 +221,3 @@ Author: Daniël de Kok, Belgium (2001-2002).
 2002-11-28: v0.06. Free under 'Simplified' BSD License.
 
 Find teatime-0.06.zip (22.4K) in the Hobbes archive: util/encrypt.
-
-***
-
-**Password / Passphrase Generators**

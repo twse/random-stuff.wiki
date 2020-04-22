@@ -229,13 +229,21 @@ Author: Timothy F. Sipples for IBM Singapore (1992).
 
 Find addico11.zip (5.1K) in the Hobbes archive: util/wps.
 
+**Archive**
+
+"After an OS/2 archive has occured automatically turns archiving off. If you wish it will ensure that archiving occurs every 'x' days. You can also easily turn archive on. Handles Warp 3 & 4 differences. Never lose all your good archives again due to booting problem (or forget to generate an up to date archive)."
+
+Author: [Dennis Bareis](https://www.dennisbareis.com/), Australia (1997-1999).
+
+1999-10-03: Unnumbered release.
+
+Find archive.zip (8.7K) in the Hobbes archive: util/wps.
+
 **ASSOEDIT — WPS association editor.**
 
 "The association editor (*ASSOEDIT.EXE*) is a tool that allows you to inspect and, optionally change associations set for file types and file filters. The Workplace shell uses these associations to determine the action it should take when a user clicks on a file object that shows in a folder. Associations can be made based on file types and on file filters."
 
-Package contains source code.
-
-Notes: The source code includes the `assoedit.err` file for errors used when compiling with the Open Watcom C32 compiler.
+Package contains source code which includes `assoedit.err` file for compile errors from the Open Watcom C32 compiler.
 
 Authors: Henk Kelder, Netherlands (1992); maintained by Andy Willis, Lewis G Rosenthal (2013).
 
@@ -914,11 +922,11 @@ Find we025.zip (144.7 KB) in the Hobbes archive: util/wps.
 
 Package contains docs in English, Spanish & Galician.
 
-Author: [Sergio Costas Rodríguez](http://www.rastersoft.com/) / Raster Software, Spain (1996-1999).
+Author: [Sergio Costas Rodríguez](https://www.rastersoft.com/) / Raster Software, Spain (1996-1999).
 
 1999-11-19: v1.2. Free under GPL 2.0 license.
 
-Go to the WarpGlobe website, [in English](http://www.rastersoft.com/programas/globe.html) / [en Español](http://www.rastersoft.com/programas/globe_es.html) for version history, source code and download links. The download is also available in the Hobbes archive.
+Go to the WarpGlobe website, [in English](https://www.rastersoft.com/programas/globe.html) / [en Español](https://www.rastersoft.com/programas/globe_es.html) for version history, source code and download links. The download is also available in the Hobbes archive.
 
 **WPS Class Manager**
 
@@ -999,7 +1007,7 @@ Find this utility in the Netlabs FTP server.
 
 **WPTOOLS — Tool to repair the OS/2 INI files.**
 
-"WPTOOLS.DLL is a Dynamic Link Library that contains code to query the settings for workplace shell objects. This DLL is used by WPSBKP.EXE but can also be used from within a REXX program."
+"`WPTOOLS.DLL` is a Dynamic Link Library that contains code to query the settings for workplace shell objects. This DLL is used by `WPSBKP.EXE` but can also be used from within a REXX program."
 
 Authors: Henk Kelder, Netherlands (1993-2000); maintained by Daniel Jorge Caetano, Brazil (2012).
 

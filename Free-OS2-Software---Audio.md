@@ -418,7 +418,7 @@ Find wawe_078.zip (1.3MB) in the Hobbes archive: apps/mmedia.
 
 Package contains docs in English & Japanese.
 
-Authors: originally by Tuukka Toivonen, Finland (1995); maintained by Masanao Izumo, Japan et al. (1997-2007); OS/2 port by Darwin O'Connor (2002).
+Authors: originally by Tuukka Toivonen, Finland (1995); maintained by [Masanao Izumo](http://www33146ue.sakura.ne.jp/staff/iz/), Japan et al. (1997-2007); OS/2 port by Darwin O'Connor, Canada (2002).
 
 2004-04-26: v2.13.0. Free under GPL 2.0 license.
 
@@ -428,7 +428,7 @@ Go to the [TiMidity++ website](http://timidity.sourceforge.net/) for downloads f
 
 "Not long ago I've decided to upgrade my PC. The motherboard I've selected contained VIA 686B with integrated AC'97 audio. I even heard that there are drivers for this audio card. But after I came home and tried to use the sound I've faced some problems... Now I can listen any WAV/MP3 file I wish (now I have CD player playing using digital transfer). Some time later I've realized that I am not alone and so this package was created to help many others that faced same problems."
 
-Author: Vit Timchishin, Ukraine (2001).
+Author: Vitalij Timchishin, Ukraine (2001).
 
 2001-12-10: v0.9c.
 
@@ -534,13 +534,13 @@ Free mplayer-based Music Player with a built-in Song Database, Websearch, Stream
 
 Authors: Philipp Ruppel, Germany (2010-2011); OS/2 port by Salvador Parra Camacho, Spain (2011).
 
-2011-02-08: v0.1.0.
+2011-02-08: v0.1.0. Free under GPL 2.0 license.
 
 Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceForge for reviews and more.
 
 **MPG123 — Fast console MPEG Audio Player and decoder library.**
 
-**MPG123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, higly optimized and very stable: its code has years of development and it is considered one of the fastest and best mp3 players!
+**MPG123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, highly optimized and very stable: its code has years of development and it is considered one of the fastest and best mp3 players!
 
 Authors: Michael Hipp, Thomas Orgis et al. (1997-2019); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
 
@@ -555,8 +555,6 @@ Go to the [mpg123 website](http://www.mpg123.org/) for downloads for recent rele
 Another great feature of MPlayer is the wide range of supported output drivers. It works with X11, Xv, DGA, OpenGL, SVGAlib, fbdev, AAlib, DirectFB, but you can use GGI, SDL (and this way all their drivers), VESA (on every VESA compatible card, even without X11!) and some low level card-specific drivers (for Matrox, 3Dfx and ATI), too! Most of them support software or hardware scaling, so you can enjoy movies in fullscreen. MPlayer supports displaying through some hardware MPEG decoder boards, such as the Siemens DVB, DXR2 and DXR3/Hollywood+.
 
 MPlayer has an onscreen display (OSD) for status information, nice big antialiased shaded subtitles and visual feedback for keyboard controls. European/ISO 8859-1,2 (Hungarian, English, Czech, etc), Cyrillic and Korean fonts are supported along with 12 subtitle formats (MicroDVD, SubRip, OGM, SubViewer, Sami, VPlayer, RT, SSA, AQTitle, JACOsub, PJS and our own: MPsub). DVD subtitles (SPU streams, VOBsub and Closed Captions) are supported as well."
-
-Notes: Works on Windows 7 on a physical machine running SMPlayer, not Haiku on a virtual machine.
 
 Authors: Árpád Gereöffy, Hungary et al. (2000-2019); OS/2 ports by Myung-Hun Ko, South Korea (2008-2016); [Paul Smedley](https://os2ports.smedley.id.au/), Australia (2007).
 
@@ -574,7 +572,7 @@ Find playlist.zip (408.3K) in the Hobbes archive: apps/mmedia/jukebox.
 
 **PM123 — Audio player.**
 
-Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2019); [Marcel Müller](http://maazl.de/), Germany (2005-2019); originally by [Samuel Audet](https://nova.polymtl.ca/~guardia/), Canada; Taneli Leppä, Finland (1997-2003).
+Authors: [Dmitry A. Steklenev](http://www.5nets.ru/), Russia (2004-2019); [Marcel Müller](http://maazl.de/), Germany (2005-2019); originally by [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan; Taneli Leppä, Finland (1997-2003).
 
 2017-10-11: v1.41. Free under 'Modified' BSD License.
 
@@ -600,7 +598,7 @@ One of the most interesting features of SMPlayer: it **remembers the settings of
 
 SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles."
 
-Note: After the install process in Windows, the browser is opened with the post installation page (redirects to the first steps page). Since September 2013, SMPlayer has been harassing users to donate or share with Facebook or Twitter (see also **Help: Donate** in the menu). The popup is persistent, coming back once after opening the program 25 or 45 times. This corresponds to the value in the configuration file's reminder section.
+Note: After installing in Windows, the browser is opened with the post installation page which redirects to the first steps page. Since the beginning of September 2013, SMPlayer harasses users into donating or sharing via Facebook or Twitter (see also **Help: Donate** in the menu or topics in the forum). The popup is persistent, coming back once after opening the program 25 or 45 times. This corresponds to the value in the configuration file's reminder section if the action is removed. Clicking the **Donate** button will open up a page in the PayPal website, whereas the **No** button closes the dialog.
 
 Authors: Ricardo Villalba, Spain et al. (2006-2020); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2017).
 
@@ -612,7 +610,7 @@ Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other
 
 "SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
 
-Note: Requires SMPlayer to install. Under Haiku the context menu only has the option to play videos in the browser.
+Note: The Windows version is distributed as a plugin for SMPlayer, so you must have SMPlayer installed.
 
 Authors: Ricardo Villalba, Spain et al. (2013-2020); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2016).
 
@@ -702,7 +700,7 @@ Find ultra120.zip (337.5K) in the Hobbes archive: apps/mmedia/music/mod/players.
 
 Package includes REXX programs to read EMail messages, IRC, date/time and timer.
 
-Authors: [Samuel Audet](http://nova.polymtl.ca/~guardia/), Japan (1996-1997); originally by Jim Little (1996).
+Authors: [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1996-1997); originally by Jim Little (1996).
 
 1997-12-22: v2.01.
 
@@ -748,4 +746,4 @@ Author: Chris Wohlgemuth, Germany (2000).
 
 2000-10-27: v0.2.0. Free under GPL 2.0 license.
 
-Find warpcd-v0_2_0.zip (141.5K) as a WarpIN installer with source code in the Hobbes archive: apps/mmedia/misc.
+Find warpcd-v0_2_0.zip (141.5K) as a WarpIN installer in the Hobbes archive: apps/mmedia/misc.
