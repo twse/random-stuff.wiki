@@ -70,7 +70,7 @@ Find pmcap14.zip (29.5K) in the Hobbes archive: apps/graphics/scrncapt.
 
 Minimalistic screen grabber, no kidding it is very minimalistic - but also very lightweight.
 
-Authors: [Peter Jespersen](http://illogical.dk/Sider/Flywheel.html), Denmark (2010-2012); OS/2 port by Elbert Pol, Netherlands (2012).
+Authors: Peter Jespersen, Denmark (2010-2012); OS/2 port by Elbert Pol, Netherlands (2012).
 
 2012-12-23: v0.2.3. Free under GPL 3.0 license.
 
@@ -100,7 +100,7 @@ Find scapture.zip (6.8K) in the Hobbes archive: apps/graphics/scrncapt.
 
 "ScreenGrab is a crossplatform tool for getting screenshots working in Linux and Windows. The program uses Qt and is independent of any desktop environment."
 
-**Features for current stable version**
+**Features**
 * grab screenshot of desktop, active window and selection area of desktop
 * copying screenshot into the clipboard
 * working on Windows and Linux operating systems
@@ -110,8 +110,8 @@ Find scapture.zip (6.8K) in the Hobbes archive: apps/graphics/scrncapt.
 * minimize to system tray and work from at (tray menu)
 * automatically save screenshot in grabbing process
 
-Authors: Artem Galichkin, Russia (2007-2010); OS/2 port by Elbert Pol, Netherlands (2010).
+Authors: Artem Galichkin, Russia (2007-2013); OS/2 port by Elbert Pol, Netherlands (2010).
 
-2010-05-16: v0.10.
+2010-05-16: v0.10. Free under GPL 2.0 license.
 
 Available in the Netlabs FTP server.
