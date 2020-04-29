@@ -70,7 +70,7 @@ Package contains English & Danish versions.
 
 Author: Thomas Olsen, Denmark (1996).
 
-1996-10-18: v0.32 beta.
+1996-10-18: v0.32β.
 
 Find af0_32b.zip (265.3K) in the Hobbes archive: util/archiver.
 
@@ -132,7 +132,7 @@ Find ZipZap_1-27.zip (761.6K) in the Hobbes archive: util/archiver.
 
 **Backrar**
 
-"This program is a PM helper to create backups with the RAR compressor. The program created a cmd file that can be ran without this program."
+"This program is a PM helper to create backups with the RAR compressor. The program creates a cmd file that can be ran without this program."
 
 Package contains source code and most docs in Spanish.
 
@@ -365,7 +365,7 @@ Find xdskf100.zip (96.8K) in the Hobbes archive: util/system.
 
 **zlib — Data compression library.**
 
-Authors: Jean-loup Gailly, Mark Adler et al. (1995-2017); OS/2 ports by Christoph Brendes, Germany (2005), [Takashi Ebisawa](http://bauxite.sakura.ne.jp/software/os2/), Japan (2005-2009), Myung-Hun Ko, South Korea (2015), Russell O'Connor (2002), Mikuláš Patočka, Czech Republic (2011-2018), Mentore Siesto, Italy (2012), Vadim Yegorov, Russia (2003), Dave Yeo (2006).
+Authors: Jean-loup Gailly, Mark Adler et al. (1995-2017); OS/2 ports by Christoph Brendes, Germany (2005), [Takashi Ebisawa](http://bauxite.sakura.ne.jp/software/os2/), Japan (2005-2009), Myung-Hun Ko, South Korea (2015), Russell O'Connor, Canada (2002), Mikuláš Patočka, Czech Republic (2011-2018), Mentore Siesto, Italy (2012), Vadim Yegorov, Russia (2003), Dave Yeo (2006).
 
 2017-01-15: v1.2.11.
 

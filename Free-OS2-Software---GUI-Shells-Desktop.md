@@ -86,11 +86,11 @@ Author: Anssi Blomqvist, Finland (1997).
 
 Find prcr.zip (11.5K) in the Hobbes archive: util/wps.
 
-**Run — Simple PM program launcher similar to the Windows run dialog.**
+**Run — Simple program launcher similar to the Windows run dialog.**
 
 "Run is a simple program launcher simliar to the Windows run dialog. It will store the last 10 commands you ran. It is set up to open a file with the default association or to run a program if a program is passed. If the browsers are entered, it will also launch your browser and try to connect to a URL if HTTP, WWW or FTP are the first four characters entered."
 
-Package contains REXX source code. This program does not visit any HTTPS websites (i.e. secure websites).
+Package contains REXX source code. It cannot visit websites with the secure protocol, HTTPS.
 
 Author: John Pedone (2000).
 
@@ -140,9 +140,7 @@ Author: Jari Williamsson / MicroLearn Nordic, Sweden (1994).
 
 Find mlsw101.zip (42.4 KB) in the Hobbes archive: util/wps.
 
-**PMSwitch — Switch between program sessions quickly.**
-
-Notes: Requires EMX.
+**PMSwitch — Switch between program sessions quickly. Requires EMX.**
 
 Author: Ivar E. Høsteng, Norway (1993).
 
@@ -483,13 +481,13 @@ Find inias007.zip (29.6K) in the Hobbes archive: util/wps.
 
 **INTERCPT — Utility to Intercept Arrange and Lockup.**
 
-How many times have you tried to bring up the OS/2 Desktop menu and been just a little too quick with the mouse button and ended up hitting Arrange by accident? If you have painstakingly placed your icons, you probably followed this by yelling "AARRRGGHHH!!!"
+"How many times have you tried to bring up the OS/2 Desktop menu and been just a little too quick with the mouse button and ended up hitting Arrange by accident? If you have painstakingly placed your icons, you probably followed this by yelling "AARRRGGHHH!!!"
 
 This program can intercept and optionally "disable" the icon ARRANGE function and/or the Desktop LOCKUP function when they are chosen from the pop-up menu.
 
 The ARRANGE, function can be intercepted for all folders, or just for the desktop.
 
-Disabling LOCKUP may be useful if you manage many generic PC's and you do not want the users setting their own Lockup passwords, or if the PC's will be used temporarily by people who won't be around afterwards to let you know what they set the password to. INTERCPT only intercepts the Lockup function when it is manually chosen from the pop-up menu. It does not intercept the automatic timeout invocation of Lockup. I find it helpful to have an "are you sure" prompt on the manual Lockup function since I usually hit it by mistake when trying to invoke Shutdown from the OS/2 Desktop Menu.
+Disabling LOCKUP may be useful if you manage many generic PC's and you do not want the users setting their own Lockup passwords, or if the PC's will be used temporarily by people who won't be around afterwards to let you know what they set the password to. INTERCPT only intercepts the Lockup function when it is manually chosen from the pop-up menu. It does not intercept the automatic timeout invocation of Lockup. I find it helpful to have an "are you sure" prompt on the manual Lockup function since I usually hit it by mistake when trying to invoke Shutdown from the OS/2 Desktop Menu."
 
 Author: Donna Campanella (1993).
 
@@ -910,7 +908,7 @@ Downloads available in the Hobbes archive in util/wps
 
 **Warp Enhancer**
 
-Author: Achim Hasenmüller for InnoTek Systemberatung GmbH (1996-1997).
+Author: Achim Hasenmüller / InnoTek Systemberatung GmbH (1996-1997).
 
 1997-07-25: v0.25 pre-release.
 

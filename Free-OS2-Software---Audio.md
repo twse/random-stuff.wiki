@@ -56,7 +56,7 @@ Authors: original Chord by Martin Leclerc and Mario Dorion (1992-2009); Chordii 
 
 2013-06-19: v4.5.1.
 
-Go to the [Chordii website](https://www.vromans.org/johan/projects/Chordii/index.html) for docs, changes from other versions and more. See also the [Project Page](https://sourceforge.net/projects/chordii) at SourceForge for downloads.
+Go to the [Chordii website](https://www.vromans.org/johan/projects/Chordii/index.html) for docs, changes from other versions and more. See also the [SourceForge Project Page](https://sourceforge.net/projects/chordii) for downloads.
 
 **CUE/WAV Extract Utility**
 
@@ -66,7 +66,7 @@ Authors: [George Yohng](http://www.yohng.com/) (2005-2009); OS/2 port by Gianfil
 
 2009-01-11: v1.1. Public Domain.
 
-Go to the [CUE/WAV Extract Utility website](http://www.yohng.com/software/cuewavextract.html) for compiled binaries for Windows and macOS and source code and to view a screenshot.
+Go to the [CUE/WAV Extract Utility website](http://www.yohng.com/software/cuewavextract.html) for compiled binaries for Windows and macOS, screenshot and source code.
 
 **ESS Audio Mixer**
 
@@ -92,7 +92,7 @@ Go to the [Flacon website](http://flacon.github.io/) for screenshots, downloads 
 
 "This is a simple line mixer for the Gravis Ultrasound. It allows the user to enable and disable the input and output lines on their Ultrasound card."
 
-Notes: It requires OS/2 2.x (with Presentation Manager installed) to run.
+Note: It requires OS/2 2.x (with Presentation Manager installed) to run.
 
 Author: Robert Turner, Canada (1994).
 
@@ -598,7 +598,7 @@ One of the most interesting features of SMPlayer: it **remembers the settings of
 
 SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles."
 
-Note: After installing in Windows, the browser is opened with the post installation page which redirects to the first steps page. Since the beginning of September 2013, SMPlayer harasses users into donating or sharing via Facebook or Twitter (see also **Help: Donate** in the menu or topics in the forum). The popup is persistent, coming back once after opening the program 25 or 45 times. This corresponds to the value in the configuration file's reminder section if the action is removed. Clicking the **Donate** button will open up a page in the PayPal website, whereas the **No** button closes the dialog.
+Note: After installing in Windows, the browser is opened with the post installation page which redirects to the first steps page. The default YouTube user agent is same as in Firefox 5.0.1. Since the beginning of September 2013, SMPlayer harasses users into donating or sharing via Facebook or Twitter (see also **Help: Donate** in the menu or topics in the forum). The popup appears once after opening the program 25 or 45 times. This corresponds to the value in the configuration file's reminder section if the action is removed. Clicking the **Donate** button will open up a page in the PayPal website, whereas the **No** button closes the dialog.
 
 Authors: Ricardo Villalba, Spain et al. (2006-2020); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2017).
 
@@ -610,7 +610,7 @@ Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other
 
 "SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
 
-Note: The Windows version is distributed as a plugin for SMPlayer, so you must have SMPlayer installed.
+Note: It is distributed as a plugin for SMPlayer, so you must have SMPlayer installed. The default user agent for SMTube is same as in Safari.
 
 Authors: Ricardo Villalba, Spain et al. (2013-2020); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2016).
 
