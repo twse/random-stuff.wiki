@@ -32,7 +32,7 @@ Find gotch178.zip (507K) in the Hobbes archive: apps/graphics/scrncapt or go to 
 
 **PM2BMP — Fast OS/2 PM window to BMP file picture grabber.**
 
-Author: [Wim Brul](http://home.hccnet.nl/w.m.brul/), Netherlands (1992).
+Author: [Wim Brul](https://home.hccnet.nl/w.m.brul/), Netherlands (1992).
 
 1992-11-03: v2.0.
 

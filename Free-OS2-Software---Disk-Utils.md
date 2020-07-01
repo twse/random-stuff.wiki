@@ -1,4 +1,4 @@
-**CD and DVD Utils**
+﻿**CD and DVD Utils**
 
 **Audio-CD-Creator / Data-CD-Creator**
 
@@ -584,7 +584,7 @@ Find smartmon.zip (39.8K) in the Hobbes archive: util/disk.
 
 "smartmontools contains utilities that control and monitor storage devices using the Self-Monitoring, Analysis and Reporting Technology (SMART) system build into ATA/SATA and SCSI/SAS hard drives and solid-state drives. This is used to check the reliability of the drive and to predict drive failures."
 
-Authors: Christian Franke (2004-2018); originally by Bruce Allen (2002-2009); original smartsuite package by Michael Cornwell and Andre M. Hedrick; OS/2 port by Alex Samorukov, Russia (2017).
+Authors: Christian Franke (2004-2019); originally by Bruce Allen (2002-2009); original smartsuite package by Michael Cornwell and Andre M. Hedrick; OS/2 port by Alex Samorukov, Russia (2017).
 
 2017-04-23: v6.6 r4424 - Last version for OS/2. Free under GPL 2.0 license.
 
@@ -607,6 +607,35 @@ Author: Wing F. Yuen (2000).
 2000-06-19: v1.07. Public domain.
 
 Find spacehog.zip (56.0K) in the Hobbes archive: util/disk.
+
+**TestDisk — Check partition and boot sectors, recover lost partition.**
+
+From the docs: "TestDisk queries the BIOS (DOS/Win9x) or the OS (Linux, FreeBSD, Windows) in order to find the Hard Disks and their characteristics (LBA size and CHS geometry). TestDisk does a quick check of your disk's structure and compares it with your Partition Table for entry errors. If the Partition Table has entry errors, TestDisk can repair them. If you have missing partitions or a completely empty Partition Table, TestDisk can search for partitions and create a new Table or even a new MBR if necessary."
+
+TestDisk works with these partitions:
+* BeFS (BeOS)
+* BSD disklabel (FreeBSD/OpenBSD/NetBSD)
+* CramFS (Compressed File System)
+* DOS/Windows FAT12, FAT16 and FAT32
+* HFS, Hierarchical File System
+* JFS, IBM's Journaled File System
+* Linux Ext2 and Ext3
+* Linux Raid
+* Linux Swap (versions 1 and 2)
+* LVM and LVM2, Linux Logical Volume Manager
+* Netware NSS
+* NTFS (Windows NT/2K/XP/2003)
+* ReiserFS 3.5 and 3.6
+* UFS (Sun/BSD/...)
+* XFS, SGI's Journaled File System
+
+Open Source under GNU Public License. Package also includes PhotoRec.
+
+Authors: [Christophe Grenier](https://www.cgsecurity.org/), France (2010), OS/2 port by [Franz Bakan](http://fbakan.de/), Germany (2011).
+
+2008-04-28: v6.13 - Last version for OS/2.
+
+Go to the [TestDisk page](https://www.cgsecurity.org/wiki/TestDisk) for more info.
 
 **TFile**
 
@@ -697,6 +726,16 @@ Author: Alex Samorukov, Russia (2003).
 2003-02-03: v0.0.2.
 
 Find usbmountd.zip (72.7K) in the Hobbes archive: util/disk.
+
+**USB Resource Manager — Driver/program to manage USB resources.**
+
+This (beta test) matched set of USBCALLS.DLL and USBRESMG.SYS supports application run-time dynaimc linking as well as load-time dynamic linking.
+
+Author: [Wim Brul](https://home.hccnet.nl/w.m.brul), Netherlands (2017).
+
+2017-02-28: v0.5.
+
+Find usbres05.zip (124.1K) in the Hobbes archive: system/drivers/misc or download it from the author's website.
 
 **VFAT**
 

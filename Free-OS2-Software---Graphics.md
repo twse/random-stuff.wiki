@@ -373,7 +373,7 @@ GD is written in C, and "wrappers" are available for Perl, PHP and other languag
 
 The most common applications of GD involve website development, although it can be used with any standalone application!"
 
-Authors: Pierre-Alain Joye et al. (2000-2021); original GD by Thomas Boutell / Cold Spring Harbor Laboratory (1994-2004); OS/2 ports by Michael Reinsch, Germany (1999), Ilya Zakharevich (2005).
+Authors: Pierre-Alain Joye et al. (2000-2022); original GD by Thomas Boutell / Cold Spring Harbor Laboratory (1994-2004); OS/2 ports by Michael Reinsch, Germany (1999), Ilya Zakharevich (2005).
 
 2004-11-03: v2.0.33 - Last version for OS/2.
 
@@ -603,7 +603,7 @@ Authors: [David Coffin](http://www.dechifro.org/) (1997-2018); OS/2 ports by Bil
 
 2015-04-10: v9.25.0 - Last version for OS/2. Free under GPL 2.0 license.
 
-Go to the [DCRaw website](http://www.cybercom.net/~dcoffin/dcraw/) for more info, questions and supported cameras.
+Go to the [DCRaw website](http://www.dechifro.org/dcraw/) for more info, questions and supported cameras.
 
 ## HPGS — HPGl script, a hpgl/2 interpreter/renderer.
 Authors: Wolfgang Glas / ev-i Informationstechnologie GmbH, Austria (2004-2009); OS/2 port by Mentore Siesto, Italy (2011).
@@ -833,7 +833,7 @@ Authors: Original GIMP by Spencer Kimball and Peter Mattis (1995-1998); maintain
 
 2005-06-27: v2.2.8 - Last version for OS/2. Free under GPL 3.0 license.
 
-Go to the [GIMP website](https://www.gimp.org) for downloads for other OSes, tutorials, wiki, data sets, mailing lists, and more. Use the GitLab GNOME instance to report bugs or suggest new features for recent versions.
+Go to the [GIMP website](https://www.gimp.org) for downloads for other OSes, tutorials, wiki, data sets, mailing lists, and more. Use the GitLab repository hosted by GNOME to report bugs or suggest new features.
 
 ## Knotter — Interactive designer for Celtic knots.
 Knotter is a free and open source customizable interlace designer. 
