@@ -267,9 +267,7 @@ Find behold23.zip (67.5K) in the Hobbes archive: util/mouse. Go to [this page](h
 
 You can send any object you don't like to the other side of the desktop's universe. Just drop it on the Black Hole and it will disappear forever - and never come back again.
 
-Just kidding... But the truth is, you can delete ANYTHING. Unzip the file and run BLACKHOLE.CMD. It will create an object on your desktop. This is it !
-
-And don't try to delete your Desktop..."
+Just kidding... But the truth is, you can delete ANYTHING. Unzip the file and run BLACKHOLE.CMD. It will create an object on your desktop. This is it ! And don't try to delete your Desktop..."
 
 Package includes source code.
 
@@ -772,11 +770,11 @@ Authors: Darkpoet Productions, Inc. (1997); originally written by Digital Produc
 
 Find rxlogin1_0b3.zip (4.0K) in the Hobbes archive: dev/rexx.
 
-**RxNumLock — Enable NumLock switch in REXX.**
+**RxNumLock — Enable NumLock in REXX.**
 
 This DLL only exports a function to turn NumLock to on.
 
-Author: [André Doff](http://home.uni-one.nl/m1), Netherlands (2002).
+Author: [André Doff](http://home.uni-one.nl/m1/), Netherlands (2002).
 
 2002-06-29: Unnumbered release.
 

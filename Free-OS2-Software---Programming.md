@@ -133,7 +133,7 @@ Checkfunc is a handy routine to help you develop correct and portable REXX code.
 5. Rexxutil OS/2 only functions
 6. Rexxutil Windows only functions
 7. Rexxutil Version 2 functions
-8. External functions and checks to see that the external function exists and that you have the case of it correctly in your program. This matters if you want to write code for Windows-like systems and Unix-like systems. In a call like: `x = myfunc(a,b,c)`, REXX takes the "myfunc" token, uppercases it to MYFUNC and looks for an internal label with the same name. If it fails to find one it will search externally for a MYFUNC.cmd or MYFUNC.rexx etc.  On Windows and similar file systems where the case of a filename is not significant it doesn't matter if you func is called MYFUNC.REXX or MyFunc.ReXx, but on Unix it does.  In general it is more efficient to put the name of the function call in 'quotes' and to get the case exactly right. If the name is in 'quotes' REXX will not spend time looking for an internal function first. So in general we prefer to write the above as: `x = 'myfunc'(a,b,c)`. However, I have to admit that it makes for less readable code, and the performance gain is minimal on any modern system.
+8. External functions and checks to see that the external function exists and that you have the case of it correctly in your program. This matters if you want to write code for Windows- and Unix-like systems. In a call like: `x = myfunc(a,b,c)`, REXX takes the "myfunc" token, uppercases it to MYFUNC and looks for an internal label with the same name. If it fails to find one it will search externally for a MYFUNC.cmd or MYFUNC.rexx etc.  On Windows and similar file systems where the case of a filename is not significant it doesn't matter if you func is called MYFUNC.REXX or MyFunc.ReXx, but on Unix it does.  In general it is more efficient to put the name of the function call in 'quotes' and to get the case exactly right. If the name is in 'quotes' REXX will not spend time looking for an internal function first. So in general we prefer to write the above as: `x = 'myfunc'(a,b,c)`. However, I have to admit that it makes for less readable code, and the performance gain is minimal on any modern system.
 9. External commands, such as system commands or application commands if your REXX program is an application macro.
 10. Simple variables
 11. Compound variables
@@ -158,11 +158,11 @@ Find codeanalyzer007.zip (108.8K) in the Hobbes archive: dev/rexx.
 
 Many of the Win functions are available in the `RexxUtil` REXX library. `DMrxWPS` is intended to supplement RexxUtil, not replace it. The three Win functions included in `DMrxWPS` are `WpsQueryObject`, `WpsQueryObjectPath`, and `WpsSetObjectData`. The first two functions were chosen because they can be used together to obtain the path to a `WPFileSystem` derived template in the Templates folder without knowing the path of the Templates folder itself. This path can then be used to manipulate the template using functions from RexxUtil. The sample script `DelTmplt.cmd` (included with `DMrxWPS`) shows how this can be done."
 
-Note: `DMrxWPS.dll` needs to be in one of the directories is specified in the `LIBPATH` statement of `CONFIG.SYS`.
+Note: `DMrxWPS.dll` needs to be in one of the directories is specified in the `LIBPATH` statement of `CONFIG.SYS`. Requires OS/2 WARP.
 
 Author: David MacMahon (1996).
 
-1996-08-03: v1.0. Free for private use only. Requires OS/2 WARP.
+1996-08-03: v1.0. Free for private use only.
 
 Find dmrxwps1.zip (20.9K) in the Hobbes archive: dev/rexx.
 
@@ -238,7 +238,7 @@ Find iconresource100.zip (21.8K) in the Hobbes archive: dev/rexx.
 ## M Runtime — Rexx DLL for mouse support.
 "High-level, easy-to-use, REXX mouse functions with usage example."
 
-Author: [André Doff](http://home.uni-one.nl/m1), Netherlands (2011).
+Author: [André Doff](http://home.uni-one.nl/m1/), Netherlands (2011).
 
 2011-06-12: v1.00β.
 
@@ -280,8 +280,6 @@ Downloads available in the Hobbes archive in dev/rexx
 * В Русский - pyrxutil_20030903_ru.zip (306.9K)
 
 ## REXX2EXE — Generate EXE from CMD files.
-Author: [Dennis Bareis](https://www.dennisbareis.com/), Australia (1999).
-
 Author: [Dennis Bareis](https://www.dennisbareis.com/), Australia (1999).
 
 1999-12-15: Unnumbered release.
@@ -415,7 +413,7 @@ Find rxgpib.zip (24.1K) in the Hobbes archive: dev/rexx.
 ## RxMsgBox — Replacement for `RxMessageBox`.
 This is a simple replacement for `RxMessageBox`.
 
-Author: [André Doff](http://home.uni-one.nl/m1), Netherlands (2017).
+Author: [André Doff](http://home.uni-one.nl/m1/), Netherlands (2017).
 
 2017-12-29: v1.0β.
 
