@@ -124,7 +124,7 @@ Go to the [LAME website](https://lame.sourceforge.io/) for downloads for other O
 
 The WebM Codec SDK allows you to integrate your applications with the VP8 and VP9 video codecs, high quality, royalty free, open source codecs deployed on billions of computers and devices worldwide.
 
-Authors: [Google LLC](https://www.google.com/) et al. (2010-2019); OS/2 port by Myung-Hun Ko, South Korea (2012-2019).
+Authors: [Google LLC](https://www.google.com/) et al. (2010-2020); OS/2 port by Myung-Hun Ko, South Korea (2012-2019).
 
 2019-01-31: v1.8.0 Northern Shoveler Duck - Last version for OS/2. Free under 'Modified' BSD License.
 
@@ -668,7 +668,7 @@ Find calliope.zip (77.3K) in the Hobbes archive: apps/mmedia/video/players.
 
 Package contains source code.
 
-Author: Julien Pierre (1995-1996).
+Author: Julien Pierre, France (1995-1996).
 
 1996-07-11: v1.09.
 

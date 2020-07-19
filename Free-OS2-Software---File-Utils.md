@@ -52,7 +52,7 @@ Find filesetdatetime.zip (23.8K) in the Hobbes archive: util/disk.
 
 **KTouch/2 — Programmer's super-touch utility.**
 
-"KTouch is programmer's super-touch utility for OS/2 Warp. This utility is used to set a files time or date to specific times or dates."
+"KTouch is programmer's super-touch utility for OS/2 Warp. This utility is used to set a file time or date to specific times or dates."
 
 Author: Kevin G. McCoy (1998).
 
@@ -210,7 +210,7 @@ Author: Klaus Joosz, Germany (1995-2004).
 
 Find xdel109.zip (75.4K) in the Hobbes archive: util/disk.
 
-**ZIPDEL — Delete files that were unpacked from zip or tar files.**
+**ZIPDEL — Delete files extracted from zip or tar files.**
 
 "Use this script when you don't want to update an archive (zip or tar) file but want to delete files on disk only if they have the same timestamp / size / subdir structure as the files in the archive, while keeping modified files (of different time or size) on disk."
 
@@ -276,7 +276,7 @@ Feature list:
 * Built in directory lister.
   - — Displays last accessed and created dates on HPFS drives
   - — Display anywhere from 1 to 9 directory columns on screen
-  - — Automatically view files on righthand 3/4 of screen.
+  - — Automatically view files on righthand ¾ of screen.
 * File viewer
   - — Supports redirection.
   - — Save the redirected text to a file.
@@ -456,7 +456,7 @@ Author: Don K. Eitner (2004).
 
 Find desplit065.zip (92.3K) in the Hobbes archive: util/file.
 
-**OS2MERGE — Merge multiple text files into single text file.**
+**OS2MERGE — Merge multiple text files into a single text file.**
 
 "Howdy, this is my first OS/2 program. It just does what it's supposed to do, merge TEXT files. I wrote this program because there have been many times when I have wanted to combine multiple TEXT files downloaded from the internet into a single file. I could then load the single TEXT file with a editor and do a text search for the string/game/filename/whatever I was looking for in the multiple files. This file was written when I downloaded about 200 text files with Game Genie codes. Rather than wade through all the files for the game I wanted, I wrote this file."
 

@@ -210,6 +210,48 @@ Download this utility from the author's site with the OS/2 programs page.
 
 **Disk Wipers**
 
+**FAT32 Blanker — Helps with formatting FAT32 partitions under OS/2.**
+
+"FAT32 Blanker is a tool that generates a file when giving some parameters. So it should be 100% safe by itself for everyone. Advanced disk tools like DFSee required to complete the job.
+
+FAT32 support is somewhat limited in OS/2 world: we have an IFS that allows us to read/write data from and to FAT32 partitions, but we cannot format them. FAT32 Blanker somewhat fills this gap, with the help of advanced disk utilities such as DFSee."
+
+Author: Alfredo Fernández Díaz, Spain (2004).
+
+2004-12-15: v0.1.5.
+
+Find f32blank.zip (16.8K) in the Hobbes archive: util/disk.
+
+**PMFORMAT**
+
+"PMFORMAT is capable to format all common diskette formats with every usual (and unusual) capacity.
+
+The program offers the following features:
+* Simple selection out of 2 drives in standard mode.
+* Selection out of up to 26 drives in enhanced mode.
+* Support of all standard diskette formats (DD, HD, ED) as well as special formats for logical EXTDSKDD-drives.
+* Quick format function. It deletes all system areas of a diskette, but takes all bad sectors into consideration.
+* Exchange boot sector. This function allows to exchange the boot sector of the inserted diskette against a new one, which will allow you to start your system off the hard disk without removing the diskette, if this diskette doesn't contain an operating system.
+* Safety warning for non-empty diskettes. This warning may be switched off.
+
+Author: Noller & Breining Software (2000-2015).
+
+2001-02-14: v2.16. Free under 'Modified' BSD License.
+
+Find PMFormat_2-16.zip (79.4K) in the Hobbes archive: util/disk.
+
+**QFormat — Quick floppy formatter.**
+
+"This program will quick format 360KB, 720KB, 1.2MB and 1.44MB diskettes. This program will not format 2.88MB diskettes."
+
+Package contains source code.
+
+Author: John K. Gotwals (1992).
+
+1992-07-26: v1.0.
+
+Find qformat.zip (17.9K) in the Hobbes archive: util/disk.
+
 ***
 
 **Floppy Disk and Drive Utils**
@@ -262,18 +304,6 @@ Author: [Daniel Valot](http://dvalot.free.fr/), France (1990-2011).
 
 Download this utility from the author's site through the OS/2 programs page.
 
-**FAT32 Blanker — Helps with formatting FAT32 partitions under OS/2.**
-
-"FAT32 Blanker is a tool that generates a file when giving some parameters. So it should be 100% safe by itself for everyone. Advanced disk tools like DFSee required to complete the job.
-
-FAT32 support is somewhat limited in OS/2 world: we have an IFS that allows us to read/write data from and to FAT32 partitions, but we cannot format them. FAT32 Blanker somewhat fills this gap, with the help of advanced disk utilities such as DFSee."
-
-Author: Alfredo Fernández Díaz, Spain (2004).
-
-2004-12-15: v0.1.5.
-
-Find f32blank.zip (16.8K) in the Hobbes archive: util/disk.
-
 **FS**
 
 "FS without any arguments will check drives C: and above and displays a report that shows the amount of free space, the size of the drive, and the current directory of each drive that was examined."
@@ -299,18 +329,6 @@ Author: Jason Henriksen (1994).
 1994-02-08: v2.0.
 
 Find hogger2.zip (110.1K) in the Hobbes archive: util/disk.
-
-**HPFSUtil — HPFS drive tester.**
-
-"This program is a consolidation of various test programs I put together while investigating the structure of HPFS, with the original purpose of discovering just how much space HPFS takes up for itself, and how that amount correlates with drive size."
-
-Package contains source code.
-
-Author: Mike Ruskai (1999).
-
-1999-11-27: v0.02.
-
-Find hpfsut02.zip (57.8K) in the Hobbes archive: util/disk.
 
 **KORT_IMG — Compress DOS images booted on a floppy disk.**
 
@@ -368,41 +386,11 @@ Authors: Greg Bryant, Brady Flowers (1990-1997).
 
 Find pmflp301.zip (132.1K) in the Hobbes archive: util/disk.
 
-**PMFORMAT**
-
-"PMFORMAT is capable to format all common diskette formats with every usual (and unusual) capacity.
-
-The program offers the following features:
-* Simple selection out of 2 drives in standard mode.
-* Selection out of up to 26 drives in enhanced mode.
-* Support of all standard diskette formats (DD, HD, ED) as well as special formats for logical EXTDSKDD-drives.
-* Quick format function. It deletes all system areas of a diskette, but takes all bad sectors into consideration.
-* Exchange boot sector. This function allows to exchange the boot sector of the inserted diskette against a new one, which will allow you to start your system off the hard disk without removing the diskette, if this diskette doesn't contain an operating system.
-* Safety warning for non-empty diskettes. This warning may be switched off.
-
-Author: Noller & Breining Software (2000-2015).
-
-2001-02-14: v2.16. Free under 'Modified' BSD License.
-
-Find PMFormat_2-16.zip (79.4K) in the Hobbes archive: util/disk.
-
-**QFormat — Quick floppy formatter.**
-
-"This program will quick format 360KB, 720KB, 1.2MB and 1.44MB diskettes. This program will not format 2.88MB diskettes."
-
-Package contains source code.
-
-Author: John K. Gotwals (1992).
-
-1992-07-26: v1.0.
-
-Find qformat.zip (17.9K) in the Hobbes archive: util/disk.
-
 **RWTEST**
 
 This program will write and read an ever-growing file to disk (until you stop it) and will compare each character that it reads to the value that it should be. Will give you an error if the data does not match the expected value. For a true test of the drive; you may want to disable lazy-writes and reduce the cache's timeout values down to very low numbers.
 
-Author: Turgut Kalfaoğlu, Turkey (1999).
+Author: [Turgut Kalfaoğlu](https://www.kalfaoglu.com/resume-turgut.html), Turkey (1999).
 
 1999-06-23: Unnumbered release.
 
@@ -495,6 +483,18 @@ Author: Donna Campanella (1992).
 1992-07-28: v2.0.
 
 Find fs2.zip (15.4K) in the Hobbes archive: util/disk.
+
+**HPFSUtil — HPFS drive tester.**
+
+"This program is a consolidation of various test programs I put together while investigating the structure of HPFS, with the original purpose of discovering just how much space HPFS takes up for itself, and how that amount correlates with drive size."
+
+Package contains source code.
+
+Author: Mike Ruskai (1999).
+
+1999-11-27: v0.02.
+
+Find hpfsut02.zip (57.8K) in the Hobbes archive: util/disk.
 
 **Information & Sets for JFS**
 

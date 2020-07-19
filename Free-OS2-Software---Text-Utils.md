@@ -212,7 +212,7 @@ Package contains source code.
 
 Author: Richard L. Walsh (2001).
 
-2001-11-15: v0.30 beta. Free under GPL 2.0 license.
+2001-11-15: v0.30b. Free under GPL 2.0 license.
 
 Find cppal030.zip (53.7 KB) in the Hobbes archive: util/wps.
 
@@ -338,7 +338,7 @@ Find strings.zip (13.2 KB) in the Hobbes archive: util/disk.
 
 Author: Reto Pauli (1996).
 
-1996-08-29: v0.1b. Source code available from the author.
+1996-08-29: v0.1b. The source code is in the author's computer, also available on request.
 
 Find ts.zip (30.3 KB) in the Hobbes archive: util/browser.
 
@@ -539,13 +539,13 @@ Find xeol11.zip (17.0 KB) in the Hobbes archive: apps/wp.
 
 **Acrobat Reader — PDF viewer and editor.**
 
-Note: After installing it in Windows, the program will install McAfee software.
+Note: Installing the Windows version will install McAfee Safe Connect and McAfee Security Scan Plus.
 
-Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2019); OS/2 port by InnoTek Systemberatung GmbH, Germany (2002-2004).
+Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2020); OS/2 port by InnoTek Systemberatung GmbH, Germany (2002-2004).
 
 2001-12-28: v5.1 - Last version for OS/2.
 
-Go to [Acrobat Reader's download page](https://get.adobe.com/reader/) to get the latest version for Windows.
+Go to [Acrobat Reader's download page](https://get.adobe.com/reader/) to get the latest version for Windows, macOS and Android.
 
 **A_TYPE/2 — Display ASCII / ANSI / ANSI MUSIC / AVATAR files from OS/2.**
 
