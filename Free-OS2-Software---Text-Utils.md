@@ -36,7 +36,7 @@ Find clipchar.zip (17.3K) in the Hobbes archive: util/font.
 
 "Extended Character Map for OS/2 is a character map program that is designed to support characters from both single- and multi-byte encodings. It supports both Unicode (Plane 0) text, plus a number of specific East Asian codepages, in addition to the current system codepage."
 
-Author: [Alexander Taylor](http://www.altsan.org) (2005-2018).
+Author: [Alexander Taylor](http://www.altsan.org/) (2005-2018).
 
 2018-04-06: v1.6. Free under GPL 2.0 license.
 
@@ -541,7 +541,7 @@ Find xeol11.zip (17.0 KB) in the Hobbes archive: apps/wp.
 
 Note: Installing the Windows version will install McAfee Safe Connect and McAfee Security Scan Plus.
 
-Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2020); OS/2 port by InnoTek Systemberatung GmbH, Germany (2002-2004).
+Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2020); OS/2 port by InnoTek GmbH, Germany (2002-2004).
 
 2001-12-28: v5.1 - Last version for OS/2.
 
@@ -583,11 +583,11 @@ Find jlist01.zip (185.2 KB) in the Hobbes archive: util/convert.
 
 Authors: Eugene Romanenko, Russia (2006-2007), Dmitry A. Kuminov, Russia (2010-2011), Netlabs et al. (2016-2019).
 
-2019-05-08: v1.5.0. Free under CDDL and LGPL 2.1 licenses.
+2019-05-08: v1.5.1 beta 1. Free under CDDL and LGPL 2.1 licenses.
 
 Go to the [TRAC project page](http://trac.netlabs.org/lucide/) to view source code online or report bugs.
 
-Find this utility in the Netlabs FTP server. Language support files distributed as WarpIN installers:
+Find this utility in the Netlabs FTP server. Multilanguage support is distributed as WarpIN installers:
 * V Čeština - lucide_cz.wpi (8.06K)
 * På Dansk - lucide_da.wpi (4.66K)
 * Auf Deutsch - lucide_de.wpi (7.96K)

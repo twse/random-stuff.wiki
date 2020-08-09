@@ -276,6 +276,8 @@ Find eurodial.zip (144.1K) in the Hobbes archive; apps/comm/term.
 ## ExCal — Calendar, address book and to-do list.
 Note: Has the Y2K bug.
 
+Note: Has the Y2K bug.
+
 Authors: Dan Kehn and Diana Soost for IBM (1996-1997).
 
 1997-07-24: v3.0m. Free under IBM EWS license.
