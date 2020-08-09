@@ -152,7 +152,7 @@ Package includes docs in German.
 
 Author: Markus Hannig, Germany (1997-1998).
 
-1998-03-01: v0.06 public beta.
+1998-03-01: v0.06b.
 
 Find pmconv006.zip (283.9K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
@@ -346,7 +346,7 @@ Find kort_img.zip (23.7K) in the Hobbes archive: util/disk.
 
 **MEject — Media eject/load program.**
 
-"This small program just eject/load a media in any drive that support this function."
+"This program ejects/loads a media in any drive that support this function."
 
 Author: Roger Sennert, Germany (1996).
 
@@ -803,7 +803,7 @@ Find rxlvm_051.zip (70.2K) in the Hobbes archive: dev/rexx.
 
 **Other Disk Utils**
 
-**HDD_VHD — Convert Virtual PC hard disk images.**
+**HDD_VHD — Convert hard disks to Virtual PC disk images.**
 
 Package contains compiled binaries for Linux, OS/2 and Windows.
 
