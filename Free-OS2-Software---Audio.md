@@ -590,7 +590,7 @@ Author: Ryan C. Gordon (1996).
 
 Find pmaud11.zip (11.4K) in the Hobbes archive: apps/mmedia/jukebox.
 
-**SMPlayer — Audio player capable of playing videos.**
+**SMPlayer — Audio and video player.**
 
 "SMPlayer is a free media player with **built-in codecs** that can play virtually all video and audio formats. It doesn't need any external codecs. Just install SMPlayer and you'll be able to play all formats without the hassle to find and install codec packs.
 
@@ -598,7 +598,12 @@ One of the most interesting features of SMPlayer: it **remembers the settings of
 
 SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, which is capable of playing almost all known video and audio formats. But apart from providing access for the most common and useful options of MPlayer, SMPlayer adds other interesting features like the possibility to play Youtube videos or download subtitles."
 
-Note: After installing in Windows, the browser is opened with the post installation page (it redirects to the first steps page). The default YouTube user agent is same as in Firefox 5.0.1. Since the beginning of September 2013, SMPlayer harasses users into donating or sharing via Facebook or Twitter (see also **Help: Donate** in the menu or topics in the forum). The popup appears once after opening the program 25 or 45 times based on the configuration file's reminder value if the action is removed. The **Donate** button will open up a page in the PayPal website, whereas the **No** button closes the dialog.
+**Notes**
+* The default browser is opened with the post-install page which redirects to the first steps page after installing the Windows version.
+* The default YouTube user agent is same as Firefox 5.0.1.
+* Since the beginning of September 2013, SMPlayer harasses users into donating or sharing via Facebook or Twitter (see also **Help: Donate** in the menu or topics in the forum). The popup appears once after opening the program 25 or 45 times based on the configuration file's reminder value if the action is removed. The **Donate** button will open up a page in the PayPal website, whereas the **No** button closes the dialog.
+* If the right mouse button is set to open the context menu, the context menu is opened at the top left.
+* `watch?v` must be lowercase for YouTube links to be parsed.
 
 Authors: Ricardo Villalba, Spain et al. (2006-2020); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2017).
 
@@ -610,7 +615,7 @@ Go to the [SMPlayer website](https://www.smplayer.info/) for downloads for other
 
 "SMTube is an application that allows to browse, search and play YouTube videos. Videos are played back with a media player (by default SMPlayer) instead of a flash player, this allows better performance, particularly with HD content."
 
-Note: It is distributed as a plugin for SMPlayer, so you must have SMPlayer installed. The default user agent is same as in Safari.
+Note: It is distributed as a plugin for SMPlayer, so you must have SMPlayer installed. The default user agent is same as Safari.
 
 Authors: Ricardo Villalba, Spain et al. (2013-2020); OS/2 port by Silvan Scherrer / [bitwise works GmbH](https://www.bitwiseworks.com/), Austria (2014-2016).
 
