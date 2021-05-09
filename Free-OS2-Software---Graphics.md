@@ -64,7 +64,7 @@ Find bc.zip (5.4K) in the Hobbes archive: apps/graphics/viwer.
 ## Belvoir — Graph creator.
 "Creates a simple large, wide (line) graph without any x-axis adjustments"
 
-Author: [André Doff](http://home.uni-one.nl/m1/), Netherlands (2014).
+Author: André Doff, Netherlands (2014).
 
 2014-09-21: v1.4.
 

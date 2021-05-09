@@ -110,7 +110,7 @@ Author: Brian Simpson (1994-2015).
 
 2006-06-26: v2.6. Free for private non-commercial use.
 
-Go to the [Night Vision website](http://www.nvastro.com/nvsn.html) for download links as a WarpIN installer or a zipped archive.
+Go to the [Night Vision website](https://www.nvastro.com/nvsn.html) to download the program as a WarpIN installer or a zipped archive.
 
 **Planets — Display whirling planet & system info.**
 

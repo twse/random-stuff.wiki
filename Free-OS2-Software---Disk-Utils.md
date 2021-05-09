@@ -717,7 +717,7 @@ Find tvfs211.exe in the Hobbes archive or as a zipped archive in the IBM FTP ser
 
 **USBMOUNTD**
 
-"USBMOUNTD is an utility for automatic mounting of the USB media devices in OS/2 LVM. On plugging a new device to the PC USBMOUNTD automatically updates the list of the accessible in OS/2 removable media and assigns the corresponding drive letter. If USB drive file system is dirty USBMOUNTD can check it."
+"USBMOUNTD is a utility for automatic mounting of the USB media devices in OS/2 LVM. On plugging a new device to the PC, USBMOUNTD automatically updates the list of the accessible in OS/2 removable media and assigns the corresponding drive letter. If USB drive file system is dirty, USBMOUNTD can check it."
 
 Package contains C source code and docs in English & Russian.
 
@@ -807,7 +807,7 @@ Find rxlvm_051.zip (70.2K) in the Hobbes archive: dev/rexx.
 
 Package contains compiled binaries for Linux, OS/2 and Windows.
 
-Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
+Author: [Veit Kannegieser](http://kannegieser.net/veit/), Germany (2004-2005).
 
 2005-06-13: Unnumbered release.
 

@@ -774,7 +774,7 @@ Find rxlogin1_0b3.zip (4.0K) in the Hobbes archive: dev/rexx.
 
 This DLL only exports a function to turn NumLock to on.
 
-Author: [André Doff](http://home.uni-one.nl/m1/), Netherlands (2002).
+Author: André Doff, Netherlands (2002).
 
 2002-06-29: Unnumbered release.
 

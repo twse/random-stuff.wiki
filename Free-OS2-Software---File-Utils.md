@@ -22,11 +22,11 @@ Find chdate10.zip (16.4K) in the Hobbes archive: util/file.
 
 **DLURLEA — Add `.URL`/`.SUBJECT` extended attributes to Mozilla downloads.**
 
-"It will search the `%HOME%Mozilla` subdirs for downloads.rdf and attach a `.URL`/`.SUBJECT` EA to all files that still exist in the download directory containing the URL it was downloaded from."
+"It will search the `%HOME%Mozilla` subdirs for `downloads.rdf` and attach a `.URL`/`.SUBJECT` EA to all files that still exists in the download directory containing the URL it was downloaded from."
 
 Notes: Only works with the US Roman (437) and Latin-1 (850) codepages.
 
-Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004-2005).
+Author: [Veit Kannegieser](http://kannegieser.net/veit/), Germany (2004-2005).
 
 2005-07-03: Unnumbered release.
 
@@ -74,11 +74,13 @@ Find tymstamp.zip (414.3K) in the Hobbes archive: util/disk.
 
 Package includes source code.
 
-Author: Jason Stefanovich (2004).
+Author: Jason R Stefanovich (2004).
 
 2004-06-24: v1.2. Free under GPL 2.0 license.
 
 Find vfatmon12.zip (146.6K) in the Hobbes archive: util/disk.
+
+***
 
 **Batch Utils**
 
@@ -150,7 +152,7 @@ File Phoenix will scan a selected drive and list all files which are possibly r
 
 Notes: This program fails on partitions greater than 2Gb or with HPFS 2.3.
 
-Author: Joe DiAdamo, Canada (1997).
+Author: Joe DiAdamo for IBM, Canada (1997).
 
 1997-01-30: v1.35. Free under IBM EWS license.
 
@@ -186,7 +188,7 @@ Find pmwip101.zip (79.6K) in the Hobbes archive: util/disk.
 
 **R_EADATA — Remove extended attributes on files.**
 
-Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (1999).
+Author: [Veit Kannegieser](http://kannegieser.net/veit/), Germany (1999).
 
 1999-06-21: Unnumbered release.
 

@@ -242,7 +242,7 @@ Find validate-it-now030b1.zip (58.5K) in the Hobbes archive: util/file or downlo
 
 **E_WISE — Unpack files from Wise Installshield installers.**
 
-Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2002).
+Author: [Veit Kannegieser](http://kannegieser.net/veit/), Germany (2002).
 
 2002-07-01: Unnumbered release.
 
@@ -260,7 +260,7 @@ Authors: originally by Andrew Zabolotny, Russia (1996-1997); maintained by Max A
 
 **STIX — Unpack files from Stirling Technologies installers.**
 
-Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2001).
+Author: [Veit Kannegieser](http://kannegieser.net/veit/), Germany (2001).
 
 2001-06-13: Unnumbered release.
 
@@ -270,10 +270,10 @@ Find stix.zip (48.6K) in the Hobbes archive: util/archiver.
 
 Examination of files and bootsectors
 * determine archiver, crypter, viruses, compiler, music, images data files, BIOS-chipsets, ...
-* userfriendly background search
+* user-friendly background search
 * configuration program
 
-Author: [Veit Kannegieser](http://kannegieser.net/veit), Germany (2004).
+Author: [Veit Kannegieser](http://kannegieser.net/veit/), Germany (2004).
 
 2004-08-13: Unnumbered release.
 
@@ -285,7 +285,7 @@ Find typ_os2.zip (531K) in the Hobbes archive: util/archiver.
 
 **ARJ**
 
-**ARJ** is a popular and versatile shareware archiver (free for individual use only). Compression stats are average but ARJ's file management capabilities are unmatched. An excellent choice for maintaining backups. Can archive files to multiple volumes regardless of destination media. Can create self-extracting archive EXEs. Supports Long File Names under all Win32. Free for individual use, except "you cannot distribute ARJ self extracting files publicly without a license". Also see the author's JAR archiver – many options, better compression, like ARJ free for individual use.
+**ARJ** is a popular and versatile shareware archiver (free for individual use only). Compression stats are average but ARJ's file management capabilities are unmatched. An excellent choice for maintaining backups. Can archive files to multiple volumes regardless of destination media. Can create self-extracting archive EXEs. Supports Long File Names under all Win32. Free for individual use, except "you cannot distribute ARJ self extracting files publicly without a license".
 
 Authors: Robert K. Jung / [Arj Software](http://www.arjsoftware.com/index.html) (2002, 2005); OS/2 port by Andrew A. Belov, Russia et al.
 

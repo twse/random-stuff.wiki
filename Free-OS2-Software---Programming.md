@@ -238,7 +238,7 @@ Find iconresource100.zip (21.8K) in the Hobbes archive: dev/rexx.
 ## M Runtime — Rexx DLL for mouse support.
 "High-level, easy-to-use, REXX mouse functions with usage example."
 
-Author: [André Doff](http://home.uni-one.nl/m1/), Netherlands (2011).
+Author: André Doff, Netherlands (2011).
 
 2011-06-12: v1.00β.
 
@@ -413,7 +413,7 @@ Find rxgpib.zip (24.1K) in the Hobbes archive: dev/rexx.
 ## RxMsgBox — Replacement for `RxMessageBox`.
 This is a simple replacement for `RxMessageBox`.
 
-Author: [André Doff](http://home.uni-one.nl/m1/), Netherlands (2017).
+Author: André Doff, Netherlands (2017).
 
 2017-12-29: v1.0β.
 
