@@ -88,7 +88,7 @@ Authors: [Petr Vaněk](http://www.yarpen.cz/), Czech Republic (2007-2010); OS/2 
 
 2010-06-19: v1.2.2. Free under GPL 2.0 license.
 
-Go to the [Sqliteman website](http://sqliteman.yarpen.cz/) for a screenshot (shown at the end) or the SourceForge project page to download compiled binaries for Windows, Linux, macOS and OS/2.
+Go to the [Sqliteman website](http://sqliteman.yarpen.cz/) for a screenshot from Linux (shown at the end) or the SourceForge project page to download compiled binaries for Windows, Linux, macOS and OS/2.
 
 ***
 

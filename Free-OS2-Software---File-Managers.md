@@ -42,7 +42,7 @@ A list of features is presented here:
 * Built in Zip Viewer
 * even more"
 
-Notes: On startup it will create a program object of itself in the desktop.
+Note: On startup it will create a program object of itself in the desktop (not in the maintenance desktop).
 
 Author: Bruce Henry, Canada (1996-1999).
 

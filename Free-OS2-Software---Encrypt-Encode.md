@@ -34,7 +34,7 @@ OS/2 port contains docs in English & Russian.
 
 2011-04-17: v1.4.8 - Last version for OS/2. Free under GPL 2.0 license.
 
-Authors: Mark Simpson (2000-2018); originally by Thomas Boll, Switzerland (2000); OS/2 ports by Team OS/2 Russia (2000), Alex Samorukov, Russia (2004), Mentore Siesto, Italy (2012).
+Authors: Mark Simpson (2000-2020); originally by Thomas Boll, Switzerland (2000); OS/2 ports by Team OS/2 Russia (2000), Alex Samorukov, Russia (2004), Mentore Siesto, Italy (2012).
 
 Go to the [GitHub repository for TNEF](https://github.com/verdammelt/tnef) for the latest source code and downloads for releases for other OSes.
 
@@ -98,7 +98,7 @@ Even when used on the command line it provides all functionality needed - this i
 * Integrated support for HKP keyservers (sks-keyservers.net).
 * and many more things….
 
-Authors: Werner Koch et al. (1998-2020); OS/2 port by Tobias Hürlimann, Germany (2008).
+Authors: Werner Koch et al. (1998-2021); OS/2 port by Tobias Hürlimann, Germany (2008).
 
 2008-03-26: v1.4.9 - Last version for OS/2. Free under GPL 2.0 license.
 
@@ -156,9 +156,11 @@ Find pgpk101.zip (548K) in the Hobbes archive: util/encrypt.
 
 **PMBASE64**
 
-"This is a simple PM application that will encode and decode base-64 files. The program is multi-threaded and was written using the Borland C++ compiler and the Borland OWL. It does occasionally crash but this is because of bugs in OWL. The program is REAL simple and menu driven. The only thing to note is that the base-64 file to be decoded must be stripped of any header information. The first line of the file MUST be the actual data or else your binary file will be garbage."
+"This is a simple PM application that will encode and decode base-64 files. The program is multi-threaded and was written using the Borland C++ compiler and the Borland OWL. It does occasionally crash but this is because of bugs in OWL. The program is REAL simple and menu driven."
 
-Author: Cliff DeCarlo (1996-04-01).
+Note: The only thing to note is that the base-64 file to be decoded must be stripped of any header information. The first line of the file MUST be the actual data or else your binary file will be garbage.
+
+Author: Cliff DeCarlo (1996).
 
 1996-04-01: v1.0.
 
@@ -198,7 +200,7 @@ Find rxgwa1.zip (14.1K) in the Hobbes archive: dev/rexx.
 
 **RxHash — Associative arrays for REXX.**
 
-"Associative arrays are indexed data structures which use arbitrary data as keys. Where a ‘normal’ array idenifies a value by its location in the array structure, associative arrays associate values with their keys, which are often useful application-specific data in themselves. This concept is widely used in scripting applications; for instance, Rexx’s stem variables are a form of associative array.
+"Associative arrays are indexed data structures which use arbitrary data as keys. Where a ‘normal’ array identifies a value by its location in the array structure, associative arrays associate values with their keys, which are often useful application-specific data in themselves. This concept is widely used in scripting applications; for instance, Rexx’s stem variables are a form of associative array.
 
 While they are a form of associative array, stem variables in ANSI Rexx don’t provide two useful features: an operation to enumerate the keys in use in the array, and operations which act on the array as a whole, especially copying and passing to a function. The RxHash package is a set of routines for manipulating associative arrays which can be copied and passed as function arguments. It includes functions to convert between RxHash arrays and stem variables, and C language functions which can be used by other Rexx loadable libraries to generate and modify RxHash arrays."
 

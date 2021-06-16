@@ -1,12 +1,4 @@
-﻿**Bibliographic Tools**
-
-***
-
-**Encyclopedias**
-
-***
-
-**Food and Nutrition**
+﻿**Food and Nutrition**
 
 **NUT — Food and nutrition database, records and analyzes meals.**
 
@@ -148,11 +140,11 @@ Find starpm10.zip (14.6K) in the Hobbes archive: apps/science/astro.
 
 From the license agreement: "TINKER is a modular program package for molecular mechanics-based potential energy calculations, molecular dynamics simulation, distance geometry and structural analysis."
 
-Authors: Washington University in Saint Louis, The University of Texas at Austin, Sorbonne Université et al. (1990-2019).
+Authors: Washington University in Saint Louis, The University of Texas at Austin, Sorbonne Université et al. (1990-2021).
 
 2001-07: 3.9 - Last version for OS/2.
 
-Go to the [TINKER website](https://dasher.wustl.edu/) for downloads for other OSes, manual, license and more.
+Go to the [TINKER website](https://dasher.wustl.edu/tinker/) for downloads for other OSes, manual, license and more.
 
 **XEphem — Astronomical ephemeris program and successor to Ephem.**
 
@@ -163,5 +155,3 @@ Authors: Elwood Charles Downey (1990-2015); OS/2 port by John C. Peterson (1995)
 2001-10-13: v3.5 - Last version for OS/2.
 
 Go to the [XEphem website](http://www.clearskyinstitute.com/xephem/xephem.html) for version history, downloads, forums, questions and more.
-
-***

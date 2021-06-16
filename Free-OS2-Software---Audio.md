@@ -82,7 +82,7 @@ Find essmix13.zip (55.3K) in the Hobbes archive: apps/mmedia/util/mixers.
 
 To do this, it uses information from the appropriate CUE file. Besides, Flacon makes it possible to conveniently revise or specify tags both for all tracks at once or for each tag separately."
 
-Authors: Alexander Sokolov, Russia (2012-2019); OS/2 port by Gianfilippo Cimmino, Italy (2015).
+Authors: Alexander Sokolov, Russia (2012-2021); OS/2 port by Gianfilippo Cimmino, Italy (2015).
 
 2016-01-31: v2.0.1 - Last version for OS/2. Free under LGPL 2.1 license.
 
@@ -124,7 +124,7 @@ Go to the [LAME website](https://lame.sourceforge.io/) for downloads for other O
 
 The WebM Codec SDK allows you to integrate your applications with the VP8 and VP9 video codecs, high quality, royalty free, open source codecs deployed on billions of computers and devices worldwide.
 
-Authors: [Google LLC](https://www.google.com/) et al. (2010-2020); OS/2 port by Myung-Hun Ko, South Korea (2012-2019).
+Authors: [Google LLC](https://www.google.com/) et al. (2010-2021); OS/2 port by Myung-Hun Ko, South Korea (2012-2019).
 
 2019-01-31: v1.8.0 Northern Shoveler Duck - Last version for OS/2. Free under 'Modified' BSD License.
 
@@ -176,11 +176,9 @@ Find mp3asm01.zip (30.8K) in the Hobbes archive: apps/mmedia/sound/util.
 
 Mup (Musical Publisher) is a little command-line program which reads an ASCII file containing specific directives and gives in output brilliant PostScript files containing musical scores with notes, staffs, clefs, tempo and key signature, with many features and facilities.
 
-Authors: [Arkkra Enterprises](http://www.arkkra.com/) (1995-2017); OS/2 port by Mentore Siesto, Italy (2016).
+Authors: Arkkra Enterprises (1995-2017); OS/2 port by Mentore Siesto, Italy (2016).
 
 2015-12-12: v6.4 - Last version for OS/2. Free under 'Modified' BSD License.
-
-Go to the [company's website](http://www.arkkra.com/) for downloads for other OSes, documentation and more.
 
 **MyMP3 — PM App that edits ID3 Tag of preselected .mp3 files.**
 
@@ -216,7 +214,7 @@ Authors: Xiph.org Foundation et al. (2001-2019); OS/2 ports by Gianfilippo Cimmi
 
 2016-01-13: libopus v1.1.2 - Last version for OS/2. Free under 'Modified' BSD License.
 
-Go to the [Opus website](http://www.opus-codec.org/) for downloads for other OSes, source code, docs and more.
+Go to the [Opus website](https://www.opus-codec.org/) for downloads for other OSes, source code, docs and more.
 
 **Play & Record — Records WAV file directly to HD.**
 
@@ -442,11 +440,11 @@ Authors: Zhichao Zhang, China (2006-2008); OS/2 port by Mentore Siesto, Italy (2
 
 2008-09-19: v1.0.0β5.
 
-Go to the [VoiX website](http://vocaleliminator.sourceforge.net/) for a screenshot and sample song.
+Go to the [VoiX website](http://vocaleliminator.sourceforge.net/) for a screenshot taken from the Chinese (Simplified) version of Windows XP and sample music.
 
 **Vorbis**
 
-"Vorbis is a general purpose audio and music encoding format contemporary to MPEG-4's AAC and TwinVQ, the next generation beyond MPEG audio layer 3. Unlike the MPEG sponsored formats (and other proprietary formats such as RealAudio G2 and Windows' flavor of the month), the Vorbis CODEC specification belongs to the public domain. All the technical details are published and documented, and any software entity may make full use of the format without license  fee, royalty or patent concerns."
+"Vorbis is a general purpose audio and music encoding format contemporary to MPEG-4's AAC and TwinVQ, the next generation beyond MPEG audio layer 3. Unlike the MPEG sponsored formats (and other proprietary formats such as RealAudio G2 and Windows' flavor of the month), the Vorbis CODEC specification belongs to the public domain. All the technical details are published and documented, and any software entity may make full use of the format without license fee, royalty or patent concerns."
 
 Authors: Xiph.org Foundation (1994-2018); OS/2 ports by [Brian Havard](http://silk.apana.org.au/vorbis/), Australia (2012), Myung-Hun Ko, South Korea (2008-2017), Dave Yeo (2016).
 
@@ -542,7 +540,7 @@ Go to the [Project Page](https://sourceforge.net/projects/moosick/) at SourceFor
 
 **MPG123** is a console based decoder/player for mono/stereo mpeg audio files. It is focused on speed, highly optimized and very stable: its code has years of development and it is considered one of the fastest and best mp3 players!
 
-Authors: Michael Hipp, Thomas Orgis et al. (1997-2019); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
+Authors: Michael Hipp, Thomas Orgis et al. (1997-2021); OS/2 ports by Andrew Alexeyenko, Russia (1999), [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998), Gianfilippo Cimmino, Italy (2015-2016), Niclas Lindström, Sweden (1997), Craig Pommer (1997).
 
 2016-01-31: v1.23.0 - Last version for OS/2. Free under LGPL 2.1 license.
 
@@ -601,7 +599,7 @@ SMPlayer is a graphical user interface (GUI) for the award-winning **MPlayer**, 
 **Notes**
 * The default browser is opened with the post-install page which redirects to the first steps page after installing the Windows version.
 * The default YouTube user agent is same as Firefox 5.0.1.
-* Since the beginning of September 2013, SMPlayer harasses users into donating or sharing via Facebook or Twitter (see also **Help: Donate** in the menu or topics in the forum). The popup appears once after opening the program 25 or 45 times based on the configuration file's reminder value if the action is removed. The **Donate** button will open up a page in the PayPal website, whereas the **No** button closes the dialog.
+* Since the beginning of September 2013, SMPlayer harasses users into donating or sharing via Facebook or Twitter (see also **Help: Donate** in the menu or topics in the forum). The popup appears once after opening the program 25 or 45 times based on the configuration file's `reminder` value if the action is removed. The **Donate** button will open up a page in the PayPal website, whereas the **No** button closes the dialog.
 * If the right mouse button is set to open the context menu, the context menu is opened at the top left.
 * `watch?v` must be lowercase for YouTube links to be parsed.
 
@@ -627,7 +625,7 @@ Go to the [SMTube website](http://www.smtube.org/) for Windows and Linux binarie
 
 VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
 
-Authors: Original code by Régis Duchesne and Olivier Pomel, developed by [VideoLAN](http://www.videolan.org/) et al. (1996-2020); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
+Authors: Original code by Régis Duchesne and Olivier Pomel, developed by [VideoLAN](http://www.videolan.org/) et al. (1996-2021); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
 
 2019-08-19: v3.0.8. Free under GPL 2.0 license.
 
@@ -719,7 +717,7 @@ Authors: University of Edinburgh et al. (1997-2017); OS/2 port by [Samuel Audet]
 
 1999-11-21: v1.4.1 - Last version for OS/2.
 
-Go to the [British](http://www.cstr.ed.ac.uk/projects/festival/) or [American](http://festvox.org/festival/) sites for downloads for other OSes, mailing lists, manual and more.
+Go to the [British](https://www.cstr.ed.ac.uk/projects/festival/) or [American](http://festvox.org/festival/) sites for downloads for other OSes, mailing lists, manual and more.
 
 ***
 

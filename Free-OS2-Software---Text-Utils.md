@@ -32,7 +32,7 @@ Author: Peter Wansch, Austria (1994).
 
 Find clipchar.zip (17.3K) in the Hobbes archive: util/font.
 
-**Extended Character Map**
+**Extended Character Map (DBCSMAP)**
 
 "Extended Character Map for OS/2 is a character map program that is designed to support characters from both single- and multi-byte encodings. It supports both Unicode (Plane 0) text, plus a number of specific East Asian codepages, in addition to the current system codepage."
 
@@ -120,9 +120,7 @@ Go to the [dwdiff website](https://os.ghalkes.nl/dwdiff.html) for downloads for 
 
 **GDIFF — Compute differences between two files.**
 
-"GDIFF is an OS/2 program that will compute differences between 2 files, and save the results to a "GDIFF formatted" difference file. GDIFF can also "undifference" a new file, given an "original" file and a GDIFF formatted difference file.
-
-GDIFF will work on any type of file, it is NOT limited to text files."
+"GDIFF is an OS/2 program that will compute differences between 2 files, and save the results to a "GDIFF formatted" difference file. GDIFF can also "undifference" a new file, given an "original" file and a GDIFF formatted difference file. GDIFF will work on any type of file, it is NOT limited to text files."
 
 Author: Daniel Hellerstein (1999).
 
@@ -541,7 +539,7 @@ Find xeol11.zip (17.0 KB) in the Hobbes archive: apps/wp.
 
 Note: Installing the Windows version will install McAfee Safe Connect and McAfee Security Scan Plus.
 
-Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2020); OS/2 port by InnoTek GmbH, Germany (2002-2004).
+Authors: [Adobe Systems Incorporated](https://www.adobe.com/) (1984-2021); OS/2 port by InnoTek GmbH, Germany (2002-2004).
 
 2001-12-28: v5.1 - Last version for OS/2.
 
@@ -581,9 +579,9 @@ Find jlist01.zip (185.2 KB) in the Hobbes archive: util/convert.
 
 "**Lucide** is a plugin-based document viewer with support for various file formats, primarily, Adobe's Portable Document Format (PDF). It provides a SOM-based plugin architecture which allows third-party developers to easily add plugins to support additional file formats."
 
-Authors: Eugene Romanenko, Russia (2006-2007), Dmitry A. Kuminov, Russia (2010-2011), Netlabs et al. (2016-2019).
+Authors: Eugene Romanenko, Russia (2006-2007), Dmitry A. Kuminov, Russia (2010-2011), Netlabs et al. (2016-2020). Program in English, French, Italian, German, Spanish, Dutch, Swedish, Danish, Polish, Russian, Czech & Chinese (Taiwan). Docs in English, French, Italian, German, Spanish, Dutch & Czech. Installer in English, French, German, Spanish, Dutch & Swedish.
 
-2019-05-08: v1.5.1 beta 1. Free under CDDL and LGPL 2.1 licenses.
+2020-06-20: v1.5.1 beta 1. Free under CDDL and LGPL 2.1 licenses.
 
 Go to the [TRAC project page](http://trac.netlabs.org/lucide/) to view source code online or report bugs.
 

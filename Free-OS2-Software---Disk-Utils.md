@@ -188,14 +188,6 @@ Find wcdcopy_cr201.zip (501.0K) in the Hobbes archive: apps/mmedia/cd/grabber.
 
 ***
 
-**Defraggers**
-
-***
-
-**Disk Compression**
-
-***
-
 **Disk Editors**
 
 **PMDISK — Binary file and disk editor.**
@@ -794,10 +786,6 @@ Author: [Alexander Taylor](http://www.altsan.org/) (2006-2007).
 2007-03-17: v0.5.1. Free under 'Modified' BSD License.
 
 Find rxlvm_051.zip (70.2K) in the Hobbes archive: dev/rexx.
-
-***
-
-**HD and CD Identity**
 
 ***
 

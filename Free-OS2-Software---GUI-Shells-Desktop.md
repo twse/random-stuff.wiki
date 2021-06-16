@@ -90,7 +90,7 @@ Find prcr.zip (11.5K) in the Hobbes archive: util/wps.
 
 "Run is a simple program launcher simliar to the Windows run dialog. It will store the last 10 commands you ran. It is set up to open a file with the default association or to run a program if a program is passed. If the browsers are entered, it will also launch your browser and try to connect to a URL if HTTP, WWW or FTP are the first four characters entered."
 
-Package contains REXX source code. It cannot visit websites with the secure protocol, HTTPS.
+Package contains REXX source code.
 
 Author: John Pedone (2000).
 
@@ -126,11 +126,13 @@ Find SetPriority_1-03.zip (379.7 KB) with source code in the Hobbes archive: uti
 
 "This software is a task switcher application for OS/2 and eCS, which includes an enhanced replacement for the standard Alt-Tab switcher and a feature-rich task bar. The program is implemented as both a standalone application and as a widget for XWorkplace."
 
-Authors: Andrei Los (1997-2009); maintained by Andy Willis, Gregg Young (2010-2018).
+Program in English, German, Spanish, Polish, Russian & Czech. Docs in English & Spanish. Installer in English.
 
-2018-02-01: v2.90.0. Free under GPL 2.0 license.
+Authors: Andrei Los (1997-2009); maintained by Andy Willis, Gregg Young (2010-2020).
 
-Find lSwitcher-2-90-0-0.zip (310.4 KB) as a WarpIN installer in the Hobbes archive: util/wps.
+2020-10-15: v2.9.2. Free under GPL 2.0 license.
+
+Available in the Netlabs FTP server.
 
 **MicroLearn Switcher**
 
@@ -162,7 +164,7 @@ Find swmst094.zip (14.1K) in the Hobbes archive: apps/misc.
 
 **Text-Based Shells**
 
-**ATSHELL — a simple and flexible RUNWORKPLACE replacement.**
+**AT Desktop Shell — a simple and flexible `RUNWORKPLACE` replacement.**
 
 "The AT Desktop Shell (ATSHELL) is a simple RUNWORKPLACE replacement. It allows an arbitrary executable to be run as the desktop program (in place of the Workplace Shell). When this program exits, the ATSHELL dialog (re)appears - allowing you to restart the desktop program, configure a new program, open a command prompt, or shut down the system.
 
@@ -177,7 +179,7 @@ Downloads available in the Hobbes archive in util/system
 * Auf Deutsch - atshell_05_de.zip (67.5 KB)
 * Source code - atshell_05_src.zip (42.9 KB)
 
-**TShell**
+**TShell — Text-only OS/2 shell**
 
 "TSHELL is a text-based, protected-mode shell for OS/2 2.x. Remember OS/2 1.0? TSHELL makes OS/2 2.X look something like OS/2 1.0.
 
@@ -229,7 +231,7 @@ Find addico11.zip (5.1K) in the Hobbes archive: util/wps.
 
 **Archive**
 
-"After an OS/2 archive has occured automatically turns archiving off. If you wish it will ensure that archiving occurs every 'x' days. You can also easily turn archive on. Handles Warp 3 & 4 differences. Never lose all your good archives again due to booting problem (or forget to generate an up to date archive)."
+"After an OS/2 archive has occurred automatically turns archiving off. If you wish it will ensure that archiving occurs every 'x' days. You can also easily turn archive on. Handles Warp 3 & 4 differences. Never lose all your good archives again due to booting problem (or forget to generate an up to date archive)."
 
 Author: [Dennis Bareis](https://www.dennisbareis.com/), Australia (1997-1999).
 
@@ -415,7 +417,7 @@ Find this utility in the IBM FTP server.
 
 **HB Object Inspector**
 
-"This is a free clone of Object Inspector, one of the most appreciated parts of Stardock's Object Desktop. "
+"This is a free clone of Object Inspector, one of the most appreciated parts of Stardock's Object Desktop."
 
 Package contains REXX source code.
 
@@ -922,7 +924,7 @@ Author: [Sergio Costas Rodríguez](https://www.rastersoft.com/) / Raster Softwar
 
 1999-11-19: v1.2. Free under GPL 2.0 license.
 
-Go to the WarpGlobe website, [in English](https://www.rastersoft.com/programas/globe.html) / [en Español](https://www.rastersoft.com/programas/globe_es.html) for version history, source code and download links. The download is also available in the Hobbes archive.
+Go to the WarpGlobe website, [in English](https://www.rastersoft.com/programas/globe.html) / [en Español](https://www.rastersoft.com/programas/globe_es.html) for a screenshot taken from the Spanish version of OS/2 WARP 4.5, version history, source code and download links. The download is also available in the Hobbes archive.
 
 **WPS Class Manager**
 
@@ -1034,3 +1036,30 @@ Downloads available as WarpIN installers in the Hobbes archive in apps/wps/xwork
 * En Español - (Versión completo) xwp-1-0-13-full-es.exe (2.5MB) or (Versión estándar) xwp-1-0-13-lite-es.exe (2.1MB)
 * In Nederlands - (Fullversie) xwp-1-0-13-full-nl.exe (2.6MB) or (Standardversie) xwp-1-0-13-lite-nl.exe (2.2MB)
 * 日本語 - (Full version) xwp-1-0-13-full-ja.exe (2.5MB) or (Lite version) xwp-1-0-13-lite-ja.exe (2.2MB)
+
+***
+
+**Virtual Desktop**
+
+**PageMage**
+
+"PageMage is a virtual desktop utility for OS/2. Essentially, it allows the user to work on several desktops at once."
+
+Author: Carlos Ugarte (1995).
+
+1995-07-22: v0.36.
+
+Find pgmg036.zip (59.3K) in the Hobbes archive: util/wps.
+
+**PMVDesk**
+
+"PMVDesk is a Virtual Desktop utility for the OS/2 2.x Workplace Shell. When you start the program you will see a 9 button grid. Each button represents a screen (of your current videoadapter resolution). The current screen is marked with an "X".
+
+When you press one of the buttons (move the cursor over it and click mouse button 1) you move to that virtual location. (In this version you can not see your open windows in the PMVDesk application, ...but just wait for the future versions). Your Workplace Shell Desktop (icons) will always be visible. This way you can easily get hold of those objects (where ever you are)."
+
+Author: Carrick von Schoultz, Finland (1994).
+
+1994-01-05: v0.25.
+
+Find pmvd025.zip (21.8K) in the Hobbes archive: util/wps.
+

@@ -18,11 +18,11 @@ Find pmde24.zip (45.3K) in the Hobbes archive: util/disk.
 
 "Dired is a directory editor modelled after Dired Mode of GNU Emacs, but targetted for non-emacs users, designed for the UNIX environment."
 
-Authors: [Michael Sperber](http://www.deinprogramm.de/sperber/index.html), Germany (1992); originally by Stanley G. Kugell and Mike Lijewski (1974); OS/2 port by Kai-Uwe Romell, Germany (1992).
+Authors: [Michael Sperber](https://www.deinprogramm.de/sperber/index.html), Germany (1992); originally by Stanley G. Kugell and Mike Lijewski (1974); OS/2 port by Kai-Uwe Romell, Germany (1992).
 
 1992-11-03: v1.8 - Last version for OS/2.
 
-Go to the [Dired website](http://www.deinprogramm.de/sperber/software/dired/) for changes in other versions.
+Go to the [Dired website](https://www.deinprogramm.de/sperber/software/dired/) for changes in other versions.
 
 ***
 

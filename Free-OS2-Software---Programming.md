@@ -121,7 +121,7 @@ Authors: Guido van Rossum, Python Software Foundation et al. (1991-2025); EMX an
 
 2013-05-15: v2.7.5 - Last version for OS/2.
 
-Go to the [Python website](https://www.python.org/) for compiled versions for other OSes, wiki, issues, source code and more.
+Go to the [Python website](https://www.python.org/) for compiled versions for other OSes, wiki, bug tracker, source code and more.
 
 ### REXX
 ## Checkfunc — Mini-parser that finds all the variables and function calls in a program.
