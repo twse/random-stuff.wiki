@@ -28,15 +28,33 @@ Go to the [Yanoff website](http://yanoff.sourceforge.net/yanoff/yanoff.html) for
 
 **Other Comm Progs**
 
+**DirectLink — Palm program.**
+
+"DirectLink was motivated by an obvious omission from the Prefs panel for setting up a PPP connection directly through a serial cable without a modem, which for development of network apps will come in very handy since you don't need to be on the phone all day."
+
+Author: Mark Komosa / VitalLink PDA Software (1997).
+
+1997-09-11: v1.1.
+
+Available in the PDA Software Library as prc (4.47K) or zip (4.61K).
+
 **JTelnet — A telnet client for EPOC.**
 
 JTelnet is a simple telnet client, suitable for any EPOC device designed to be compatible with the Psion Series 5.
 
-Author: [John H. McAleely](https://mcaleely.com/jh) (1998-2003).
+Author: [John H. McAleely](https://mcaleely.com/jh/) (1998-2003).
 
 2003-01-26: v1.1.
 
 Download this program and source code from [here](https://mcaleely.com/freeware/JTelnet/).
+
+**Palmscape — Palm program.**
+
+Author: Kazuho Oku, Japan (1997).
+
+1997-09-14: v4.1.
+
+Available in the PDA Software Library as prc (68.8K) or zip (38.4K).
 
 **PalmTerm**
 
@@ -52,52 +70,44 @@ Author: Dale Gass (1997).
 
 Available in the Hand Held Organizer Toolkit as pilotterm.zip (7K).
 
-**PilotOTP — Compute S/KEY and other RFC1938 OTP one time passwords.**
+**Pilot VT100 — Terminal emulator for Palm.**
 
-"This program may be of use to you if you have UNIX servers (or similar machines) that use "OTP" one-time-paswords, or if you use the "S/KEY" system."
+Pilot VT100 is a simple terminal emulator for the 3Com / USR Pilot PDA. It uses a very small fixed-sized font (3×5 character cells) and provides a 40×25 character screen. Buttons for escape (ESC) and control (CTL) allow the use of escape (ascii 27) and control a-z (ascii 1-27). To use control characters, tap the CTL button and write a lower-case letter.
 
-Author: Kenneth Albanowski (1997).
+Authors: Brian J. Swetland, maintained by [Vassilii Khachaturov](https://www.tarunz.org/~vassilii/) (1997-1999).
 
-1997-04-03: v1.7.
+1999-08-14: v1.0.
 
-Available in the Hand Held Organizer Toolkit as pilototp.zip (17.5K).
+Go to the [Pilot VT100 website](https://vt100.tarunz.org/), for downloads, screenshots and changes.
 
-**pilOTP — Compute S/KEY and other RFC1938 OTP one time passwords.**
+**pssh — SSH 2 for Palm OS 5.**
 
-"Welcome to pilOTP, a one-time password (OTP) generator for the U.S. Robotics Pilot. With pilOTP and your Pilot, you'll never again be caught logging into your computer remotely without having a OTP on hand. Say goodbye to pre-printed lists of one-time passwords."
+**pssh** is a free, open-source SSH 2 client for Palm OS 5.
 
-Author: John Valdes (1996).
+**Features**
+* SSH 2 protocol using 3DES or AES-128 ciphers
+* Fast authentication and encryption using ARM-native code
+* Support for public-key authentication and host key verification
+* High quality VT100/VT220/xterm terminal emulator
+* Up to 80×53 character display on 320×320 screen
+* Support for large screens with virtual Graffiti areas
+* Customizable font colors and sizes
+* Full-size on-screen keyboard
+* Palm 5-Way Navigator acts as CTRL/ESC and arrow keys
+* Thumb wheel press acts as CTRL/ESC key
 
-1996-06-10: v1.0.
+Author: Greg Parker (2004-2005).
 
-Available in the Hand Held Organizer Toolkit as pilotp.zip (16.7K).
+2005-06-23: Unnumbered release. Free under 'Simplified' BSD License.
+
+Go to the [pssh website](http://www.sealiesoftware.com/pssh/) for screenshots, downloads, documentation, mailing lists and third-party software credits.
 
 **SimpleTerm — Simple terminal program for Palm.**
 
-"SimpleTerm is an experimental terminal program for the USR Pilot. It doesn't do an terminal emulation, but does allow you to use AT commands to connect to remote computer systems via a modem. I have used SmpleTerm to log in to networks with both dial-back and dial-thru. Reading mail is a bit of a challenge, but can be done - as can surfing the web!"
+"SimpleTerm is an experimental terminal program for the USR Pilot. It doesn't do a terminal emulation, but does allow you to use AT commands to connect to remote computer systems via a modem. I have used SimpleTerm to log in to networks with both dial-back and dial-thru. Reading mail is a bit of a challenge, but can be done - as can surfing the web!"
 
 Author: Iain Barclay (1996).
 
 1996-07-11: v4.0.
 
 Available in the Hand Held Organizer Toolkit as simpleterm.zip (7K).
-
-***
-
-**DirectLink — Palm program.**
-
-"DirectLink was motivated by an obvious omission from the Prefs panel for setting up a PPP connection directly through a serial cable without a modem, which for development of network apps will come in very handy since you don't need to be on the phone all day."
-
-Author: Mark Komosa / VitalLink PDA Software (1997).
-
-1997-09-11: v1.1.
-
-Available in the PDA Software Library as prc (4.47K) or zip (4.61K).
-
-**Palmscape — Palm program.**
-
-Author: Kazuho Oku, Japan (1997).
-
-1997-09-14: v4.1.
-
-Available in the PDA Software Library as prc (68.8K) or zip (38.4K).
