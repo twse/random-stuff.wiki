@@ -617,7 +617,7 @@ Author: Martin Erzberger / Softwired Inc., Switzerland (1989-1993).
 
 1993-01-05: v2.02.
 
-Find imshow.zip (85.2K) with source code in the Hobbes archive: apps/graphics/viewer.
+Find imshow.zip (85.2K) in the Hobbes archive: apps/graphics/viewer.
 
 ## INFO2BMP — Convert Amiga icons to OS/2 format.
 "This is a tool to assist you in converting icons from Amiga to OS/2. Amiga has all kinds of strange icon sizes, so this program converts .info files to OS/2 bitmaps. You can then use the icon editor to load the bitmaps and, through cut and paste, create OS/2 icons.
