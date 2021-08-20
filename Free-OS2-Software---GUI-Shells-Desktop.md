@@ -257,7 +257,7 @@ Find assoed212.zip (310.6K) in the Hobbes archive: util/system.
 
 Package contains docs in English & Japanese.
 
-Author: [Shinji Takasugi](http://www.sf.airnet.ne.jp/~ts), Japan (1995).
+Author: [Shinji Takasugi](http://www.sf.airnet.ne.jp/~ts/), Japan (1995).
 
 1995-09-15: v2.3.
 
@@ -599,13 +599,13 @@ Find nocad.zip (23.5K) in the Hobbes archive: util/system.
 
 Each function can be individually enabled, so you can use only the functions you want to. NPS WPS Enhancer hides its window when it starts. Use the Window List to bring up its settings notebook."
 
-Author: [Shinji Takasugi](http://www.sf.airnet.ne.jp/~ts), Japan (1996).
+Package contains source code.
+
+Author: [Shinji Takasugi](http://www.sf.airnet.ne.jp/~ts/), Japan (1996).
 
 1996-11-08: v1.82.
 
-Find npswp182.zip (99K) in the Hobbes archive: util/wps.
-
-Go to the [NPS WPS Enhancer home page](http://www.sf.airnet.ne.jp/~ts/npswps/index.html) to get the same downloads, an LHA package and function reference.
+Find npswp182.zip (99K) in the Hobbes archive: util/wps. Go to the [NPS WPS Enhancer home page](http://www.sf.airnet.ne.jp/~ts/npswps/index.html) to get the same download with the LHA package in Japanese and function reference.
 
 **oo — Work with any WPS object from a prompt or script.**
 

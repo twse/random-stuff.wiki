@@ -727,7 +727,7 @@ Authors: [Vladi Belperchinov-Shabanski](http://cade.datamax.bg/), Bulgaria (1999
 
 2009-11-01: v4.02 - Last version for OS/2. Free under GPL 2.0 license.
 
-Go to the [QVV website](http://cade.datamax.bg/qvv) for downloads and screenshots.
+Go to the [QVV website](http://cade.datamax.bg/qvv/) for downloads and screenshots under Linux.
 
 ## RXMMIO.DLL — convert image files.
 "RXMMIO.DLL is a REXX DLL to manipulate image files using the OS/2 or eComStation Multimedia I/O Procedures included with the operating system. Functions to get image information, converting between various image file formats and merging single images into one multipage image file are provided. In addition, a number of basic non MM/2 related image processing functions are included for grayscale conversion, brightness manipulation, image trimming, image sizing, image zooming and RLE24 to no compression conversion."
@@ -833,7 +833,7 @@ Authors: Original GIMP by Spencer Kimball and Peter Mattis (1995-1998); maintain
 
 2005-06-27: v2.2.8 - Last version for OS/2. Free under GPL 3.0 license.
 
-Go to the [GIMP website](https://www.gimp.org) for downloads for other OSes, tutorials, wiki, data sets, mailing lists, and more. Use the GitLab repository hosted by GNOME to report bugs or suggest new features.
+Go to the [GIMP website](https://www.gimp.org/) for downloads for other OSes, tutorials, wiki, data sets, mailing lists, and more. Use the GitLab repository hosted by GNOME to report bugs or suggest new features.
 
 ## Knotter — Interactive designer for Celtic knots.
 Knotter is a free and open source customizable interlace designer. 

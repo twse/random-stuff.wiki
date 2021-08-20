@@ -44,7 +44,7 @@ Find eabr031.zip (65.3K) in the Hobbes archive: util/disk.
 
 "Sets the date/time of a file. Very simple. Does not take wildcards. Supports long filenames. No beeps, pauses, etc. Includes source code."
 
-Author: [Stéphane Charette](http://charette.no-ip.com:81/main_apps.html) (2001).
+Author: [Stéphane Charette](http://charette.no-ip.com:81/), Canada (2001).
 
 2001-07-04: Unnumbered release.
 
@@ -619,3 +619,11 @@ Author: [Sergey Posokhov](http://www.r-5.org/books/computers/), Russia (1999-201
 2013-09-16: v1.8.
 
 Find names-v18.zip (45.7K) in the Hobbes archive: util/disk.
+
+**REXX Diskette File Fixer — Fix files which have bad sectors.**
+
+Author: Radim Kolář, Czech Republic (1997).
+
+1997-03-12: v1.0.
+
+Find fixfile.zip (2.3K) in the Hobbes archive: util/disk.
