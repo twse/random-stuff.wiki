@@ -516,9 +516,9 @@ Find bisync_1-20.zip (58.7K) in the Hobbes archive: util/file.
 
 The main purpose of this program is to store the whole copy of important data on the spare hard drive or partition for fast restoring in case of damaging the main media. You can store the whole copy of your system bootable partition and in the emergency cases just select the spare disk as bootable."
 
-Author: Stepan Kazakov, Russia (2001-2002).
+Author: Stepan Kazakov, Russia (2001-2003).
 
-2002-08-04: v0.1.4.
+2003-10-11: v0.16z.
 
 Find dsync014.zip (29.2K) in the Hobbes archive: util/backup.
 

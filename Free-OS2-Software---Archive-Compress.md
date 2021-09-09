@@ -156,11 +156,13 @@ Find fileup01.zip (112.2K) in the Hobbes archive: util/backup.
 
 **luckyBackup**
 
-Authors: Loukas Avgeriou, Greece (2007-2017); OS/2 port by Elbert Pol, Netherlands (2014).
+Authors: Loukas Avgeriou, Greece (2007-2018); OS/2 port by Elbert Pol, Netherlands (2014).
 
-2014-10-27: v0.4.8 - Last version for OS/2. Free under GPL 3.0 license.
+2017-10-19: v0.4.9 - Last version for OS/2. Free under GPL 3.0 license.
 
 Find this utility in the Netlabs FTP server.
+
+Go to the [luckyBackup homepage](http://luckybackup.sourceforge.net/) for compilations for other OSes, screenshots under Linux, version history, and more.
 
 **RxBMW (REXX Backup My Way)**
 
@@ -317,11 +319,11 @@ Find clear10e.zip (54.4K) in the Hobbes archive: util/archiver.
 
 Package contains docs in English & German.
 
-Author: Lothar Söns, Germany (2017-2019).
+Author: Lothar Söns, Germany (2017-2021).
 
-2019-10-24: v1.08.
+2021-08-24: v1.21.
 
-Find lszipwiz-1.08.zip (402.4K) in the Hobbes archive: util/archiver.
+Find lszipwiz-1.21.zip (402.4K) in the Hobbes archive: util/archiver.
 
 **NELite — Experimental NE file repacker.**
 
