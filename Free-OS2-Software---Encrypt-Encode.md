@@ -10,18 +10,6 @@ Author: Richard Curry (1994).
 
 Find os2md6.zip (29.3K) in the Hobbes archive: util/archiver.
 
-**REXX_MD5**
-
-"REXX_MD5 contains several OS/2 REXX tools that allow you to compute the MD4 and MD5 digests of any string."
-
-Package contains Fortran source code.
-
-Author: Daniel Hellerstein (2000).
-
-2000-04-10: Unnumbered release.
-
-Find rexx_md5.zip (107.9K) in the Hobbes archive: dev/rexx.
-
 **TNEF — Decode Microsoft's Transport Neutral Encapsulation Format.**
 
 "TNEF is a program for unpacking MIME attachments of type "application/ms-tnef". This is a Microsoft only attachment.

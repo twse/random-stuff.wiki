@@ -228,6 +228,18 @@ Author: Colin Vernon, UK (1996).
 
 Find pmuue114.zip (63.4K) in the Hobbes archive: util/archiver.
 
+**REXX_MD5**
+
+"REXX_MD5 contains several OS/2 REXX tools that allow you to compute the MD4 and MD5 digests of any string."
+
+Package contains Fortran source code.
+
+Author: Daniel Hellerstein (2000).
+
+2000-04-10: Unnumbered release.
+
+Find rexx_md5.zip (107.9K) in the Hobbes archive: dev/rexx.
+
 **ValidateItNow**
 
 ValidateItNow is a file validater which allows you to do CRC checking on a set of files.
