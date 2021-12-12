@@ -1,4 +1,4 @@
-### Astro Info
+## Astro Info
 "Astro Info is an open-source astronomical ephemeris/almanac for PalmOS. It displays some basic information useful to star gazers, such as rise, trans and set times, coordinates, magnitude and phase information for Sun, Moon, the other 8 planets and stars. It also features a rotatable and zoomable map."
 
 Requirements: Astro Info requires at least PalmOS 3.0. It also works with PalmOS 5.0. The latest version also supports high-resolution displays of PalmOS 5 devices.
@@ -11,7 +11,7 @@ Authors: Peter Enzerink, Michael Heinz, Jochen Hoenicke, Alexander R. Pruss (200
 
 SourceForge project name: astroinfo.
 
-### Open 2sky
+## Open 2sky
 2Sky is a complete user-friendly commercial astronomy planetarium application for the PalmOS platform. Features include: stars, deep sky objects, planets, comets, asteroids, moons of Jupiter, meteor radiants.
 
 Authors: Alexander R. Pruss (2010); originally by Kevin S. Polk (1998-2005).
