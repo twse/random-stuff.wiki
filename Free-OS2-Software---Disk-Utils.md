@@ -705,7 +705,7 @@ Authors: Tim Francis and Mark D. Leitch for IBM (1994-1998).
 
 1998-04-13: v2.11. Free under IBM EWS license.
 
-Find tvfs211.exe in the Hobbes archive or as a zipped archive in the IBM FTP server.
+Find tvfs211.exe in the Hobbes archive or as a zipped archive in IBM's FTP server.
 
 **USBMOUNTD**
 
@@ -721,7 +721,7 @@ Find usbmountd.zip (72.7K) in the Hobbes archive: util/disk.
 
 **USB Resource Manager — Driver/program to manage USB resources.**
 
-This (beta test) matched set of USBCALLS.DLL and USBRESMG.SYS supports application run-time dynaimc linking as well as load-time dynamic linking.
+This (beta test) matched set of USBCALLS.DLL and USBRESMG.SYS supports application run-time dynamic linking as well as load-time dynamic linking.
 
 Author: [Wim Brul](https://home.hccnet.nl/w.m.brul), Netherlands (2017).
 

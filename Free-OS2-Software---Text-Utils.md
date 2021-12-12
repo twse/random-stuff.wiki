@@ -186,7 +186,7 @@ Authors: Erik Ridderby, Sweden (2012); OS/2 port by Elbert Pol, Netherlands (201
 
 2012-02-19: v0.2.0. Free under GPL 3.0 license.
 
-Available in the Netlabs FTP server.
+Available in Netlabs' FTP server.
 
 **cols — Simple text filter to format text files in columns.**
 
@@ -585,7 +585,7 @@ Authors: Eugene Romanenko, Russia (2006-2007), Dmitry A. Kuminov, Russia (2010-2
 
 Go to the [TRAC project page](http://trac.netlabs.org/lucide/) to view source code online or report bugs.
 
-Find this utility in the Netlabs FTP server. Multilanguage support is distributed as WarpIN installers:
+Find this utility in Netlabs' FTP server. Multilanguage support is distributed as WarpIN installers:
 * V Čeština - lucide_cz.wpi (8.06K)
 * På Dansk - lucide_da.wpi (4.66K)
 * Auf Deutsch - lucide_de.wpi (7.96K)
@@ -622,4 +622,4 @@ Author: Raphaël Vanney, France (1995).
 
 1995-06-01: v1.01.
 
-Find txtvw101.zip (12.6 KB) in the Hobbes archive: apps/comm/bbs/util.
+Find txtvw101.zip (12.6K) in the Hobbes archive: apps/comm/bbs/util.

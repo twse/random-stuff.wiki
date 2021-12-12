@@ -74,7 +74,7 @@ Authors: Peter Jespersen, Denmark (2010-2012); OS/2 port by Elbert Pol, Netherla
 
 2012-12-23: v0.2.3. Free under GPL 3.0 license.
 
-Find this utility in the Netlabs FTP server.
+Find this utility in Netlabs' FTP server.
 
 **rxImgSize**
 
@@ -114,4 +114,4 @@ Authors: Artem Galichkin, Russia (2007-2013); OS/2 port by Elbert Pol, Netherlan
 
 2010-05-16: v0.10. Free under GPL 2.0 license.
 
-Available in the Netlabs FTP server.
+Available in Netlabs' FTP server.

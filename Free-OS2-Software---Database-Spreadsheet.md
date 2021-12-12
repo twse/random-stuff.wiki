@@ -2,7 +2,7 @@
 
 **Account Manager**
 
-"Account Manager is a smple program to store multiple account/password.
+"Account Manager is a simple program to store multiple account/password.
 
 It will be useful, I hope so, to all people that, as me, have a lot of e-mail accounts, access to bbs and other userid/password."
 

@@ -413,7 +413,7 @@ Author: Dan Campbell for IBM (1993).
 
 1993-06-23: v1.4. Free under IBM EWS license.
 
-Find this utility in the IBM FTP server.
+Find this utility in IBM's FTP server.
 
 **HB Object Inspector**
 
@@ -523,7 +523,7 @@ Authors: Brent Gross; originally written by Chris Meadowcroft for IBM (1990-1993
 
 1993-07-07: v2.24. Free under IBM EWS license.
 
-Find this utility in the IBM FTP server.
+Find this utility in IBM's FTP server.
 
 **Minall — Minimize all windows on the desktop.**
 
