@@ -884,16 +884,6 @@ Author: Shawn McAlhany (1992).
 
 Find ultimate.zip (30K) in the Hobbes archive: util/wps.
 
-**UniMaint — Workplace Shell maintenance and application uninstaller.**
-
-"UniMaint is a Presentation Manager-based application which is a utility for the maintenance of the various OS/2 INI Files, a maintenance program for Extended Attributes, a Desktop Save and Restore utility, will allow for the display and setting of all WPS Settings and will Uninstall any OS/2 Application."
-
-Author: [Jim Read](http://www.jaread.net/) (1995-2011).
-
-2011-05-06: v5.10.32.
-
-Download this utility from the author's website.
-
 **VClassed — WPS class editor.**
 
 "VClassed allows you to simply and quickly register or deregister classes and to create new objects from registered classes. The interface is PM and is quite clear so no help is provided in the program."
