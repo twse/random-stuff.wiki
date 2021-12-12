@@ -723,11 +723,11 @@ Authors: Darío Ignacio Aguilera, Spain (2010-2015); OS/2 port by Salvador Parra
 Find qiviewer040-os2.zip (418.2K) in the Hobbes archive: apps/graphics/viewer.
 
 ## QVV — Qt image viewer.
-Authors: [Vladi Belperchinov-Shabanski](http://cade.datamax.bg/), Bulgaria (1999-2021); OS/2 port by Salvador Parra Camacho, Spain (2011).
+Authors: [Vladi Belperchinov-Shabanski](http://cade.noxrun.com/), Bulgaria (1999-2021); OS/2 port by Salvador Parra Camacho, Spain (2011).
 
 2009-11-01: v4.02 - Last version for OS/2. Free under GPL 2.0 license.
 
-Go to the [QVV website](http://cade.datamax.bg/qvv/) for downloads and screenshots under Linux.
+Go to the [QVV website](http://cade.noxrun.com/projects/qvv/) for downloads and screenshots under Linux.
 
 ## RXMMIO.DLL — convert image files.
 "RXMMIO.DLL is a REXX DLL to manipulate image files using the OS/2 or eComStation Multimedia I/O Procedures included with the operating system. Functions to get image information, converting between various image file formats and merging single images into one multipage image file are provided. In addition, a number of basic non MM/2 related image processing functions are included for grayscale conversion, brightness manipulation, image trimming, image sizing, image zooming and RLE24 to no compression conversion."
