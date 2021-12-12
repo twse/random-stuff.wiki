@@ -132,7 +132,7 @@ Authors: Andrei Los (1997-2009); maintained by Andy Willis, Gregg Young (2010-20
 
 2020-10-15: v2.9.2. Free under GPL 2.0 license.
 
-Available in the Netlabs FTP server.
+Available in Netlabs' FTP server.
 
 **MicroLearn Switcher**
 
@@ -299,7 +299,7 @@ Authors: Peter Garner, Eric Norman, Jack Troughton, Matthew Wagner et al. (1997-
 
 2000-10-17: v1.40.1.
 
-Find this utility in the Netlabs FTP server.
+Find this utility in Netlabs' FTP server.
 
 **Change Controls**
 
@@ -991,7 +991,7 @@ Author: Chris Wohlgemuth, Germany (2001-2008).
 
 2008-03-24: v0.6.1α3. Free under GPL 2.0 license.
 
-Find this utility in the Netlabs FTP server.
+Find this utility in Netlabs' FTP server.
 
 **WPTOOLS — Tool to repair the OS/2 INI files.**
 

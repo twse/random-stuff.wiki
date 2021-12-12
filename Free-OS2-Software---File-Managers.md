@@ -64,7 +64,7 @@ Authors: Mark Kimes (1993-1998); maintained by Gregg Young; Steven H. Levine (19
 
 2015-10-12: v3.24. Free under GPL 2.0 license.
 
-Find this utility in the Netlabs FTP server.
+Find this utility in Netlabs' FTP server.
 
 **K File Wizard**
 
@@ -86,7 +86,7 @@ Authors: Leif-Erik Larsen, Norway (1996-2007); maintained by Andreas Buchinger, 
 
 2017-01-24: v1.07.04. Free under GPL 3.0 license.
 
-Find this utility in the Netlabs FTP server.
+Find this utility in Netlabs' FTP server.
 
 ## Midnight Commander
 "GNU Midnight Commander is a visual file manager. It's a feature rich full-screen text mode application that allows you to copy, move and delete files and whole directory trees, search for files and run commands in the subshell. Internal viewer and editor are included.

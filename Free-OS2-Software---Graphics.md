@@ -6,7 +6,7 @@ Authors: Emil Beli, Romania (2010); OS/2 port by Elbert Pol, Netherlands (2011).
 
 2010-04-22: v1.2 r1. Free under GPL 2.0 license.
 
-Find this utility in the Netlabs FTP server.
+Find this utility in Netlabs' FTP server.
 
 ## Cameraderie — Extract data from cameras.
 "Cameraderie makes it easy to organize your photos while they're still on your camera and fresh in your mind. Thanks to its Groups feature, renaming a photo and saving it into a directory with similar pictures requires little more than the click of a button.

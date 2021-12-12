@@ -102,7 +102,7 @@ Find wexp060z.zip (58.6K) in the Hobbes archive: util/archiver.
 
 Author: Herwig Bauernfeind, Austria (2006-2010).
 
-2010-06-19: v1.1.l0. Available in the Netlabs FTP server.
+2010-06-19: v1.1.l0. Available in Netlabs' FTP server.
 
 **ZiPMe — PM ZIP shell.**
 
@@ -160,7 +160,7 @@ Authors: Loukas Avgeriou, Greece (2007-2018); OS/2 port by Elbert Pol, Netherlan
 
 2017-10-19: v0.4.9 - Last version for OS/2. Free under GPL 3.0 license.
 
-Find this utility in the Netlabs FTP server.
+Find this utility in Netlabs' FTP server.
 
 Go to the [luckyBackup homepage](http://luckybackup.sourceforge.net/) for compilations for other OSes, screenshots under Linux, version history, and more.
 

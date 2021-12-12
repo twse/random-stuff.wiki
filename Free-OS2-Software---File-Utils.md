@@ -552,6 +552,16 @@ Author: David Azarewicz (2010).
 
 Find syncdir15.zip (16.2K) in the Hobbes archive: util/file.
 
+**Synkron**
+
+"Synkron allows you to synchronize files between different folders. This can be on one single computer, with external media or other computers, as long as the file system is accessible via network. Synchronization can happen in one direction, or bidirectional, and it can be fine tuned in any ways."
+
+Authors: Matus Tomlein (2007-2014); OS/2 ports by Cornelius Bockemühl, Switzerland (2010); Elbert Pol, Netherlands (2014).
+
+2014-10-24: v1.6.8. Free under GPL 2.0 license.
+
+Find this utility in Netlabs' FTP server.
+
 ***
 
 **Testing**
@@ -596,7 +606,7 @@ Find LNameChk.zip (74.2K) in the Hobbes archive: util/disk.
 
 Authors: Dik T. Winter / CWI, Netherlands (2002); OS/2 port by John Paul Morrison, Canada (1992).
 
-1992-10-22: v2.0b3.
+1992-10-22: v2.0β3.
 
 Find macutils.zip (292.3K) in the Hobbes archive: util/archver.
 
@@ -608,7 +618,7 @@ Authors: Alexander Pilloud (2010); OS/2 port by Elbert Pol, Netherlands (2012).
 
 2010: v1.8.1.
 
-Available in the Netlabs FTP server.
+Available in Netlabs' FTP server.
 
 **Names — File names and attributes checker.**
 

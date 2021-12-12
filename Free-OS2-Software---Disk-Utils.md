@@ -771,7 +771,7 @@ Authors: Alexander Pilloud (2007-2010); OS/2 port by Elbert Pol, Netherlands (20
 
 2010-06-02: v1.0.4. Free under GPL 2.0 license.
 
-Find this utility in the Netlabs FTP server.
+Find this utility in Netlabs' FTP server.
 
 **RxLVM — REXX library for Logical Volume Manager.**
 
