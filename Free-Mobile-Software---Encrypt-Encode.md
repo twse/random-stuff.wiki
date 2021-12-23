@@ -1,5 +1,5 @@
-﻿### Encryption
-## CCrypt
+﻿## Encryption
+### CCrypt
 "CCrypt is a simple encryption program for a Palm OS device."
 
 Author: [Mike McCollister](https://mikemccollister.com/palm/index.htm) (2006).
@@ -8,8 +8,8 @@ Author: [Mike McCollister](https://mikemccollister.com/palm/index.htm) (2006).
 
 Download the program as either zipped archive (source code and program) or prc from the author's website.
 
-### Password / Passphrase Generators
-## PilotOTP — Compute S/KEY and other RFC1938 OTP one time passwords.
+## Password / Passphrase Generators
+### PilotOTP — Compute S/KEY and other RFC1938 OTP one time passwords.
 "This program may be of use to you if you have UNIX servers (or similar machines) that use "OTP" one-time-passwords, or if you use the "S/KEY" system."
 
 Author: Kenneth Albanowski (1997).
@@ -18,7 +18,7 @@ Author: Kenneth Albanowski (1997).
 
 Available in the Hand Held Organizer Toolkit as pilototp.zip (17.5K).
 
-## pilOTP — Compute S/KEY and other RFC1938 OTP one time passwords.
+### pilOTP — Compute S/KEY and other RFC1938 OTP one time passwords.
 "Welcome to pilOTP, a one-time password (OTP) generator for the U.S. Robotics Pilot. With pilOTP and your Pilot, you'll never again be caught logging into your computer remotely without having a OTP on hand. Say goodbye to pre-printed lists of one-time passwords."
 
 Author: John Valdes (1996).
