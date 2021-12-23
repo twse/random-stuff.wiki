@@ -1,7 +1,5 @@
-**Keyboard Utilities**
-
-**HPLED — Utility for HP SK-2505 multimedia keyboards.**
-
+### Keyboard Utilities
+## HPLED — Utility for HP SK-2505 multimedia keyboards.
 "HPLED is a small tool for "HP SK-2505" multimedia keyboards. It can turn on/off "messages" LED and lock keyboard."
 
 Package contains C source code.
@@ -12,9 +10,8 @@ Author: Alex Samorukov, Russia (2003).
 
 Find hpled.zip (17.9K) in the Hobbes archive: util/keyboard.
 
-**JShifter — Shifts Num, Caps and Scroll Locks.**
-
-"Shifts the state of Num Lock to on (at boot up) in OS/2 and allows user to select shifted state of Num, Caps and Scroll locks in all DOS sessions launched under OS/2."
+## JShifter — Shifts Num, Caps and Scroll Locks."
+Shifts the state of Num Lock to on (at boot up) in OS/2 and allows user to select shifted state of Num, Caps and Scroll locks in all DOS sessions launched under OS/2."
 
 Author: Jeppe Cramon for IBM Denmark (1995-1997).
 
@@ -22,8 +19,7 @@ Author: Jeppe Cramon for IBM Denmark (1995-1997).
 
 Find jshif162.zip (86K) in the Hobbes archive: util/keyboard.
 
-**Keyboard Redefiner**
-
+## Keyboard Redefiner
 "`KBDREDEF` redefines the standard 101/102 keyboard to a customizable layout. The keyboard will be redefined in the PM sessions, OS2 and DOS fullscreen and windowed sessions at the same time. In other words, the keyboard will be redefined in every session except WIN-OS/2 sessions.
 
 `KBDREDEF` runs under OS/2 Warp 3. It's possible to run under OS/2 2.x, but I didn't test it.
@@ -40,8 +36,7 @@ Author: Ferenc Pál, Hungary (1996).
 
 Find kbdredef.zip (32.5K) in the Hobbes archive: util/keyboard.
 
-**SWAPDCP — List and/or swap keys in `KEYBOARD.DCP`.**
-
+## SWAPDCP — List and/or swap keys in `KEYBOARD.DCP`.
 Package contains C source code.
 
 Author: Ned Konz (1992).
@@ -50,8 +45,7 @@ Author: Ned Konz (1992).
 
 Find swapdcp.zip (19.2K) in the Hobbes archive: util/system.
 
-**Win95Key**
-
+## Win95Key
 "This program is intended to assign actions on key pressing in OS/2 PM environment, It allows to use Windows specific keys and multimedia keyboards as well. For example, you can call **WarpCenter** menu by pressing Windows button or launch Mozilla by pressing **Ctrl-Shift-M**. The program is written in the way that allows to assign new actions easily and (for developers) to increase its functionality using plugin scheme. Starting from version 3, the **kbdfix** utility is included in the package. It allows to use keys that do not return correct scancode in OS/2 PM and cannot be used in OS/2 in standard manner (e.g. **Power** and **Sleep** buttons and some Multimedia buttons)."
 
 Package contains C source code.
@@ -62,8 +56,7 @@ Authors: Viktor Remennik, Alex Samorukov, Nikolay Kolosov, Russia (2003).
 
 Find win95key7_v309.zip (649.5K) in the Hobbes archive: util/keyboard.
 
-**Yet Another GetKey — GetKey replacement.**
-
+## Yet Another GetKey — GetKey replacement.
 The "Yet Another GetKey for REXX" package provides the additional `yaGetKey` function. It operates similar to the `SysGetKey` function from standard RexxUtil library. But the `yaGetKey` function returns a scan-code as the double-byte string if a keystroke generates the double-byte scancode.
 
 Features:
@@ -76,12 +69,8 @@ Author: VicTor Smirnoff, Russia (2015).
 
 Find yaGetKey007.zip (226.5K) in the Hobbes archive: dev/rexx.
 
-***
-
-**Mouse**
-
-**Animated Mouse Pointer**
-
+### Mouse
+## Animated Mouse Pointer
 "Welcome to the world of animated mouse pointers! This program permits you to replace or animate the entire set of OS/2 mouse pointers with pointer resources of several different formats, including OS/2 pointer files, Win* cursor files, Win* Animation files, and AniMouse resource DLL files.
 
 You can also create groups of animated pointers by collecting files or animations for the different OS/2 mouse pointers in a single directory, called an animation set directory, which can be used as a mouse pointer resource.
@@ -100,8 +89,7 @@ Authors: [Christian Langanke](http://www.clanganke.de/), Germany (1996-2008); ma
 
 Find amptr101.zip (351.4K) in the Hobbes archive: util/mouse/amptr.
 
-**Hot Scroll — Easier scrolling for busy people.**
-
+## Hot Scroll — Easier scrolling for busy people.
 "Hot Scroll does about the same thing as Microsoft IntelliMouse (and FlyWheel), Logitech FirstMouse+/MouseMan+, Mouse Systems ProAgios/ScrollMouse, Kinsington Internet Mouse, Fellowes Browser, Genius EasyScroll/NetScroll/NetMouse, and IBM ScrollPoint, but instead of using a second roller or button, it uses the mouse movement itself requiring no special hardware. Also, Hot Scroll works for both horizontal and vertical scrolling AT THE SAME TIME in all available OS/2 applications. Hot Scroll scrolls much easier than with Scroll Bars."
 
 Author: [Samuel Audet](https://nova.polymtl.ca/~guardia/), Japan (1998).

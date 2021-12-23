@@ -26,6 +26,10 @@ Author: Richard L. Walsh (2006-2015).
 
 2015-01-23: v1.1.1. Free under GPL 2.0 license.
 
+Downloads available in the Hobbes archive in apps/graphics
+* Program - ptpro111.zip (78.1K)
+* Source code - ptpro111-src.zip (104.5K)
+
 ## WebSee — Add UVC web camera support.
 Provides two mutually exclusive sets of programs for UVC compliant webcams. Use either the 640×480 set or the 320×240 set.
 
@@ -34,8 +38,6 @@ Author: [Wim Brul](https://home.hccnet.nl/w.m.brul/), Netherlands (2016).
 2016-09-28: v1.1. Free under ISC License.
 
 Go to the WebSee website, [in English](https://home.hccnet.nl/w.m.brul/uvcvideo/index.html) / [in Nederlands](https://home.hccnet.nl/w.m.brul/uvcvideo/dutch.html) to download the product or source code. The Hobbes archive has the same download.
-
-Find ptpro111.zip (78.1K) - program or ptpro111-src.zip (104.5K) - source code in the Hobbes archive: apps/graphics.
 
 ### Image Processing
 ## ANImate GIF — Script-based GIF animator.
@@ -445,6 +447,8 @@ Author: OS/2 port by Mentore Siesto, Italy (2012).
 Find plasma-gocr-0.1_os2.zip (350.8K) in the Hobbes archive: apps/graphics/scan.
 
 ## PMExif — View EXIF information in image files.
+Package contains source code.
+
 Author: Lutz Wagner, Germany (2013).
 
 2013-10-10: Unnumbered release.

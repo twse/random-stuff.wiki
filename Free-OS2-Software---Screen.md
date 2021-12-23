@@ -1,7 +1,5 @@
-**Screen Capture**
-
-**CScreenie — A cross platform screenshot tool.**
-
+### Screen Capture
+## CScreenie — A cross platform screenshot tool.
 "A screenshot utility written in c++/Qt which allows you to quickly capture the area of your screen."
 
 Keyboard shortcuts from the help screen and in the website
@@ -16,8 +14,7 @@ Authors: Ivan Poštić, Serbia (2011-2012); OS/2 port by Elbert Pol, Netherlands
 
 [CScreenie website](http://cscreenie.sourceforge.net/).
 
-**Gotcha!**
-
+## Gotcha!
 "**Gotcha!** is a small (well, not _that_ small any more) utility for OS/2 which allows to easily capture windows, window interiors, parts of the screen or the whole desktop and save them to disk or clipboard as a picture (in many image formats, depending on what MMOS/2 can do)."
 
 Other features:
@@ -30,16 +27,14 @@ Author: [Thorsten Thielen](http://www.c2226.de/), Germany (2002-2007).
 
 Find gotch178.zip (507K) in the Hobbes archive: apps/graphics/scrncapt or go to the author's website for the same download.
 
-**PM2BMP — Fast OS/2 PM window to BMP file picture grabber.**
-
+## PM2BMP — Fast OS/2 PM window to BMP file picture grabber.
 Author: [Wim Brul](https://home.hccnet.nl/w.m.brul/), Netherlands (1992).
 
 1992-11-03: v2.0.
 
 Find pm2bmp20.zip (10.3K) in the Hobbes archive: apps/graphics/scrncapt.
 
-**PM Camera/2**
-
+## PM Camera/2
 "PM Camera/2 has the ability to take screen shots of OS/2 Presentation Manager screens, screen parts or active windows. The pictures taken may be saved in OS/2 BMP (1.1), PSEG38PP, PostScript and Encapsulated PostScript file format. Additionally it may also be put into the Clipboard for use by other applications.
 
 BMP files are saved in OS/2 1.1 file format with 8, 4 or 1 bit(s) per pixel depending on the display capabilities.
@@ -54,8 +49,7 @@ Author: Jürg von Känel for IBM (1992).
 
 Find pmcam2.zip (83.5K) in the Hobbes archive: apps/graphics/scrncapt.
 
-**PMCAP — A PM Screen Capture Program.**
-
+## PMCAP — A PM Screen Capture Program.
 "PMCAP is an OS/2 Presentation Manager program that captures Presentation Manager screens. Internally, PMCAP stores these screens in a GPI bitmap format. You can save these bitmaps in the GPI bitmap format, a PostScript format (that you can later copy to a PostScript printer for printing), the Microsoft Paint format, or TIFF (Tag Image File Format).
 
 You may already have a DOS screen capture program that can capture EGA or VGA graphics screens in a particular file format. You can use this program in conjunction with PMCAP to capture Presentation Manager screens. You first use PMCAP to capture and save Presentation Manager screens in the GPI bitmap format. You can then run PMCAP from the DOS command line to display the bitmap and recapture it using your DOS program. This feature of PMCAP is supported only for BIOS modes 16 (EGA 16-color 640 by 350) and 18 (VGA 16-color 640 by 480)."
@@ -66,8 +60,7 @@ Author: [Charles Petzold](http://www.charlespetzold.com/), for PC Magazine (1989
 
 Find pmcap14.zip (29.5K) in the Hobbes archive: apps/graphics/scrncapt.
 
-**QGrab — Minimalistic screen grabber.**
-
+## QGrab — Minimalistic screen grabber.
 Minimalistic screen grabber, no kidding it is very minimalistic - but also very lightweight.
 
 Authors: Peter Jespersen, Denmark (2010-2012); OS/2 port by Elbert Pol, Netherlands (2012).
@@ -76,8 +69,7 @@ Authors: Peter Jespersen, Denmark (2010-2012); OS/2 port by Elbert Pol, Netherla
 
 Find this utility in Netlabs' FTP server.
 
-**rxImgSize**
-
+## rxImgSize
 "rxImgSize is a rexx dll that can scale images and capture the screen or parts of the screen such as a window and save it to a file."
 
 Package contains C++ source code.
@@ -88,16 +80,14 @@ Author: Jan-Erik Lärka, Sweden (2013-2014).
 
 Find rxImgSize_1-0.zip (607.6K) in the Hobbes archive: dev/rexx.
 
-**Screen Capture**
-
+## Screen Capture
 Author: The Optical Illusion (1989).
 
 1989-04-03: Unnumbered release.
 
 Find scapture.zip (6.8K) in the Hobbes archive: apps/graphics/scrncapt.
 
-**ScreenGrab**
-
+## ScreenGrab
 "ScreenGrab is a crossplatform tool for getting screenshots working in Linux and Windows. The program uses Qt and is independent of any desktop environment."
 
 **Features**

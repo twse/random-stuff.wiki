@@ -1,7 +1,5 @@
-﻿**File Managers: Long File Name Support**
-
-**File Freedom**
-
+﻿### File Managers: Long File Name Support
+## File Freedom
 "File Freedom is a very fast, powerful, PM file manager with an uncluttered, easy-to-use interface. It is designed to be a quick and efficient utility that excels in file management and is also easy to use. Yet, it does not skimp on features. In fact, you will find in File Freedom advanced features not found in other file managers. It also provides two harmonious, yet distinct methods of file management: Drag and Drop for those who prefer it, and its native method which is quite fast and easy.
 
 In addition to the basic file operations such as copy, move, rename, delete and changing attributes, File Freedom also supports advanced features such as the capability to look inside a zip file WITHIN a zip file, and configurable timers to automatically refresh the drive table and file folders if you are using File Freedom on a network. Other recent features include a system of Directory Bookmarks that allow quick access to frequently used directories, an Auto-Scroll implementation that speeds selecting or unmarking of files with the mouse, and an Append operation that allows text files to be joined together.
@@ -42,7 +40,7 @@ A list of features is presented here:
 * Built in Zip Viewer
 * even more"
 
-Note: On startup it will create a program object of itself in the desktop (not in the maintenance desktop).
+Note: On startup it will create a program object of itself in the desktop folder.
 
 Author: Bruce Henry, Canada (1996-1999).
 
@@ -50,24 +48,14 @@ Author: Bruce Henry, Canada (1996-1999).
 
 Find filef202.zip (120.1K) in the Hobbes archive: util/browser.
 
-**File Manager**
-
-Authors: Nam Duy Nguyen, France (1994-2002); maintained by Michel Normand (2002).
-
-2003-06-08: v4.75 beta.
-
-See the [F website](http://filemanager.free.fr/index.htm) for downloads.
-
-**FM/2**
-
-Authors: Mark Kimes (1993-1998); maintained by Gregg Young; Steven H. Levine (1998-2014).
+## FM/2
+>>>>>>> b00d8ce (Fixed headings in the free OS/2 software collection)
 
 2015-10-12: v3.24. Free under GPL 2.0 license.
 
 Find this utility in Netlabs' FTP server.
 
-**K File Wizard**
-
+## K File Wizard
 "This program is a file manager to provide the integrated file management both for the local files and for the remote files."
 
 Package includes docs in English & Korean.
@@ -78,8 +66,7 @@ Author: Myung-Hun Ko, South Korea (2014).
 
 Find kfw110.zip (419.6K) in the Hobbes archive: util/file.
 
-**Larsen Commander**
-
+## Larsen Commander
 "Larsen Commander is a first class, powerful, flexible and user friendly GUI file manager and command shell for Windows and OS/2. It makes your daily file management more productive. Copy, move, rename, delete, browse and edit your files of any types easily. Especially useful for programmers, system administrators and power users that need more control of their system than is possible to achieve by the Windows Explorer and alikes alone. Even beginners will find Larsen Commander useful. You will quickly enable yourself a more enjoyable and effective control of your files and directories."
 
 Authors: Leif-Erik Larsen, Norway (1996-2007); maintained by Andreas Buchinger, Austria (2010-2017).
@@ -95,12 +82,11 @@ Midnight Commander is based on versatile text interfaces, such as Ncurses or S-L
 
 Authors: Midnight Commander by Miguel de Icaza et al. (1997-2024); OS/2 ports by Alexander Dong, Germany (1998); Bohumír Hoření, Czech Republic (1999).
 
-1999-01-09: v4.5.6 - Last version for OS/2. Free under GPL 2.0 license.
+1999-01-09: v4.5.6 - Last version for OS/2. Free under GPL 2.0 license. Newer versions under GPL 3.0 license.
 
 See also the [Midnight Commander website](http://midnight-commander.org/) for post-GNOME era releases (free under GPL 3.0 license), issues, documentation and more.
 
-**Mr. File/PM**
-
+## Mr. File/PM
 "Mr. File/PM is a simple OS/2 file manager for OS/2 2.0+ that provides:
 * Support for Y2K.
 * Support for large file sizes.
@@ -135,8 +121,7 @@ Authors: Michael Kaczmarski / IBM AdStaR Tucson (1996); maintained by Richard J.
 
 Find mrfil54d.zip (202.2K) in the Hobbes archive: util/browser.
 
-**Warp Cabinet**
-
+## Warp Cabinet
 "Warp Cabinet is an OS/2 Warp file management utility that is easier to use than the Drives tool included with OS/2. Its interface is similar to the Windows 3.1 File Manager, but it can display multiple drives in a single window like the Windows 95 Explorer."
 
 Package contains source code.

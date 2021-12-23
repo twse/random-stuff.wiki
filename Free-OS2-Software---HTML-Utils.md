@@ -1,7 +1,5 @@
-**Conversion**
-
-**UniPage — Merge HTML files.**
-
+### Conversion
+## UniPage — Merge HTML files.
 "This program merges multi-component HTML documents into one single file (i.e. embeds scripts, CSS files and images (as base64 encoded strings))"
 
 Author: Alfredo Fernández Díaz, Spain (2008).
@@ -10,12 +8,8 @@ Author: Alfredo Fernández Díaz, Spain (2008).
 
 Find unipage.zip (16.7K) in the Hobbes archive: util/convert.
 
-***
-
-**List Makers**
-
-**Hypertable — Generate HTML tables.**
-
+### List Makers
+## Hypertable — Generate HTML tables.
 "Making a table in HTML can be annoying. You have always `<TR>` and other tags that have to be counted and put at the right place. This program does this automatically."
 
 Package contains docs in German.
@@ -26,12 +20,8 @@ Author: Tino Knips, Germany (1998).
 
 Find hyper1.zip (695.4K) in the Hobbes archive: apps/internet.
 
-***
-
-**Viewers and Editors**
-
-**Color Chaser**
-
+### Viewers and Editors
+## Color Chaser
 Color Chaser is a OS/2 program designed to ease the pain of chasing HEX color combinations when designing HTML pages. Color Chaser uses a standard OS/2 color wheel that allows you to visualy select colors for the HTML `BODY` tag. HTML spec 3.2 is supported. This lets you define `BGCOLOR`, `TEXT`, `ALINK`, `VLINK`, and `LINK` attributes.
 
 Features Include:
@@ -50,8 +40,7 @@ Author: Scott Russell (1996).
 
 Find cchsr10b.zip (142.8K) in the Hobbes archive: apps/internet/www/util.
 
-**EHTML**
-
+## EHTML
 "EHTML is designed to aid in the creation and maintenance of web pages that are accessed on the Internet by programs like WebExplorer."
 
 Author: Gunner Prießnitz, Canada (1995).
@@ -60,8 +49,7 @@ Author: Gunner Prießnitz, Canada (1995).
 
 Find ehtmlb9.zip (69.1K) in the Hobbes archive: apps/internet/www/editors.
 
-**Gismo — HTML color coordinating utility.**
-
+## Gismo — HTML color coordinating utility.
 "Gismo is the unique color coordinating utility for those who uses editors to make html documents with various color RGB codes. You may copy the RGB codes which indicated in Gismo to the Clipboard and copy it into the appropriate form in your html documents. You may use your favorite text editors and/or html editors. Gismo will work with any editor correspondent with the clipboards."
 
 Package contains source code and docs in English & Japanese.
@@ -72,8 +60,7 @@ Author: Ken Kinoshita / Pretty Pop Software, Japan (2000-2004).
 
 Find Gismo-2_20.zip (527.0K) in the Hobbes archive: apps/internet/www/util.
 
-**Goose — Check for updated pages.**
-
+## Goose — Check for updated pages.
 Goose is one of ‘Checking Updated Homepage’ utility.
 
 Package contains source code and docs in English & Japanese.
@@ -84,8 +71,7 @@ Author: Ken Kinoshita / Pretty Pop Software, Japan (1998-2000).
 
 Find Goose-1_10.zip (255.1K) in the Hobbes archive: apps/internet/www/util.
 
-**HTML Wizard**
-
+## HTML Wizard
 "HTML Wizard is an editor designed to make writing WWW documents for WWW pages a lot easier."
 
 Author: Dirk Terrell (1996).

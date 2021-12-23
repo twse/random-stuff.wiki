@@ -1248,6 +1248,8 @@ Go to the [SourceForge project page for QBrows](https://sourceforge.net/projects
 ## QtWeb — lightweight, secure and portable browser having unique user interface and privacy features.
 "QtWeb is an open source project based on Nokia's Qt framework and Apple's WebKit rendering engine (the same as being used in Apple Safari and Google Chrome). QtWeb is so compact and self-sufficient (not much dependencies), that it operates perfectly in bootable Windows (WinPE-based) and Linux environments (LiveCD) and has been used in many freeware and shareware projects, like Active@ Boot Disk."
 
+Note: The program is included in Windows recovery environments available in archive.org.
+
 Authors: QtWeb by QtWeb contributors (2008-2013); OS/2 port by Salvador Parra Camacho, Spain (2011).
 
 2012-02-02: v3.7.5 build 099 - Last version for OS/2. Free under GPL 2.0 license.
