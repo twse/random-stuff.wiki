@@ -1,5 +1,5 @@
 ### CfZap — Beam files and save them directly to the expansion card in Palm OS.
-Author: [Collin R. Mulliner](http://www.mulliner.org/) (2000-2001).
+Author: [Collin R. Mulliner](http://www.mulliner.org/), Germany (2000-2001).
 
 2001-09-15: v2.0.
 

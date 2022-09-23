@@ -41,7 +41,7 @@ Author: [NoSleep Software, LLC](http://www.nosleep.net/) (2002-2010).
 ### GentleMan — Palm program
 "**GentleMan (The Gentle File Manager)** is a full featured file manager. With features like recursive copy/delete, detailed information on files and databases which can be modified and a flexible plugin system (to handle file extensions)."
 
-Author: [Collin R. Mulliner](http://www.mulliner.org/palm/) (2001-2005).
+Author: [Collin R. Mulliner](http://www.mulliner.org/palm/), Germany (2001-2005).
 
 2005-01-01: v0.99. Free under GPL 2.0 license.
 

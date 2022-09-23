@@ -108,7 +108,7 @@ Functions / Features:
 * support for Palm devices with color display
 * support for Sony Clié JogDial
 
-Author: [Collin R. Mulliner](http://www.mulliner.org/) (1999-2004).
+Author: [Collin R. Mulliner](http://www.mulliner.org/), Germany (1999-2004).
 
 2004-03-07: v2.2.
 
@@ -137,7 +137,7 @@ Go to the author's site to download this program.
 ### SilkClockHack — Display the timestamp, memory and battery in HandEra devices.
 "SilkClockHack is a HackMaster hack to display the curent date, time, free memory and battery drain in the silkscreen area of the HandEra 330. The format for displaying the date time is taken from the system prefs. The free memory and battery drain can be shown as a percental or as an absolute value. You can also deactivate each value by itself."
 
-Author: [Collin R. Mulliner](http://www.mulliner.org/) (2001).
+Author: [Collin R. Mulliner](http://www.mulliner.org/), Germany (2001).
 
 2001-08-20: v1.23. Freeware under GNU GPL 2.0 license.
 
@@ -155,7 +155,7 @@ Author: [Peter Shanahan](https://petesh.com/) (2002-2006).
 Go to the [author's site](https://petesh.com/palmos/) to download this program.
 
 ### SysSndWavHack — Play WAV files instead of MIDI files in HandEra device system sounds.
-Author: [Collin R. Mulliner](http://www.mulliner.org/) (2001-2004).
+Author: [Collin R. Mulliner](http://www.mulliner.org/), Germany (2001-2004).
 
 2004-04-14: v0.4. Freeware under GNU GPL 2.0 license.
 
