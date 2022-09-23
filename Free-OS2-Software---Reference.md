@@ -126,11 +126,11 @@ Authors: Washington University in Saint Louis, The University of Texas at Austin
 
 Go to the [TINKER website](https://dasher.wustl.edu/tinker/) for downloads for other OSes, manual, license and more.
 
-## XEphem — Astronomical ephemeris program and successor to Ephem.
+## XEphem — The Serious Interactive Astronomical Software Ephemeris.
 "XEphem is an interactive astronomical ephemeris program for X Windows systems. It provides many graphical views as well as quantitative heliocentric, geocentric and topocentric information for Earth satellites, solar system and celestial objects."
 
-Authors: Elwood Charles Downey (1990-2015); OS/2 port by John C. Peterson (1995).
+Authors: Elwood Charles Downey et al. (1990-2021); OS/2 port by John C. Peterson (1995).
 
-2001-10-13: v3.5 - Last version for OS/2.
+2001-10-13: v3.5 - Last version for OS/2. Freeware under MIT License.
 
-Go to the [XEphem website](http://www.clearskyinstitute.com/xephem/xephem.html) for version history, downloads, forums, questions and more.
+Go to the [XEphem site](https://xephem.github.io/XEphem/Site/xephem.html) for version history, downloads, forums, questions and more.

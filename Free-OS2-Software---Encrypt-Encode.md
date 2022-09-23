@@ -1,4 +1,4 @@
-﻿### *Encode / Decode
+﻿### Encode / Decode
 ## OS2MD — OS/2 MIME message decoder.
 Package contains C source code.
 
@@ -44,7 +44,7 @@ Authors: Glenn Washburn, Paul E. Jones, Mauro Gilardi (2007-2009); OS/2 port by 
 
 Find aescrypt_305_os2.zip (57.5K) in the Hobbes archive: util/encrypt.
 
-## DIGEST
+## DIGEST — Create message digests for files.
 "The DIGEST program is a utility for creating message digests for files. Its main purpose is that it can be extended for new message digest algorithms by simply creating a special Dynamic Link Library. Currently included are the popular MD5 and SHA-1 so OS/2 users now have a native program for SHA-1. The idea is based on JACKSUM which is a Java program for many message digests."
 
 Package contains C source code.

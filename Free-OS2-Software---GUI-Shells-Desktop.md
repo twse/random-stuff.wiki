@@ -907,17 +907,9 @@ XWorkplace is the most feature-rich freeware Workplace Shell enhancer available.
 * Freely configurable folder hotkeys.
 * XView file manager.
 
-Authors: Ulrich Möller et al. (1997-2018).
+Authors: Ulrich Möller et al. (1997-2022).
 
-2020-01-14: v1.0.13. Free under GPL 2.0 license.
-
-Downloads available as WarpIN installers in the Hobbes archive in apps/wps/xworkplace
-* In English - (Full version) xwp-1-0-13-full-en.exe (2.5MB) or (Lite version) xwp-1-0-13-lite-en.exe (2.2MB)
-* In Italiano - (Versione completo) xwp-1-0-13-full-it.exe (2.6MB) or (Versione standard) xwp-1-0-13-lite-it.exe (2.3MB)
-* Auf Deutsch - (Fullversion) xwp-1-0-13-full-de.exe (2.6MB) or (Standardversion) xwp-1-0-13-lite-de.exe (2.3MB)
-* En Español - (Versión completo) xwp-1-0-13-full-es.exe (2.5MB) or (Versión estándar) xwp-1-0-13-lite-es.exe (2.1MB)
-* In Nederlands - (Fullversie) xwp-1-0-13-full-nl.exe (2.6MB) or (Standardversie) xwp-1-0-13-lite-nl.exe (2.2MB)
-* 日本語 - (Full version) xwp-1-0-13-full-ja.exe (2.5MB) or (Lite version) xwp-1-0-13-lite-ja.exe (2.2MB)
+2022-01-14: v1.0.15. Free under GPL 2.0 license.
 
 ### Virtual Desktop
 ## PageMage

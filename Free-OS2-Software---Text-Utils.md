@@ -521,6 +521,7 @@ Find this utility in Netlabs' FTP server. Multilanguage support is distributed a
 * En Français - lucide_fr.wpi (8.12K)
 * In Italiano - lucide_it.wpi (6.76K)
 * In Nederlands - lucide_nl.wpi (7.06K)
+* W Polski - Brak instalacja pliku
 * В Русский - lucide_ru.wpi (4.83K)
 * På Svenska - lucide_sv.wpi (4.45K)
 * 中文 - lucide_tw.wpi (4.55K)

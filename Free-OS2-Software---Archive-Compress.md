@@ -336,8 +336,10 @@ Go to the [zlib website](http://www.zlib.net/) for downloads for other OSes, man
 
 ### Installers
 ## WarpIN — General purpose installer.
-Authors: Jens Bäckman, Ulrich Möller, Netlabs et al. (1997-2016).
+"The WarpIN general purpose installer for OS/2 is used for creating and installing archives and can be used to distribute almost any application. It has full support for system configuration (CONFIG.SYS, WPS classes, WPS objects) and can fully undo all the changes to your system again. It can do package dependencies and execute external programs for system configuration after install. REXX scripting support is also built in."
 
-2016-01-25: v1.0.22. Free under GPL 2.0 license.
+Authors: Jens Bäckman, Ulrich Möller, Netlabs et al. (1997-2022).
+
+2022-04-11: v1.0.26. Free under GPL 2.0 license.
 
 Find warpin-1-0-22.zip (1.2MB) in the Hobbes archive: util/archiver.

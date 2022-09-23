@@ -36,6 +36,15 @@ Author: Ferenc Pál, Hungary (1996).
 
 Find kbdredef.zip (32.5K) in the Hobbes archive: util/keyboard.
 
+## KeyMaster Pro — Hot keying utility.
+"KeyMaster Pro (KMP) is a simple yet very useful "hot keying" utility and allows you to launch your favorite applications and utilities using a key combination, from anywhere in the system (except for full-screen sessions). The key combinations supported are almost all sequences of the type `Ctrl-Shift-Key`."
+
+Author: John McCalla, Canada (1994).
+
+1994-02-25: v1.1.
+
+Find kmp11.zip (26.8K) in the Hobbes archive: util/system.
+
 ## SWAPDCP — List and/or swap keys in `KEYBOARD.DCP`.
 Package contains C source code.
 

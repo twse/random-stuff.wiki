@@ -17,6 +17,15 @@ Author: Marcel van de Vusse / Legacy Software (1995).
 
 Find chdate10.zip (16.4K) in the Hobbes archive: util/file.
 
+## Comment — REXX procedure to manage file comment extended attributes.
+"Comment.Cmd is a REXX program that allows you to display and change file comments from the command line."
+
+Author: Christopher J. Madsen (1996).
+
+1996-04-04: v1.10. Free under GPL 2.0 license.
+
+Find comnt110.zip (14.3K) in the Hobbes archive: util/file.
+
 ## DLURLEA — Add `.URL`/`.SUBJECT` extended attributes to Mozilla downloads.
 "It will search the `%HOME%Mozilla` subdirs for `downloads.rdf` and attach a `.URL`/`.SUBJECT` EA to all files that still exists in the download directory containing the URL it was downloaded from."
 

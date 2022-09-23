@@ -72,7 +72,7 @@ Find essmix13.zip (55.3K) in the Hobbes archive: apps/mmedia/util/mixers.
 
 To do this, it uses information from the appropriate CUE file. Besides, Flacon makes it possible to conveniently revise or specify tags both for all tracks at once or for each tag separately."
 
-Authors: Alexander Sokolov, Russia (2012-2021); OS/2 port by Gianfilippo Cimmino, Italy (2015).
+Authors: Alexander Sokolov, Russia (2012-2022); OS/2 port by Gianfilippo Cimmino, Italy (2015).
 
 2016-01-31: v2.0.1 - Last version for OS/2. Free under LGPL 2.1 license.
 
@@ -110,7 +110,7 @@ Go to the [LAME website](https://lame.sourceforge.io/) for downloads for other O
 ## libvpx
 The WebM Codec SDK allows you to integrate your applications with the VP8 and VP9 video codecs, high quality, royalty free, open source codecs deployed on billions of computers and devices worldwide.
 
-Authors: [Google LLC](https://www.google.com/) et al. (2010-2021); OS/2 port by Myung-Hun Ko, South Korea (2012-2019).
+Authors: [Google LLC](https://www.google.com/) et al. (2010-2022); OS/2 port by Myung-Hun Ko, South Korea (2012-2019).
 
 2019-01-31: v1.8.0 Northern Shoveler Duck - Last version for OS/2. Free under 'Modified' BSD License.
 
@@ -561,7 +561,7 @@ Go to the [SMTube website](http://www.smtube.org/) for Windows and Linux binarie
 ## VLC media player — Audio and video player.
 VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.
 
-Authors: Original code by Régis Duchesne and Olivier Pomel, developed by [VideoLAN](http://www.videolan.org/) et al. (1996-2021); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
+Authors: Original code by Régis Duchesne and Olivier Pomel, developed by [VideoLAN](http://www.videolan.org/) et al. (1996-2022); OS/2 port by Myung-Hun Ko, South Korea (2010-2019).
 
 2019-08-19: v3.0.8. Free under GPL 2.0 license.
 

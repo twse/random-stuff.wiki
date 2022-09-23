@@ -49,11 +49,11 @@ Author: Bruce Henry, Canada (1996-1999).
 Find filef202.zip (120.1K) in the Hobbes archive: util/browser.
 
 ## FM/2
->>>>>>> b00d8ce (Fixed headings in the free OS/2 software collection)
+Authors: Mark Kimes (1993-1998); maintained by Gregg Young; Steven H. Levine (1998-2022).
 
 2015-10-12: v3.24. Free under GPL 2.0 license.
 
-Find this utility in Netlabs' FTP server.
+Find this program in Netlabs' FTP server.
 
 ## K File Wizard
 "This program is a file manager to provide the integrated file management both for the local files and for the remote files."
@@ -73,7 +73,7 @@ Authors: Leif-Erik Larsen, Norway (1996-2007); maintained by Andreas Buchinger, 
 
 2017-01-24: v1.07.04. Free under GPL 3.0 license.
 
-Find this utility in Netlabs' FTP server.
+Find this program in Netlabs' FTP server.
 
 ## Midnight Commander
 "GNU Midnight Commander is a visual file manager. It's a feature rich full-screen text mode application that allows you to copy, move and delete files and whole directory trees, search for files and run commands in the subshell. Internal viewer and editor are included.

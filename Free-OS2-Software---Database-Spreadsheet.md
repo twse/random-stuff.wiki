@@ -1,4 +1,4 @@
-### Database Viewers and Editors
+﻿### Database Viewers and Editors
 ## Account Manager
 "Account Manager is a simple program to store multiple account/password.
 

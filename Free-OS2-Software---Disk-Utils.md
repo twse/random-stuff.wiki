@@ -227,15 +227,6 @@ Author: Kenneth A. Kahn for IBM Poughkeepsie N.Y. (1999).
 
 Find bootos2.zip (330.6K) in the Hobbes archive: util/system.
 
-## Comment — REXX procedure to manage file comment extended attributes.
-"Comment.Cmd is a REXX program that allows you to display and change file comments from the command line."
-
-Author: Christopher J. Madsen (1996).
-
-1996-04-04: v1.10. Free under GPL 2.0 license.
-
-Find comnt110.zip (14.3K) in the Hobbes archive: util/file.
-
 ## Disk Label Utility
 Author: Jim Huang (1990).
 
@@ -615,7 +606,7 @@ I've improved it to reuse as much original ext2fs code as possible in order to g
 
 Package contains source code.
 
-Author: Matthieu Willm, Belgium (1995-1997).
+Author: Matthieu Willm, Belgium (1995-1997). EXT2 by Werner Almesberger, Rémy Card, Martin von Löwis, Theodore Y. Ts'o, et al.
 
 1997-08-10: v2.40. Free under GPL 2.0 license.
 

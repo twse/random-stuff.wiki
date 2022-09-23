@@ -2,17 +2,11 @@
 ## CScreenie — A cross platform screenshot tool.
 "A screenshot utility written in c++/Qt which allows you to quickly capture the area of your screen."
 
-Keyboard shortcuts from the help screen and in the website
-* **Ctrl+1** - Upload it to your own server
-* **Ctrl+2** - Save it to your hard drive
-* **Ctrl+3** - Copy it to your clipboard
-* **Ctrl+4** - Upload it to imgur or imageshack (and get link in your clipboard)
-
 Authors: Ivan Poštić, Serbia (2011-2012); OS/2 port by Elbert Pol, Netherlands (2012).
 
 2011-07-10: v1.1.9 - Last version for OS/2. Free under GPL 3.0 license.
 
-[CScreenie website](http://cscreenie.sourceforge.net/).
+Go to the [CScreenie website](http://cscreenie.sourceforge.net/) for keyboard shortcuts.
 
 ## Gotcha!
 "**Gotcha!** is a small (well, not _that_ small any more) utility for OS/2 which allows to easily capture windows, window interiors, parts of the screen or the whole desktop and save them to disk or clipboard as a picture (in many image formats, depending on what MMOS/2 can do)."
