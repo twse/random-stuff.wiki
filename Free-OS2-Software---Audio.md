@@ -13,8 +13,6 @@ Authors: David Lasker / Altos Design, Inc. (2004-2010); OS/2 port by Gianfilippo
 
 2010-08-02: v1.9.
 
-Go to the [AACgain website](http://aacgain.altosdesign.com/) for version changes.
-
 ## Agathon
 "The Agathon PM Synth is a simple tool for playing music on OS/2 Warp. It allows you to play music on your sound card by using the PC keyboard as a MIDI keyboard. This is crude, but quite enjoyable for people wanting to experiment without buying a full MIDI keyboard. Songs can be recorded in up to 16 tracks, played back and saved to disk for keeping to a later date."
 
@@ -54,11 +52,11 @@ Go to the [Chordii website](https://www.vromans.org/johan/projects/Chordii/index
 ## CUE/WAV Extract Utility
 "This is a utility for batch extraction of individual tracks from .CUE/.WAV audio disk images, which for instance, are created by Exact Audio Copy software."
 
-Authors: [George Yohng](http://www.yohng.com/) (2005-2009); OS/2 port by Gianfilippo Cimmino, Italy (2015).
+Authors: [George Yohng](https://www.yohng.com/) (2005-2009); OS/2 port by Gianfilippo Cimmino, Italy (2015).
 
 2009-01-11: v1.1. Public Domain.
 
-Go to the [CUE/WAV Extract Utility website](http://www.yohng.com/software/cuewavextract.html) for compiled binaries for Windows and macOS, screenshot and source code.
+Go to the [CUE/WAV Extract Utility website](https://www.yohng.com/software/cuewavextract.html) for compiled binaries for Windows and macOS, screenshot and source code.
 
 ## ESS Audio Mixer
 Author: Oleg Deribas, Russia (1997).
